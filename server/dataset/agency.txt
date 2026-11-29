@@ -1,0 +1,10 @@
+agency_id,agency_name,agency_url,agency_timezone
+CCM,CCM,https://chalo.com/,Asia/Kolkata
+COASTAL_ZONE,COASTAL ZONE,https://chalo.com/,Asia/Kolkata
+DKBOA,DKBOA,https://chalo.com/,Asia/Kolkata
+KCT,KCT,https://chalo.com/,Asia/Kolkata
+KSRTC,KSRTC,https://chalo.com/,Asia/Kolkata
+MLORE_SERVICE_BUSES,MLORE SERVICE BUSES,https://chalo.com/,Asia/Kolkata
+ROUTE_42_44,ROUTE 42-44,https://chalo.com/,Asia/Kolkata
+SBCR,SBCR,https://chalo.com/,Asia/Kolkata
+SERVICE_POLALI,SERVICE POLALI,https://chalo.com/,Asia/Kolkata

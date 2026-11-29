@@ -1,0 +1,124 @@
+
+:root {
+    font-family: Arial, sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    color: #17243a;
+    background: #f5f7fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+}
+
+#root {
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    border: none;
+    text-align: left;
+}
+
+/* FORCE BIGGER FONT SIZES */
+
+body {
+    font-size: 18px !important;
+}
+
+.navbar .logo {
+    font-size: 32px !important;
+}
+
+.nav-links a {
+    font-size: 18px !important;
+}
+
+.hero-content h1 {
+    font-size: 64px !important;
+}
+
+.hero-tag {
+    font-size: 16px !important;
+}
+
+.hero-description {
+    font-size: 20px !important;
+}
+
+.hero-button {
+    font-size: 18px !important;
+}
+
+.hero-image h3 {
+    font-size: 23px !important;
+}
+
+.hero-image p {
+    font-size: 17px !important;
+}
+
+.section-heading h2 {
+    font-size: 40px !important;
+}
+
+.section-heading p {
+    font-size: 18px !important;
+}
+
+.input-group label {
+    font-size: 17px !important;
+}
+
+.input-group input {
+    font-size: 18px !important;
+}
+
+.search-box button {
+    font-size: 18px !important;
+}
+
+.bus-card h3 {
+    font-size: 25px !important;
+}
+
+.bus-card p {
+    font-size: 17px !important;
+}
+
+.about-section h2 {
+    font-size: 38px !important;
+}
+
+.about-section p {
+    font-size: 19px !important;
+}
+
+.footer {
+    font-size: 17px !important;
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 42px !important;
+    }
+
+    .section-heading h2 {
+        font-size: 32px !important;
+    }
+}
+

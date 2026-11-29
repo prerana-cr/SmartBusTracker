@@ -1,0 +1,1395 @@
+stop_id,stop_name,stop_lat,stop_lon
+mangaluru-AAJWOREI,Babbukatte,12.820123,74.869843
+mangaluru-ABHYbGFf,Kankanady,12.868925,74.858052
+mangaluru-AJwkzVhN,Nandigudda,12.854792,74.853769
+mangaluru-APWYiZqr,Adkastala,12.671946,75.119828
+mangaluru-APbrUAsG,Pandit House,12.820504,74.872585
+mangaluru-ARLtvtsG,Handel,13.051961,74.970686
+mangaluru-ARdFmoOI,Kariyangala,12.942927,74.971196
+mangaluru-ASBgJnjM,Bekuru,12.670313,74.941017
+mangaluru-AVklAhri,Byndoor,13.875326,74.628072
+mangaluru-AVsFZvtN,Tuppuru,14.083457,75.307103
+mangaluru-AVsojDnm,Dharmasthala,12.954728,75.381565
+mangaluru-AYbuULXf,Kudru School,12.832141,74.860387
+mangaluru-AZDIedeu,Kambalabettu,12.777419,75.128918
+mangaluru-AirWsDeF,Padil,12.870644,74.883516
+mangaluru-AkETDOmH,Padil,12.870705,74.883613
+mangaluru-AnNCAmDA,Chilimbi,13.150259,74.991694
+mangaluru-ApmXAPzu,Kaspadi,14.121941,75.127468
+mangaluru-ArJYoOnb,Bajilapade,13.096235,75.159883
+mangaluru-AvzCHoRG,Kudukoli,12.975705,75.049426
+mangaluru-AytQOtaR,Kuriyala,12.939903,75.016817
+mangaluru-BGthsjHo,MCF,12.934189,74.821267
+mangaluru-BGyBaNoo,Hosabettu,12.974503,74.804005
+mangaluru-BOPTfPXr,Elanje,13.088832,74.868874
+mangaluru-BQrjVESs,Chowki,12.732609,74.897165
+mangaluru-BTZSPxCp,Kavoor Junction,12.925842,74.858363
+mangaluru-BVLJfLBP,Hirebail,13.195648,75.412328
+mangaluru-BWLtrJOO,Honnakatte,12.968041,74.805422
+mangaluru-BWcVYyvp,Baruva,12.833979,74.902512
+mangaluru-BZqZAVBu,Neralpalke,13.000787,75.11035
+mangaluru-BauiZtuG,Athrady,13.351302,74.825595
+mangaluru-BbKJaFNz,Kondalakana,12.647799,75.158401
+mangaluru-BdloXxqH,Kambadkone,13.803248,74.637818
+mangaluru-BfiRwJRD,Guddeangadi,13.318738,74.882916
+mangaluru-BkRPdLqU,Moorje,12.945445,75.15422
+mangaluru-BlyWlluP,Madanthyar,12.950462,75.187245
+mangaluru-BqBNKEnG,Thalapady,12.75506,74.873698
+mangaluru-BxQzxtDx,K Padavu,13.223855,74.927739
+mangaluru-BySdBBNk,Adka,12.751505,75.032929
+mangaluru-BzSjfKiD,Ambika Nagar,12.923816,74.845276
+mangaluru-CEHqfPkd,Pane Mangalore,12.872525,75.047525
+mangaluru-CFyAAawy,Sunkadakatte,12.750954,74.948116
+mangaluru-CGfeYWHg,Amtadi,12.898556,75.013727
+mangaluru-CHgyrszx,Bullerikatte,12.706453,75.173361
+mangaluru-CPDgnPZA,S K Boarder,13.284526,75.140963
+mangaluru-CTrRGRfA,Kodman,12.888977,74.981119
+mangaluru-CUEqeMUz,Balmatta,12.873499,74.85199
+mangaluru-CUardJow,Bairi Katte,12.745142,75.07712
+mangaluru-CVnnpHJH,Jyoti Cinema,12.87284,74.848586
+mangaluru-CYTZqMiu,Kottigehara,13.121738,75.525028
+mangaluru-CaxTWVfX,Konchar,12.976037,74.861977
+mangaluru-CbTkxZMM,Nanadara Padav,12.78824,74.959
+mangaluru-CcmphDRQ,Mary Hill,12.904903,74.863342
+mangaluru-CenlolRx,Kulshekar Chowki,12.892789,74.889139
+mangaluru-CfoCmcpv,Katipalla,13.003145,74.83072
+mangaluru-CkPuTJBJ,Alike,12.728498,75.088363
+mangaluru-CkqGDsYz,Konchady Boys Hostel,12.907602,74.850195
+mangaluru-ClBukVyJ,Yekkur,12.856737,74.867324
+mangaluru-CpdIYSht,Lorettopad,12.918668,75.037489
+mangaluru-CppGIdLy,Hosuru,14.098172,75.172357
+mangaluru-CqsLLzAz,Kunjathoor,12.744879,74.885095
+mangaluru-CuADrdue,Kalasa,13.233131,75.359461
+mangaluru-CuMRUKVB,Kalabagilu,12.949848,75.132888
+mangaluru-CwlRVstR,Poonja,12.999354,75.085563
+mangaluru-CxAKMMBq,Kavoor Junction,12.926166,74.857855
+mangaluru-CzpFlkTR,Vogga,12.922402,75.099524
+mangaluru-DAnJfNzF,Manglore University Konaje,12.81403,74.923326
+mangaluru-DBIHaHPU,Posottu,12.718431,74.896149
+mangaluru-DFCYXHwT,Neere,13.299278,74.9011
+mangaluru-DGOSnhQM,Mudipu,12.802918,74.963666
+mangaluru-DIZgWAJV,Pokki,12.998915,75.101958
+mangaluru-DIuSsAhD,Benjana Padav,12.902597,74.986811
+mangaluru-DJAlzzCm,Kundadka,12.759694,75.138096
+mangaluru-DJCvsTGX,Kukkaje,12.825938,75.018227
+mangaluru-DQbdIJuF,Bangerpadav,13.046125,74.910951
+mangaluru-DRCeAJrS,Honnakatte,12.967995,74.805269
+mangaluru-DRxMJwCC,Baikampady,12.951615,74.809577
+mangaluru-DSBgCtcf,Bajpe,12.981058,74.892944
+mangaluru-DUWydcsL,Goverment Dairy,12.890117,74.888034
+mangaluru-DWBpmGAy,Maada,12.739772,74.885656
+mangaluru-DXXlqhCz,Sundarbyle,13.129466,75.513298
+mangaluru-DYcsdwVQ,Samse,13.190009,75.333252
+mangaluru-DZMjBYSe,Kodlamuger,12.751725,74.977119
+mangaluru-DZkiSJsf,Maroli Padavu,13.00655,74.893864
+mangaluru-DajzjaYY,K Kaikamba,13.228051,74.914328
+mangaluru-DbtQrvmq,Muloor,12.805271,74.975177
+mangaluru-DdjfxNzh,Thaggarse,13.848369,74.667271
+mangaluru-DfInWlrJ,Industrial Area,12.959705,74.835933
+mangaluru-DlBXZbBP,Damaskatte,13.07758,74.859365
+mangaluru-DlWDjkso,Kumpala Or Amrith Nagar,12.804697,74.875353
+mangaluru-DnEMEbxr,Chandikavan,13.713482,74.997042
+mangaluru-DpwrSnEF,Kudupu School,12.899804,74.892593
+mangaluru-DrwCKIpf,Arlapadavu,12.647379,75.168358
+mangaluru-DtnuQIuX,S Manchakallu,12.999835,75.061457
+mangaluru-DwAafUZX,Kudupu Temple,12.903999,74.893092
+mangaluru-DyhMjaBQ,Thirthahlly,13.690525,75.249671
+mangaluru-DzIUWksH,Doddadka,12.719028,75.189011
+mangaluru-DztDsZtj,Kalasa,13.233164,75.359461
+mangaluru-EACRLLfl,Kondalakana,12.647776,75.158413
+mangaluru-EAFMnHOM,State Bank Bus Stop,12.862506,74.836645
+mangaluru-EBZSAjwE,B T Road,13.103145,74.920906
+mangaluru-ECAIgJFj,Nelligudde,13.205994,74.898997
+mangaluru-ECIQwSZL,Thalapady Check Post,12.76518,74.871605
+mangaluru-EKmWJbae,Alakemajalu,12.783507,75.14227
+mangaluru-EKxDlHfH,Kinnigoli,13.063075,74.847117
+mangaluru-EODgUtvv,Kadandale,13.131298,74.915462
+mangaluru-EOXsWPKR,Neralekatte,12.953601,75.142711
+mangaluru-ESVriuvi,Guddeangadi,13.318748,74.88297
+mangaluru-ETINRiDU,Thokur,12.969792,74.826416
+mangaluru-EThkGCkB,Kateel,13.044968,74.870354
+mangaluru-EWGgyZnl,Kunti Bail,13.198204,75.032082
+mangaluru-EWiiRzWC,Ekkar,13.02452,74.867512
+mangaluru-EYAiftFv,Kavalkatte,12.932516,75.135971
+mangaluru-EYqFfCuv,Muloor,12.805407,74.975456
+mangaluru-EZIAecxg,KREC Or NITK,13.00384,74.7947
+mangaluru-EZUNDDuJ,Perara,12.984549,74.912611
+mangaluru-EmZaBUJO,Arlapadavu,12.647405,75.16837
+mangaluru-EmwepTAO,Kotekar,12.790328,74.858796
+mangaluru-EnVUqCXh,Lalbagh,12.885677,74.838719
+mangaluru-ErZKqBId,Golthamajal,12.829122,75.075615
+mangaluru-EraMgNUm,Kattemar,12.982193,75.004546
+mangaluru-EuoKeUgK,MCF,12.934856,74.820935
+mangaluru-EwkTpGae,Polali Temple Road,12.930482,74.955978
+mangaluru-EyUMrSmY,Siddapura,13.662527,74.910402
+mangaluru-EzUCDeiy,Perinje,13.037887,75.084616
+mangaluru-FCFDntqu,Lanka,25.92431,92.951841
+mangaluru-FCbCLvwx,Padu Panambur,13.056444,74.797039
+mangaluru-FDuTBKbA,Neralekatte,12.953644,75.142658
+mangaluru-FDxyaBez,Kulai,12.965189,74.806052
+mangaluru-FFgKAHwm,Honsekatte,13.01595,74.87262
+mangaluru-FGOrzfOu,CG HOSPITAL,14.457962,75.915306
+mangaluru-FHtwoBGj,Iginbailu,14.101145,75.165591
+mangaluru-FLDYkybV,Merlapadav,12.882403,74.932671
+mangaluru-FMxqptjO,Sahyadri College,12.868107,74.926488
+mangaluru-FNfExkgs,Thallur,13.655988,74.708698
+mangaluru-FOxAuvLX,Ab Shetty Circle Or Nehru Circle,12.860307,74.838845
+mangaluru-FOytvoQR,Jennal,13.773176,74.793529
+mangaluru-FQfDDCsv,Nelyadka,12.722017,75.192018
+mangaluru-FQfZvvnW,Karla Bypass,13.196182,74.995936
+mangaluru-FRdtlrlk,Edur,13.754344,74.782802
+mangaluru-FTtRXMqI,Urimajalu,12.78037,75.135738
+mangaluru-FVSeAFqO,Sulthan Battery,12.889548,74.821606
+mangaluru-FViNckna,Parapady,13.182329,74.948262
+mangaluru-FYctyhRt,Jyothi,12.872829,74.849335
+mangaluru-FZwJKzsO,Kanchinadka,13.141232,74.792266
+mangaluru-FcxGOBdy,Netthila Padvu,12.767623,74.905696
+mangaluru-FfsZGsFC,Katipalla,13.003002,74.831039
+mangaluru-FfztCAhz,Hosangady,13.699011,74.959089
+mangaluru-FoVDZqjq,Adka Hall Or Vigneshwar,12.956604,74.817987
+mangaluru-FonMsGVo,Pavala,12.771407,74.943499
+mangaluru-FopSvLDa,Keasrgadde,13.112885,74.996095
+mangaluru-FtOPmauK,Maira,12.727517,75.108527
+mangaluru-FureNIHB,Porkodi High School,12.96731,74.864417
+mangaluru-FvwPTEpi,Hoige Bazar,12.851582,74.83706
+mangaluru-FyRQZNBf,Siranthadka,12.722065,75.0007
+mangaluru-FyrTNsKW,Kallakatta,12.792351,74.901834
+mangaluru-FzJQAbiY,Mayyadi,13.854808,74.645725
+mangaluru-GBKfPAsD,Manchale,14.158687,75.068428
+mangaluru-GBRzKjGh,Kulshekara,12.88452,74.877811
+mangaluru-GBdgVlNF,Kannadaikatte,12.988982,75.217915
+mangaluru-GCcOEzci,Beltur,13.681115,74.718546
+mangaluru-GCiOkYGF,Mallikatte,12.710667,75.170222
+mangaluru-GDrdOofR,Nalka,12.664686,75.108587
+mangaluru-GEZOhZvl,Valencia,12.864447,74.857898
+mangaluru-GHOzcxZM,Borugudde,13.223235,74.920168
+mangaluru-GKRQRlgB,Vogga,12.922449,75.099546
+mangaluru-GLrqMMTp,Ukkuda,12.744229,75.103743
+mangaluru-GQIeaRzh,Surambailu,12.643009,75.154122
+mangaluru-GSIONWqa,Katteyangadi,12.9381,74.985922
+mangaluru-GWQbbUYU,GANESH BHAVAN,14.466134,75.923944
+mangaluru-GYXSQMWd,Shedigudde Or PVS,12.875893,74.842352
+mangaluru-GZpmUerz,Inoli Padav,12.85066,74.954102
+mangaluru-GaWkklHY,Kaadumata,12.785894,75.034248
+mangaluru-GbQtSuaz,Basrigal,13.189184,75.307288
+mangaluru-GcCtsuJN,Karkala Bus Stand,13.212858,74.998943
+mangaluru-GdfHfHFE,Kudremukha,13.21338,75.252756
+mangaluru-GggvJatH,Muloor Masjid,12.80751,74.978516
+mangaluru-GjHyiZCO,Jodukallu,12.674033,74.959432
+mangaluru-GmQhMCib,Kaimara,13.665467,75.180364
+mangaluru-GofwOROf,Natekal,12.742143,75.156706
+mangaluru-GqFEGtyE,Navunda,13.738224,74.639416
+mangaluru-GqsvMFsH,Anandapura,14.07722,75.213005
+mangaluru-GrWHLGBI,Valachil,12.868618,74.937432
+mangaluru-GtKUbEnd,Nainadu,12.970519,75.150599
+mangaluru-GwXPjhAJ,Lady Hill,12.887943,74.834884
+mangaluru-GwrXNLJQ,Marakada,12.93472,74.859027
+mangaluru-GyuBHRPt,Pokki,12.998911,75.102022
+mangaluru-HBESZYCL,Adyar Katte,12.868073,74.916238
+mangaluru-HFJSoidV,Uchila,12.77754,74.864349
+mangaluru-HFjDwDKm,Ganjimutt,12.971628,74.945018
+mangaluru-HIOdWZgO,Beltur,13.681137,74.718387
+mangaluru-HLuZxHGU,Peddiyangadi,13.006351,74.82794
+mangaluru-HPyilksO,Konimar,12.904995,74.923638
+mangaluru-HSAbjYYt,Kumpala Byepass,12.806772,74.858105
+mangaluru-HTCbXZQV,Kuppepadav,12.973739,74.98779
+mangaluru-HVsOBJxx,Kalai,12.906633,74.966322
+mangaluru-HWJlXsSv,Golikatte,12.632271,75.129431
+mangaluru-HZTEtEqY,Konchar,12.975853,74.862299
+mangaluru-HcNQLyEr,Naikap,12.592006,74.980167
+mangaluru-HesgQWPm,Shedigudde Or PVS,12.875971,74.842501
+mangaluru-HiEKPAlU,29 KM Hills,25.607665,92.777176
+mangaluru-HjGLoUzg,Kulshekar Chowki,12.892846,74.889092
+mangaluru-HqhEqRPe,Kokrady,13.069696,75.168925
+mangaluru-Hqwyhpva,Polali Temple Road,12.930503,74.955992
+mangaluru-HuWFrNcC,Thokkottu Cross,12.817671,74.859019
+mangaluru-HvBmPsEo,Santhoorkopla,13.151235,74.845511
+mangaluru-HzzkzPUp,Vandse,13.701035,74.757673
+mangaluru-IAPDUlWQ,Kallapu,12.825182,74.859989
+mangaluru-ICGaKnGs,Hoohakuva Kallu,12.789753,74.963689
+mangaluru-IDgGUnMV,Kaikamba,12.883129,74.873054
+mangaluru-IEpcFSWo,Ira,12.813193,74.995868
+mangaluru-IEvetaYz,Shivmoga,13.929645,75.568341
+mangaluru-IFVezNFZ,Mangaladevi Bus Stop,12.849398,74.845847
+mangaluru-IGfcdLBs,Pariyalthadka,12.724529,75.151284
+mangaluru-IHueHMVZ,Maravanthe,13.710695,74.641905
+mangaluru-IIzDqkOU,Inna,13.132612,74.837266
+mangaluru-IMOUnJWT,Siranthadka,12.722074,75.000725
+mangaluru-IMgnbaGk,Mularapatna,12.953856,74.994852
+mangaluru-INSEfKGT,Gaddemane,14.08971,75.287832
+mangaluru-INfRONGi,Kaikamba Bikarnakatte,12.883006,74.872733
+mangaluru-IOSVjAlq,Asaigoli,12.808195,74.914173
+mangaluru-IOXUuwiY,Niddodi,13.062032,74.904863
+mangaluru-ITYpxSDu,Dharmanagara,12.849002,74.962181
+mangaluru-IUboHNQA,Lalbagh,12.885677,74.838719
+mangaluru-IUfcqoRP,Punchame,12.930929,74.965081
+mangaluru-IVmBDgIf,Abragudige,13.178718,75.427385
+mangaluru-IZBDjjTV,Panambur,12.943225,74.814141
+mangaluru-IZiYHkzh,Shantigudda,12.978861,74.858722
+mangaluru-IbeBCDWt,Srinivas College Or Amrith Theatre,12.853625,74.840794
+mangaluru-IdQsJgqF,Kodikere,12.96675,74.822507
+mangaluru-IfjhAIxY,Jarigekatte,13.114506,74.878905
+mangaluru-IiuuXFHg,Baikampady,12.956376,74.808258
+mangaluru-ImhkNrII,Thoudugoli,12.792187,74.922554
+mangaluru-IneCAKtB,Malebennuru,14.35464,75.740721
+mangaluru-IrsTcfux,Peddiyangadi,13.007256,74.827794
+mangaluru-IsSCYfBc,Kadri Market,12.880788,74.859461
+mangaluru-ItPLEbXr,Manchekal,13.217104,74.824526
+mangaluru-IwMUgrMC,Chelur,12.838684,74.977739
+mangaluru-IyyIJSqB,Belman,13.169231,74.873237
+mangaluru-JFxDvuwp,Urwa Store,12.900049,74.835754
+mangaluru-JJguKSmU,K Kalkar,13.222002,74.896539
+mangaluru-JLDabGvT,Handel,13.051931,74.9707
+mangaluru-JMDVTodB,Devalkunda,13.685754,74.731937
+mangaluru-JPpNBkzu,Kujara Katte,13.151583,74.832194
+mangaluru-JTaAmoEP,Aikala,13.069661,74.883825
+mangaluru-JUvshOAK,New Chitra,12.87239,74.834517
+mangaluru-JVSShwyW,Kukkatte,12.966081,74.970726
+mangaluru-JXhsGRJm,Dewasya,12.725006,75.19845
+mangaluru-JYyygwpa,Kambla Padav,12.813298,74.939252
+mangaluru-JcfykurE,Padubidri,13.140776,74.771862
+mangaluru-JcqfIsPo,B T B,13.159608,75.498516
+mangaluru-JdWWPobb,Manihalla,12.902621,75.064622
+mangaluru-JgUctLys,Bakrabaill,12.776494,74.99292
+mangaluru-JgVbLnjm,Kaikamba Gurupura,12.960565,74.933415
+mangaluru-JgcdAbzO,Muddadi,12.998185,75.129548
+mangaluru-JgzDeKic,Mudugaru Katte,12.791936,74.98206
+mangaluru-JhnfLZHE,Subhash Nagara,12.855457,75.020522
+mangaluru-JilKixuS,Jeppinamogaru 3,12.845914,74.859816
+mangaluru-JjlPpIGT,BASF,12.981321,74.822962
+mangaluru-JjuoutgT,Kaspadi,14.121906,75.127503
+mangaluru-JmhgYzAS,Putthige,13.073739,74.953914
+mangaluru-JsHiUtDI,Kapu,13.230308,74.74622
+mangaluru-JuBYEkTr,G Kodige,13.214744,75.379102
+mangaluru-JvVRxlfE,Delantha Bettu,12.744835,75.066365
+mangaluru-JwxXbNru,Mangaladevi Cross,12.847437,74.84619
+mangaluru-JxFaRHqN,Morgans Gate,12.848414,74.852432
+mangaluru-JyLQoRTN,Thoudugoli Cross,12.78685,74.914819
+mangaluru-JyfDyQXP,Manchi Temple,12.810169,75.027295
+mangaluru-KALEFfFi,Kargadde,13.220931,75.349418
+mangaluru-KAhWwLwj,Bajagoli,13.198848,75.07097
+mangaluru-KBmqAxmH,Lalbagh,12.885601,74.83996
+mangaluru-KFkrqXeO,Sanoora Padav,12.934973,74.970605
+mangaluru-KGIgawOX,Uppalige,12.683315,75.206286
+mangaluru-KHiMcskD,Kone Hosur,14.087,75.280834
+mangaluru-KIkNMRJG,Elanje,13.088823,74.868914
+mangaluru-KJRzoRFk,K Kuntady,13.226902,74.905812
+mangaluru-KJtOKyvT,K S Hegde Medical Academy Or Kukkudha Katte,12.810848,74.883568
+mangaluru-KKviVbIY,Gurupura Kaikamba,12.947527,74.923084
+mangaluru-KLdTRcLd,Ayyappanagar,13.247161,74.980926
+mangaluru-KMlosRaD,Neranki,13.181619,75.424189
+mangaluru-KOsjDYem,Honsekatte,13.01614,74.872717
+mangaluru-KPVsaNgc,Chittur,13.730154,74.766638
+mangaluru-KRnvTnma,Hosangadi,12.706288,74.90292
+mangaluru-KTTgsIok,Kinnigoli,13.063073,74.847027
+mangaluru-KXHjHMiY,Kanikatte-1,13.010282,74.894064
+mangaluru-KZerHjTf,Pavanje,13.037193,74.794146
+mangaluru-KZoiVZfp,Maravoor,12.947785,74.866578
+mangaluru-KcNVEaQm,K Maki,13.228886,75.368336
+mangaluru-KhXrviux,Badyar,12.995751,75.23231
+mangaluru-KjaBsCYA,Kalladi,12.985709,75.001543
+mangaluru-KqygYrwP,Ganjimata,12.976587,74.952043
+mangaluru-KtIcbXyz,Montepadavu,12.793422,74.924886
+mangaluru-KuCDIIgn,Salethur 1,12.792452,75.025671
+mangaluru-KubVvDgI,Manchi Dwara,12.813495,75.027574
+mangaluru-KxiHMxCk,Halekatte,13.186291,74.920482
+mangaluru-KylYIxtQ,Attur,13.212487,74.973006
+mangaluru-KzOZxkBD,Ekkar,13.024569,74.867505
+mangaluru-LAweQUbA,Pavoor Panchayath,12.850458,74.939174
+mangaluru-LCiBHmOt,Kavoor Junction,12.926075,74.857995
+mangaluru-LEWbHXVn,Guyeda Padu,12.753263,74.987537
+mangaluru-LIIrfbsm,Muger,12.851671,74.863796
+mangaluru-LIdJGXUb,Karambar 4,12.963231,74.872391
+mangaluru-LKzMaTxb,Kumbashi,13.568714,74.699051
+mangaluru-LMhclGbD,Choradi,14.074222,75.349157
+mangaluru-LOniYzra,Kuthyaru,13.20446,74.812654
+mangaluru-LPYAEnqW,Kenchanur,13.686733,74.751792
+mangaluru-LPoyUIvs,Manihalla,12.902623,75.064458
+mangaluru-LQKrMSOL,Sampigekhan,13.176036,75.429979
+mangaluru-LQVLKzPb,Sajipanadu,12.850642,74.995086
+mangaluru-LSvfxVPF,Kadegoli,12.869292,74.973011
+mangaluru-LYCftZUM,Kanyana,12.74464,75.050534
+mangaluru-LbOpWsia,Vandse,13.7013,74.757756
+mangaluru-LeFhGQOx,Madaka,12.836764,74.892164
+mangaluru-LeSCYRuR,Neermarga,12.893888,74.909595
+mangaluru-LiIaQhgQ,Kunjathbail Ayappa Circle,12.941754,74.85408
+mangaluru-LoYcCGQo,Beeri,12.787035,74.860029
+mangaluru-LpjtBGZm,kutheathur,13.004623,74.848167
+mangaluru-LswRuMlB,Kavoor Junction,12.925051,74.858735
+mangaluru-LyfAWeiZ,Kulur,12.925832,74.82816
+mangaluru-MAPERWeV,Moodu Palimar,13.137035,74.82203
+mangaluru-MECYfAha,Venoor,13.014633,75.137799
+mangaluru-MEehQiXs,Jodukallu,12.673977,74.959414
+mangaluru-MFeSAvra,Urwa Store,12.899957,74.835854
+mangaluru-MGHROgCR,Munchur,13.00831,74.806584
+mangaluru-MKOnsxhf,Santekatte,13.384944,74.738529
+mangaluru-MMLsEjFo,Kamabalabettu,12.774281,75.12202
+mangaluru-MNqXzHBU,Bondel,12.92331,74.868392
+mangaluru-MOOFcgis,Mangalore,12.863629,74.837339
+mangaluru-MOuFItej,Gudeyangadi,13.087243,74.96313
+mangaluru-MXZDEnhG,Vamanjoor Check Post,12.919829,74.905252
+mangaluru-MYJjIsvQ,Belthangady,12.990706,75.281918
+mangaluru-McBQWIYU,Kattathila,12.78687,75.009027
+mangaluru-MehJxtJO,Kuntalpady,13.195819,74.986802
+mangaluru-MfSatPZK,Bandasaale,12.931236,75.037735
+mangaluru-MjMLoFxc,Palipadi,12.94571,74.97277
+mangaluru-MjqaMacy,Mulemane,13.16895,75.462625
+mangaluru-MmGjajph,Karambar,12.961409,74.871132
+mangaluru-MmOBaGiq,Shriram,13.209355,75.340129
+mangaluru-MqIdkdIQ,Malebennuru,14.354611,75.740758
+mangaluru-MsglTJwx,Belvai,13.128061,74.997085
+mangaluru-MsxwFkzP,Gundyadka,13.221691,74.966634
+mangaluru-MtOHyLFM,Hemmadi,13.677312,74.699147
+mangaluru-MvJjuOTz,Kanyadi,12.975613,75.357178
+mangaluru-MwfuuFgG,Ranipura Church,12.827702,74.876514
+mangaluru-MyDeXDHK,Navunda,13.738263,74.639588
+mangaluru-MyTkWJMY,Katapadi,13.284807,74.748
+mangaluru-MzJlDcoc,CPCRI,12.766917,75.11791
+mangaluru-MzVlTKMq,Kaikamba Gurupura,12.991964,74.832767
+mangaluru-MzXfiWkB,Tadambail,13.002774,74.795217
+mangaluru-NAEUDWLk,Badanaje,12.769081,75.12065
+mangaluru-NBwLyPjg,Kepu,12.717313,75.107916
+mangaluru-NCgHAULV,K K Road,12.643095,75.145102
+mangaluru-NCkLpZVj,L Safari,13.973885,75.493895
+mangaluru-NDgvcIYA,Kenchankere,13.071986,74.814462
+mangaluru-NHQDlxIx,Balekan,13.208051,75.382501
+mangaluru-NKfMuYvF,Manchi Dwara,12.813829,75.02726
+mangaluru-NKxzJAQB,Urwa Store,12.899696,74.835703
+mangaluru-NQRZpasW,Tekkatte,13.550758,74.701369
+mangaluru-NRSMGzaW,Kabaka,12.785947,75.156879
+mangaluru-NTDYgfVO,Ujire,12.995648,75.329192
+mangaluru-Nbuvvvgh,Harihara,14.508167,75.806629
+mangaluru-NisjjACJ,Kangodu,13.706146,75.091895
+mangaluru-NlnBqbnS,Konchar,12.976099,74.861987
+mangaluru-Nmabivmt,CISF,13.001247,74.847733
+mangaluru-NpDBmfon,Mundkoor,13.126586,74.868934
+mangaluru-NqOMDdNl,Manchale,14.158652,75.068473
+mangaluru-NrzgcNQy,Badiyadka,12.588719,75.072006
+mangaluru-NuqkTdab,Siddapura,13.662553,74.910348
+mangaluru-NwGNQeQb,Ajjikallu,12.699091,75.203111
+mangaluru-OEgOVqvN,Nanthoor Junction,12.883947,74.863878
+mangaluru-OFBrldcn,Sokallu,12.663636,74.927523
+mangaluru-OFhtSlkX,Alakemajalu,12.783467,75.142316
+mangaluru-OGuCEFUQ,Thoudugoli,12.77608,74.923528
+mangaluru-OIlePzsI,Pandije,13.040163,75.163713
+mangaluru-OJfxWpnI,Bhatkal,13.99548,74.549317
+mangaluru-OUVWUdVb,Surambailu,12.642982,75.15412
+mangaluru-OVByksyG,Polali Cross,12.944859,74.934152
+mangaluru-OWWLhCoU,Kenchanur,13.686714,74.751808
+mangaluru-OYCaEIJN,Madoor,12.792785,74.86988
+mangaluru-OYVueehZ,Kagudde,12.925767,74.993436
+mangaluru-OZcZkENz,Inna,13.132568,74.83726
+mangaluru-Oajmrzkp,Jeppu Market,12.848186,74.849221
+mangaluru-OdywrNVe,Kalabagilu,12.949877,75.132866
+mangaluru-OjbjCHko,Gundyadka,13.221742,74.966693
+mangaluru-OjcXbUsK,Porkodi Temple,12.966709,74.861793
+mangaluru-OpQRNYkw,Kuthar,12.819264,74.878358
+mangaluru-OqkYUjCh,Santekatte,13.385517,74.738475
+mangaluru-OqtqtdGZ,Muchuru,13.021083,74.919288
+mangaluru-OuFWmOOZ,12 Miles,13.817343,74.785874
+mangaluru-OvtarhHY,Bairy Katte,12.745047,75.077436
+mangaluru-OwEXEUWl,Kodangai,12.773973,75.067029
+mangaluru-OwLhntvj,BC Road,12.881965,75.030782
+mangaluru-PIYBsHCX,Soorambail,12.596592,74.989621
+mangaluru-PIhCGLCt,Thirthahlly,13.690655,75.249676
+mangaluru-PJENusbF,Uppunda,13.821466,74.634176
+mangaluru-PLuvRlHM,Paladka,13.094301,74.941985
+mangaluru-PUlzMypP,Sunkadakatte,12.981456,74.900637
+mangaluru-PYEAwYgJ,Hemmadi,13.677379,74.699265
+mangaluru-PaIAcLYM,Nagara,12.777601,75.190033
+mangaluru-PdpUiqoB,Jamble,13.211046,75.273232
+mangaluru-PhJJILXE,Yedturpadav,12.955972,75.123704
+mangaluru-PuYXqdzi,Punchame,12.930873,74.965031
+mangaluru-PvvMoAxR,Ganeshpura Or Kaikamba,12.993787,74.834925
+mangaluru-PwYcGTWl,Kalavar,12.980515,74.854788
+mangaluru-PxsqWipu,Korangila,12.655258,75.187149
+mangaluru-PzVlbZJa,Konchar,12.975907,74.862197
+mangaluru-PzWBfVsq,Parari,12.925693,74.914446
+mangaluru-QAlRqUVL,Mudipu,12.802969,74.963741
+mangaluru-QApUYUqY,Saalethur School,12.788526,75.020044
+mangaluru-QBNPWHxK,Mancharu,13.040486,74.897141
+mangaluru-QBPbDXsH,Sunkasale,13.158191,75.446618
+mangaluru-QBjBCElk,Kanikatte-2,13.016938,74.896165
+mangaluru-QClmHWWP,Kaveshwara,12.928218,74.992468
+mangaluru-QEMjgJlr,Highway Cross Or Jeppinamogaru,12.851438,74.863604
+mangaluru-QHNLvvgN,Shimoga,13.930021,75.567959
+mangaluru-QIlWvIxn,Surathkal,12.988584,74.802453
+mangaluru-QTeMkzjZ,Alangar,13.122217,74.996308
+mangaluru-QVOqIniA,Pumpwell,12.862486,74.866715
+mangaluru-QXChZWbG,Kankanady Bypass,12.869613,74.858277
+mangaluru-QYKgPtwS,Yekkur,12.856611,74.867569
+mangaluru-QYqGKXVe,Madya,13.014202,74.814624
+mangaluru-QbbwGkKc,Janatha Colony Cross,12.981929,74.825162
+mangaluru-QbeYHRRB,Bajagoli,13.198729,75.071005
+mangaluru-QbrsshoP,Haleangady,13.045615,74.797515
+mangaluru-QbzsXTHU,KSRTC,12.886684,74.841436
+mangaluru-Qdhopgfr,Alangar,13.083587,74.995102
+mangaluru-QeNgFEMN,Bela,12.588977,75.017518
+mangaluru-QekzIBVo,Posaral,13.108132,74.896358
+mangaluru-QgtxSoqd,Mithakudi,12.81607,74.959148
+mangaluru-QhHekngN,Nataraj Theatre,12.987444,74.801156
+mangaluru-QihebQhn,Annalike,12.945736,75.040521
+mangaluru-QjxqJUFZ,Yellur,13.814273,74.776299
+mangaluru-QqiFkdYN,Pumpwell Circle,12.868372,74.86464
+mangaluru-QvjEkPtd,Bala Ottekayar Road Bus Stop,12.982722,74.82785
+mangaluru-QwIDqZSY,Kaniyoor,12.750186,75.037135
+mangaluru-QwnvdghI,Inoli,12.850727,74.954057
+mangaluru-QwtZvcCj,Jokatte Railway Gate Or KBS,12.960596,74.844327
+mangaluru-QzSXWZqM,Kumbashi,13.568869,74.699162
+mangaluru-QzWVPdCb,Chittur,13.73016,74.7666
+mangaluru-RDZKqiMr,Belthangady,12.990897,75.281795
+mangaluru-REUscwdU,Chippar,12.712208,74.997938
+mangaluru-RFUICyTF,Hosuru,14.098122,75.17241
+mangaluru-RFYgvAyt,Neermarga,12.893864,74.909561
+mangaluru-RFakyLoa,Hosangadi,12.706315,74.902901
+mangaluru-RFiymYmS,Nehru Nagar,12.777182,75.181552
+mangaluru-RHtkLkvO,Baikampady,12.956376,74.808258
+mangaluru-RIJpvCMW,Belluru,12.921116,74.986468
+mangaluru-RJDSOmdU,Kudabettu,13.227655,75.093958
+mangaluru-RLAHKCJy,Mijara,13.009136,74.968505
+mangaluru-RQWbHQAI,Yeljitha,13.840764,74.707809
+mangaluru-RRoMaXUb,Miyar,13.19575,75.039212
+mangaluru-RSspbEPv,Naguru,13.785032,74.638713
+mangaluru-RWQoBvXu,Porkodi Dwara,12.970044,74.872379
+mangaluru-RXxYsIhS,Kempu,12.729891,75.120222
+mangaluru-RcliMkad,Badkabail,12.927167,74.973611
+mangaluru-RhtJWPuV,Surathkal,12.990251,74.800006
+mangaluru-RhuzLKeQ,Kuthar Padav,12.819177,74.878838
+mangaluru-RiIJRUNV,Shedigudde Or PVS,12.875792,74.841592
+mangaluru-RmohzNiN,Alvas,13.023604,74.966429
+mangaluru-RnQXrPaO,Nanthoor Junction,12.883699,74.86353
+mangaluru-RnahjzlX,Eruvail,12.997852,75.010005
+mangaluru-RnxbItqJ,Manjarapalke,13.173507,74.89792
+mangaluru-RosbUuoC,Mallikatta,12.879857,74.857015
+mangaluru-RrQDbWzn,Kokrady,13.069705,75.168889
+mangaluru-RtcbxDCk,E-Gate,12.987746,74.852905
+mangaluru-RwpAkqcO,Kandlur,13.636461,74.765239
+mangaluru-SBpxhLaU,Karkala,13.213576,74.998412
+mangaluru-SCuzfaqa,Parkala,13.355074,74.806854
+mangaluru-SDUBTYcI,Kanchinadka,13.141479,74.792611
+mangaluru-SEQCOjiI,Ajjinadka,12.728055,75.137124
+mangaluru-SEwrzHpU,Bikarnakatte,12.884701,74.867636
+mangaluru-SHKbyXlh,Thoudugoli,12.776085,74.923562
+mangaluru-SHrbufiz,Manjanady,12.789907,74.90233
+mangaluru-SIHQQlDO,Kambadkone,13.803281,74.637977
+mangaluru-SJdULVIP,Mavinakatte,12.974193,75.076281
+mangaluru-SPtLKxOJ,Yedapadavu,12.993231,74.962393
+mangaluru-SQArBXsU,Inoli Padav,12.85079,74.953966
+mangaluru-SRJQDTha,Jyothi,12.87265,74.849187
+mangaluru-SSQnNjPi,Lalbagh,12.885034,74.838965
+mangaluru-STuJUYrI,Hanumangund,13.269565,75.155645
+mangaluru-SWCkMoRm,Pandije,13.040113,75.163715
+mangaluru-SWhLLGJS,Lalbag,12.69208,74.990456
+mangaluru-SaOSqgCL,Kuppepadav,12.973682,74.987771
+mangaluru-SalGUiOX,Hejamadi,13.110498,74.777732
+mangaluru-SbLajwmL,Kolnad,13.069065,74.796755
+mangaluru-SbiKeZjC,Bairy Katte,12.745026,75.077459
+mangaluru-SdZxuhfN,Nitk,13.011044,74.79311
+mangaluru-SePLgSRb,Krishnapura Yuvaka Mandal,12.999731,74.823051
+mangaluru-SeTPkhvS,Ajjikallu,12.69907,75.203083
+mangaluru-SgWfafRR,Mukka Or Srinivas  University,13.022677,74.790653
+mangaluru-ShBEIxeu,Kollur,13.860557,74.810039
+mangaluru-ShQZZjVz,P Moger,13.021892,75.039069
+mangaluru-SlKyRoVU,Muguli,12.719769,75.023157
+mangaluru-SpWhaOwx,Gerukatte,12.743918,74.901637
+mangaluru-SrRaaKOy,Guruvayankere,12.98514,75.253007
+mangaluru-SryRSVea,Kenjar,12.951588,74.868101
+mangaluru-SudpDtTp,Guruvayankere,12.985081,75.253123
+mangaluru-SyfQbvnp,Bedagudde,12.739787,74.993629
+mangaluru-TApQsDdK,Kankanady Circle,12.867344,74.857665
+mangaluru-TDjtwAdE,Adka,12.795779,74.857125
+mangaluru-TDyNgiUr,Kanyapady,12.586338,75.048599
+mangaluru-TIfKJSHI,Mulki,13.090785,74.787707
+mangaluru-TKbRUaca,Puthige,13.060884,74.978196
+mangaluru-TQGvrtfx,Kalavar,12.980548,74.854795
+mangaluru-TTBqnJJv,Odiyoor,12.73497,75.031263
+mangaluru-TWecRNgE,Moodushedde,12.929849,74.888617
+mangaluru-TXXOqHjs,K K Road,12.643125,75.145115
+mangaluru-TdbIsUZI,Davangere,14.467205,75.920136
+mangaluru-TdmThGMH,Moorugoli,12.779587,74.941466
+mangaluru-TimMsLBI,Sornadu,12.939083,75.035832
+mangaluru-TpiHnDvK,Perara,12.984543,74.912648
+mangaluru-TrjTikHA,Malar School,12.839867,74.933798
+mangaluru-TsVAoJVE,Bakrabaill,12.776555,74.992819
+mangaluru-TtwjtowK,Morgans Gate,12.848481,74.852496
+mangaluru-TxQlzoVS,Sokallu,12.663577,74.927692
+mangaluru-UEityZlg,Ukkuda,12.744339,75.103669
+mangaluru-UFHXGBRI,Light House,13.049438,74.805273
+mangaluru-UHSXzVqg,Kudtha Mugeru,12.774833,75.049121
+mangaluru-UJpzAeXt,Kuddupadavu,12.711288,75.106504
+mangaluru-ULqgJUXU,Naravi,13.122068,75.148107
+mangaluru-UMGSSEsz,Mary Hill,12.904938,74.8632
+mangaluru-UNNsTPXk,Hampankatta,12.867224,74.841581
+mangaluru-UWjgMnyP,ARALIMARA,14.475885,75.925553
+mangaluru-UWkypFhG,Paivalike,12.686532,74.984046
+mangaluru-UXUofbiD,Vitla Church,12.761921,75.0995
+mangaluru-UZyWoJEe,Parangipet,12.874288,74.957348
+mangaluru-UdjPKThY,Guyeda Padu,12.753413,74.987473
+mangaluru-UgGGaTqx,Suthrabail,12.812866,75.00635
+mangaluru-UgtPChwr,Kaikamba Gurupura,12.960558,74.933303
+mangaluru-UiAAoPoj,Puttur,12.761883,75.20427
+mangaluru-UizZsiTZ,E-Gate,12.987723,74.852926
+mangaluru-UkMQswYK,Netthila Padvu,12.767643,74.905675
+mangaluru-UkVigsIq,Kulur junction,12.92363,74.829893
+mangaluru-UqemVoVP,Kankanady Bypass,12.869491,74.8583
+mangaluru-UsXGvKWY,Deepak Petrol Pump,12.949319,74.810465
+mangaluru-UtrLKYHJ,Nacha Padavu,12.781018,74.948166
+mangaluru-UvfmYuIN,Posottu,12.718401,74.896153
+mangaluru-UyDoyQZF,Mudimar,12.756379,74.907144
+mangaluru-UydYmtPm,Mangalpete,12.993689,74.838343
+mangaluru-VBjplmts,Abragudige,13.178695,75.427406
+mangaluru-VETFdLii,Hoohakuva Kallu,12.789743,74.963706
+mangaluru-VEitGrnF,Mangalore,12.864355,74.838162
+mangaluru-VHqtDBWE,Hampankatta,12.867234,74.841577
+mangaluru-VOerswbY,Mallikatta,12.879838,74.857467
+mangaluru-VPIogBir,Nacha Padavu,12.781057,74.94814
+mangaluru-VQyKRFEa,Yellur,13.814345,74.776311
+mangaluru-VXpEApGw,Saradka,12.685799,75.112689
+mangaluru-VdRfhous,Krec,13.011588,74.792949
+mangaluru-VeFOGSuK,Siddakatte,12.994892,75.053416
+mangaluru-VmsYimdl,Kone Hosur,14.087066,75.280931
+mangaluru-VpzrCitK,Jennal,13.773152,74.79354
+mangaluru-WALmvMWU,Mangalpete,12.993687,74.838384
+mangaluru-WCxewWcl,Light House,13.049249,74.805593
+mangaluru-WEhRPbav,Kompadavu,13.01033,74.926348
+mangaluru-WEmTrHgs,Bajpe,12.980529,74.884373
+mangaluru-WFndbqhJ,Vasre,13.847543,74.681446
+mangaluru-WJTftAcu,Beedu,12.713327,75.183191
+mangaluru-WJeFmAjY,Valencia,12.864697,74.858115
+mangaluru-WKUrMqBR,Pavanje,13.035272,74.793568
+mangaluru-WNpCmkYj,Muduperar,12.977113,74.92242
+mangaluru-WQgakbqr,Machimale,12.737065,75.200277
+mangaluru-WSJjwGJr,Kudabettu,13.227648,75.093913
+mangaluru-WSbDyzOV,Paldane,12.893876,74.894514
+mangaluru-WYdTZqMu,Parangipet,12.874407,74.95736
+mangaluru-WZJsKbJK,Javali,13.165212,75.485353
+mangaluru-WdpRzaPG,Peruvaje,12.751371,75.144374
+mangaluru-WekrSLDZ,D G Katte,12.79177,74.944363
+mangaluru-WiRtOnMs,Haleangady,13.046434,74.797577
+mangaluru-WigYOspr,Sampli,13.16851,75.459484
+mangaluru-WjIuKsxe,RAILWAY STATION,14.467205,75.920136
+mangaluru-WjkDmokS,Andinje,13.056653,75.167051
+mangaluru-WkLpQGol,Bunts Hostel,12.876627,74.848025
+mangaluru-WlYaZVSK,Mangalore,12.885523,74.839157
+mangaluru-WmLSULYR,Yedapadavu,12.995383,74.962495
+mangaluru-WmynjzTl,Parladka,12.749684,75.2054
+mangaluru-WnwQLzGp,Kanyana,12.744314,75.05057
+mangaluru-WnzkwrPt,Gilalgundi,14.076186,75.265913
+mangaluru-WpaLzFYf,Karimbila,12.602334,75.071383
+mangaluru-WqrdHvGG,Basrur,13.6306,74.738241
+mangaluru-WsQQqcWd,Soorinje,13.025209,74.840938
+mangaluru-WtXGzDON,Uppunda,13.821492,74.634333
+mangaluru-WtvCoJlt,Mooru Kaveri,13.06587,74.860253
+mangaluru-WvWoevBq,Kanthadka,12.742726,75.092167
+mangaluru-WwLdkHpr,Badkabail,12.927169,74.973555
+mangaluru-WwUbaSFX,S K Boarder,13.284551,75.140987
+mangaluru-WwaxJSXZ,Mundadka,12.915989,74.996386
+mangaluru-WxMGObgW,Kalavaru Cross,12.980456,74.854695
+mangaluru-XAUjWCaX,Nelligudde,13.206055,74.899034
+mangaluru-XCefXMgV,Kundapura,13.625492,74.693542
+mangaluru-XDvFnwkD,Kaikamba Bikarnakatte,12.883081,74.873122
+mangaluru-XIYGtPai,Inoli Temple,12.861053,74.953908
+mangaluru-XJantaOW,Kottara Cross,12.897344,74.841838
+mangaluru-XKWddKzT,Natekal,12.802768,74.902427
+mangaluru-XKfzeZIJ,Gantalkatte,13.059867,75.048994
+mangaluru-XNPqSouz,NEW BUS STOP,14.460154,75.930886
+mangaluru-XNpUddrR,Thodar,13.032885,74.965959
+mangaluru-XQQdsvMC,Ganeshpura Or Kaikamba,12.993779,74.834949
+mangaluru-XRXLLSyX,Kavalkatte,12.932426,75.135961
+mangaluru-XSWezXxg,Attegoli,12.676543,74.96492
+mangaluru-XVOzvbhk,Sastana,13.470265,74.71381
+mangaluru-XWjXToAf,Thallur,13.65582,74.708829
+mangaluru-XXmSrNXl,Beeri,12.787147,74.860116
+mangaluru-XXoptaWK,Parkala,13.354943,74.806851
+mangaluru-XZaVralz,Gadi,12.676473,75.114613
+mangaluru-XZalBuTY,Yaduru,13.694945,75.078041
+mangaluru-XcJxGeMj,Balavina Gudde,13.059608,74.840696
+mangaluru-XcTxfFNY,Kana 2,12.980484,74.81934
+mangaluru-XgviKtRn,Moodu Palimar,13.136973,74.822025
+mangaluru-XlvBSEKp,Sunkasale,13.158191,75.44666
+mangaluru-XnIUwJYd,Katipalla,13.003129,74.830731
+mangaluru-XtaqUubS,Gilalgundi,14.076283,75.265853
+mangaluru-XxYmDsQq,Salethur Junction,12.791601,75.025415
+mangaluru-XxZxdkaF,Sunkandakatte,12.732724,74.999104
+mangaluru-Xxlfsadk,Kodyadka,13.091121,74.956051
+mangaluru-XzSaxxHq,Hanumangund,13.269531,75.155651
+mangaluru-YArKCKuV,Alangar,13.082957,74.99646
+mangaluru-YCABvOTi,Venoor,13.014815,75.137876
+mangaluru-YDCEJrZE,Attegoli,12.676519,74.964982
+mangaluru-YDevHZaE,Maira,12.727477,75.108554
+mangaluru-YFopCqQR,Bantwala,12.901267,75.041228
+mangaluru-YJXDBiOE,Manjarapalke,13.173609,74.897839
+mangaluru-YKJAVvVg,Ujjody,12.865082,74.866164
+mangaluru-YMsoRxxM,OLD RTO,14.450374,75.908707
+mangaluru-YNVeCuoR,Gudeyangadi,13.08727,74.963121
+mangaluru-YPPCbaqf,Kumsi,14.053339,75.39967
+mangaluru-YQZFofYc,Tharemar,12.962258,74.97795
+mangaluru-YTOAVoMn,Kandlur,13.636504,74.765242
+mangaluru-YTppwdkK,Harman,13.745308,74.777247
+mangaluru-YURLqwfl,Kota,13.52476,74.705829
+mangaluru-YXRuRhsr,Bekuru,12.670299,74.940847
+mangaluru-YYkWggfU,Birav,13.043966,75.023969
+mangaluru-YZlwVPwd,Ampar,13.64753,74.82264
+mangaluru-YaEmIlQC,Gurupura,12.93969,74.928546
+mangaluru-YhwOjsQc,Ajjinadka,12.728026,75.137167
+mangaluru-YrbIsNRc,Sulthan Battery,12.889577,74.821524
+mangaluru-YtqTARSY,Badanaje,12.769084,75.120672
+mangaluru-YvybbKBZ,Kanikatte-2,13.01695,74.896207
+mangaluru-YxjTuhVH,Permude,13.000204,74.855392
+mangaluru-YxrHMluV,Kherani F A,25.848526,92.884032
+mangaluru-YyImfScN,Benjana Padav,12.902429,74.986936
+mangaluru-YzTtGmBp,Bikarnakatte,12.884933,74.866937
+mangaluru-YzspyJjI,Kudroli,12.876644,74.833331
+mangaluru-ZApItjvq,Kadegoli,12.869472,74.972903
+mangaluru-ZBinzqLo,Kolnad,13.069347,74.796855
+mangaluru-ZDFMsJUv,Kordel,12.981629,74.980175
+mangaluru-ZDoYpcPO,Ampar,13.647525,74.822707
+mangaluru-ZEPFctZR,Nandigudda,12.855416,74.853616
+mangaluru-ZIyfNumZ,Shiroor,13.917438,74.60082
+mangaluru-ZKEbOhWx,School Gate,12.993391,74.839793
+mangaluru-ZLKyVCau,Nitte,13.185633,74.939993
+mangaluru-ZNGnDBgW,Kudtha Mugeru,12.774824,75.049171
+mangaluru-ZPejGaLP,Saligrama,13.496698,74.710218
+mangaluru-ZQpMWdAx,Thokkottu,12.818739,74.859895
+mangaluru-ZTncknId,Manipal,13.352502,74.787452
+mangaluru-ZVBhRmTN,Ganjimutt,12.971653,74.944994
+mangaluru-ZVavMSRK,Thoudugoli Cross,12.786874,74.914868
+mangaluru-ZWBsrkSQ,Kanikatte-1,13.010271,74.893996
+mangaluru-ZWpEVqbd,Uchila,12.778296,74.864232
+mangaluru-ZomFzwqB,Bejanapadavu,12.904774,74.984963
+mangaluru-ZoxbuetR,Thondle,13.838301,74.721328
+mangaluru-ZuEiumoJ,Chowki,12.732608,74.897138
+mangaluru-ZwrARvfT,Daigoli,12.751251,74.962263
+mangaluru-aAIDBrMB,Santhoor,13.151372,74.839538
+mangaluru-aBvNToGQ,Kuthar Padav,12.817421,74.879815
+mangaluru-aCRUsZuq,Kambla Padav,12.813252,74.939193
+mangaluru-aClKCNTN,Kaje Padav,12.76828,74.988505
+mangaluru-aHbwkQNu,Tekkatte,13.550968,74.701481
+mangaluru-aINKjmFm,Maravanthe,13.710738,74.642078
+mangaluru-aJTUlcBA,Yeljitha,13.840706,74.707745
+mangaluru-aKGAgfbe,Belli Bettu,13.16096,74.812647
+mangaluru-aNdpMJTC,Thuminad,12.749849,74.879757
+mangaluru-aOLPktlN,Thokur,12.970162,74.826613
+mangaluru-aOrsCdxG,Kolya 2,12.798951,74.857085
+mangaluru-aPGwCBxn,Adka,12.751483,75.032923
+mangaluru-aPXypcGm,Kadandale,13.107834,74.917406
+mangaluru-aPXzVMOG,Kallakatta,12.792359,74.901808
+mangaluru-aRfufmYw,Chilimbi,13.150218,74.991717
+mangaluru-aShSzMrh,Neerude,13.025862,74.906417
+mangaluru-aTYVfQQm,Srinivas College Or Amrith Theatre,12.853618,74.84078
+mangaluru-aVTMNmJz,Jokatte Railway Gate Or KBS,12.960798,74.844398
+mangaluru-aWDSkzkK,Muligadde,12.711559,75.019046
+mangaluru-aWIAvszq,Kairabettu,13.21128,74.895942
+mangaluru-abUvmMwY,Kavoor Junction,12.925927,74.858379
+mangaluru-abkTQCij,Gorigudde,12.861281,74.866797
+mangaluru-abwnALSF,Pallathadka,12.615126,75.079761
+mangaluru-abxxKRRI,Kuttikola,12.889509,74.915481
+mangaluru-adEqsPsS,Moodla Or  Mungar,12.959106,74.835206
+mangaluru-adlsCaZY,Kanyapady,12.586381,75.048581
+mangaluru-aeqmTwHD,Masthikatte,13.73722,75.027647
+mangaluru-afRxqAnx,Derlakatte,12.808537,74.894586
+mangaluru-agOHmlxB,Doopada Katte,13.194674,74.971959
+mangaluru-aiyMsMaf,Nanthoor Junction,12.883363,74.863559
+mangaluru-akjimjgc,Mallikatta,12.879847,74.857008
+mangaluru-akwksAnA,Mudugaru Katte,12.791898,74.982042
+mangaluru-anlJbmUe,Kelagur,13.164604,75.456629
+mangaluru-aocqUSUB,Mallikatta,12.879583,74.85876
+mangaluru-auSMsnbV,Angaragundi,12.95759,74.822464
+mangaluru-auqWSsAy,Pomar Padavu,13.014723,74.94071
+mangaluru-avdsHiCb,Katipalla,13.003162,74.830952
+mangaluru-ayVqZZNg,Ayyappa Mandira Mullakad,12.913272,74.855468
+mangaluru-ayggmnED,7th Block Krishnapura,12.996669,74.814994
+mangaluru-ayjZfUsG,Ira,12.813101,74.995699
+mangaluru-ayunmylq,Manchi Katte,12.817162,75.028431
+mangaluru-bESIwkQE,Kalpane Pachinadka,12.908093,74.99206
+mangaluru-bHyuwROZ,Nainadu,12.970564,75.150611
+mangaluru-bIkQZRku,Adyandka,12.695798,75.107134
+mangaluru-bJpLOLeF,Nagori,12.869968,74.874566
+mangaluru-bNSBmpeG,K C Road,12.769988,74.868509
+mangaluru-bPBnFqvh,Kulur,12.925832,74.82816
+mangaluru-bPYtYCtm,Kotekar,12.789493,74.859253
+mangaluru-bPZTmIAv,Kottara,12.905401,74.835953
+mangaluru-bPqpPgif,Kalavaru Cross,12.980473,74.854759
+mangaluru-bUUhfqJz,Kottara Chowki,12.910448,74.835934
+mangaluru-bVHamrGx,Kuttikola,12.889483,74.915468
+mangaluru-bXPMPjYs,Hosangady,13.698973,74.959063
+mangaluru-bbuELKkY,Jamble,13.211017,75.273214
+mangaluru-bfPzXwxt,Choradi,14.074195,75.34924
+mangaluru-bibeGEag,Anandapura,14.077284,75.212975
+mangaluru-bjRPVgHp,State Bank Bus Stop,12.862529,74.836676
+mangaluru-bnOEIxCa,Kadengodi,12.701823,74.992778
+mangaluru-bpTKhVhH,Kulur junction,12.923416,74.829813
+mangaluru-bqHeLXcG,Arasikatte,13.111952,75.161472
+mangaluru-bwTfiOFm,B T Road,13.103117,74.920934
+mangaluru-bxVnvEed,Mahadeva Temple Marvoor,12.943503,74.867586
+mangaluru-bxllnkeD,Baluru,13.144658,75.508035
+mangaluru-cDQhORAU,Pes Clg,13.963498,75.510133
+mangaluru-cDfqMGOz,B T B,13.159608,75.498551
+mangaluru-cEfhgsyl,Baithurli,12.896216,74.890272
+mangaluru-cGLUfvES,Muragimata,14.068473,75.219126
+mangaluru-cIqEtndA,Nekkere Or Manjanady,12.788213,74.911996
+mangaluru-cIyckijF,Kaje Padav,12.768318,74.988515
+mangaluru-cJAEeFhK,Saradka,12.685766,75.112692
+mangaluru-cJqQQWkS,Pandit House,12.820483,74.872588
+mangaluru-cLLoQSnb,B H Post,13.155071,75.504696
+mangaluru-cMBepUNe,Belluru,12.921164,74.986571
+mangaluru-cMSGPiUw,Kankanady,12.868099,74.85773
+mangaluru-cOVlSGDW,Nitte,13.185586,74.940036
+mangaluru-cPVxZmbz,Gurupura Kaikamba,12.94753,74.923109
+mangaluru-cRgqvMRM,Government Hospital Or Kambala Padauv,12.850094,74.950397
+mangaluru-cYLSloQr,Baithurli,12.896049,74.88998
+mangaluru-cakYmSWd,Masthikhan,13.171135,75.434866
+mangaluru-ccrTfotk,Ukkinadka,12.628457,75.096197
+mangaluru-cgSKFJay,Kumble,12.59318,74.944306
+mangaluru-cgqrItAh,Malar School,12.840684,74.933717
+mangaluru-cjvnQZxo,Koila,12.955395,75.041043
+mangaluru-cnOFcMHY,Gadikallu,14.073949,75.275664
+mangaluru-cpncLsPa,Kolya 2,12.798997,74.857219
+mangaluru-cqelGtwW,Nirchal,12.585557,75.035291
+mangaluru-cqgSKRej,Pavoor Panchayath,12.850503,74.939162
+mangaluru-crGxfYVT,Kateel,13.045007,74.870354
+mangaluru-crPcwIDM,Kudupu Temple,12.904013,74.893076
+mangaluru-cswXFQll,Kolathamajal,12.946375,74.991343
+mangaluru-ctOyASyC,Trasi,13.690372,74.651994
+mangaluru-cvGUEgeJ,Baithurli,12.896213,74.890301
+mangaluru-czGHgxSI,S Codi,13.05985,74.823457
+mangaluru-dCGVriqc,Nonaal,12.955859,74.988488
+mangaluru-dDJkdXoE,Umanottu,13.003133,75.090927
+mangaluru-dGMrnAmj,Baikampady,12.956677,74.808086
+mangaluru-dGYXeRvr,Hirebail,13.195663,75.412363
+mangaluru-dHAXHBNi,BIT College,12.846722,74.956005
+mangaluru-dHluayfE,Dewasya,12.72498,75.198377
+mangaluru-dOUQPbum,Deraje,12.716437,75.184546
+mangaluru-dPPgQtEu,Meramajal,12.8873,74.94923
+mangaluru-dTCdabXh,Mayyadi,13.854755,74.645706
+mangaluru-dTXlgyBh,Vittla,12.76378,75.102504
+mangaluru-dTqmJiVY,Kagudde,12.925778,74.993409
+mangaluru-dUUkdRdL,Rayee,12.964728,75.046195
+mangaluru-dWyhncIK,Pomar Padavu,13.01471,74.940675
+mangaluru-dXHmRMBE,Krishnapura Yuvaka Mandal,12.999746,74.823043
+mangaluru-dYXLgBXp,Sheethangoli,12.589221,75.001765
+mangaluru-dcjYBJnV,Alangar,13.122313,74.995971
+mangaluru-ddxwtokT,Konde Padav,13.016579,75.01187
+mangaluru-dfPVzLWl,Panambur,12.943634,74.813794
+mangaluru-dkiktsyk,Mavinakatte,12.974169,75.076277
+mangaluru-dlCIhMEH,Kudru School,12.832072,74.860257
+mangaluru-dmXdRRgd,K Kalkar,13.221946,74.896585
+mangaluru-dnHwWbIg,Galigopura,12.630239,75.122597
+mangaluru-dnIGOzuD,Swarga,12.636642,75.139736
+mangaluru-dpHtQJHC,Konde Padav,13.016603,75.011838
+mangaluru-dsIONlvN,Golihole,13.830756,74.744801
+mangaluru-dsMKfhaV,Kote,12.636668,75.115022
+mangaluru-dujXMUnW,Paladka,13.094263,74.941953
+mangaluru-dzXSAXnF,Mangaladevi Bus Stop,12.8494,74.846276
+mangaluru-eAFTKjgS,Mangalore KSRTC Bus Stand,12.885469,74.841729
+mangaluru-eEWKKLcl,Yeyyadi,12.898258,74.859584
+mangaluru-eJKIQuZm,Halekatte,13.186376,74.920355
+mangaluru-eKlvgzFU,Shiroor,13.917478,74.601157
+mangaluru-ePipoUDT,Jodu Katte,13.197557,75.016599
+mangaluru-eRGtPtxN,Kannur,12.866798,74.906432
+mangaluru-eURusQDl,Kulur junction,12.923495,74.829781
+mangaluru-eWwWKFyM,Unity Hospital Or Highland,12.866984,74.854068
+mangaluru-eaLrBPzz,Karambar,12.961436,74.871139
+mangaluru-ehhdDRcd,Mallikatta,12.879847,74.857008
+mangaluru-eiSCUpIg,Jambekoppa,14.112768,75.148177
+mangaluru-ejrQDoIP,Mooru Kaveri,13.06602,74.859808
+mangaluru-ekMpwhKz,Adka Hall Or Vigneshwar,12.95659,74.817844
+mangaluru-ekyFRhIr,Udupi,13.342738,74.747426
+mangaluru-elFuUzEm,Gerukatte,12.743924,74.90161
+mangaluru-elWFkaLf,Kukkundur,13.260922,74.963225
+mangaluru-emLFxJqF,Bakrabaill,12.776271,74.992913
+mangaluru-emXyivTM,Perla,12.644602,75.108128
+mangaluru-enWznzlt,Andinje,13.056703,75.167077
+mangaluru-eoJeNIwy,Golikatte,12.632251,75.129464
+mangaluru-eoTcuNYB,Angaragundi,12.957589,74.822386
+mangaluru-eopcjJGB,Kuriyala,12.939926,75.016804
+mangaluru-epWKTvrN,Kottara Chowki,12.911206,74.835833
+mangaluru-erAbfeRF,Hokkadi,13.002324,75.07328
+mangaluru-esvgTctV,Agardande,13.185289,74.821059
+mangaluru-evcQgZJC,Perla,12.644598,75.108158
+mangaluru-evmuPTKn,Bhagavati,13.207702,75.192482
+mangaluru-ewzsbRWw,Halkal,13.828003,74.801576
+mangaluru-eyzRoEgq,Ambika Nagar,12.923895,74.845613
+mangaluru-ezoKlXEz,Marakada,12.934724,74.858926
+mangaluru-fAVTnotz,Uppalige,12.683322,75.206246
+mangaluru-fEZUDUaJ,Gandhi Nagara Junction,12.925104,74.852997
+mangaluru-fEwzKcKr,Kudukoli,12.975696,75.049453
+mangaluru-fHKXckOJ,Kadari,13.208834,75.083327
+mangaluru-fJfRysjp,Padrangi,12.98472,74.974472
+mangaluru-fMFZrOSB,Kengangonda,13.195934,75.291986
+mangaluru-fMSJSrRV,KPT Junction Or Akashvani,12.890655,74.854112
+mangaluru-fOPVyDpd,Jeppinamogaru 3,12.846284,74.859731
+mangaluru-fRYksxqD,Lalbagh,12.885034,74.838965
+mangaluru-fTLxPLUi,K Manjeshwr,13.760465,74.637356
+mangaluru-fTMcvuPF,Kundadka,12.759678,75.138073
+mangaluru-fVcIEqGK,Baikampady,12.951385,74.809394
+mangaluru-fXzabneu,Edur,13.754297,74.782762
+mangaluru-fYGNqVdt,Bannadka,13.10134,74.998909
+mangaluru-fZTocsPr,Kottara,12.905252,74.835781
+mangaluru-faSNgCuM,Baithurli,12.89604,74.890034
+mangaluru-fbNbOtOS,Ulluru,14.139432,75.107646
+mangaluru-fcurCBdY,Renja,12.6657,75.198188
+mangaluru-febCBAaj,Kelagur,13.164606,75.45666
+mangaluru-ffNaIJkO,Porkodi Temple,12.966725,74.86179
+mangaluru-ffqpQwop,Maada,12.739782,74.885632
+mangaluru-fhEBpxcZ,Paldane,12.893595,74.895126
+mangaluru-fiiXpOGa,Madanthyar,12.950511,75.187211
+mangaluru-fjMcCqYI,Boliya,12.958202,75.009127
+mangaluru-flAWFqhc,Nadthikal,13.021647,75.146709
+mangaluru-flGgcohV,Kuthethur,13.004632,74.848133
+mangaluru-fnMyKNin,Mukka Or Srinivas University,13.022671,74.790498
+mangaluru-foaLqaIx,Bajalakeri,12.76452,74.946786
+mangaluru-foticmoJ,Lamina,13.189484,74.955134
+mangaluru-frftsocf,Daigoli,12.751226,74.962231
+mangaluru-ftGJXspW,Soorambail,12.596632,74.98975
+mangaluru-fwNNINVP,Alvas,13.023648,74.966593
+mangaluru-fxDcCMvS,Kuntalpady,13.195994,74.986947
+mangaluru-fxOhlSTM,Golihole,13.830708,74.744761
+mangaluru-fxfirnDl,Madaka,12.836772,74.892279
+mangaluru-gBqxHjXQ,Bettampadi,12.663488,75.193054
+mangaluru-gEcfOdtX,K Manjeshwr,13.76044,74.637175
+mangaluru-gFFygBna,CISF,13.001212,74.847749
+mangaluru-gFhdYUSF,Sampigekhan,13.176067,75.429993
+mangaluru-gKtnFYtz,Padubidri,13.14077,74.772096
+mangaluru-gLlVJifJ,Thokkottu Cross,12.817145,74.858604
+mangaluru-gMINifYF,Muchuru,13.020874,74.919267
+mangaluru-gNkMKmao,Ganjimata,12.976692,74.95192
+mangaluru-gOdtMlZc,Chelairu,13.02241,74.810841
+mangaluru-gPsIsRkU,Shriram,13.209351,75.340164
+mangaluru-gSiEuMCC,Bailur,13.284464,74.920277
+mangaluru-gTjCtxOQ,BASF,12.981327,74.822934
+mangaluru-gUDpyFSw,Bajpe,12.980571,74.884336
+mangaluru-gVVWgITb,Jokatte,12.967246,74.846802
+mangaluru-gWiTiibv,Jarkala,13.269523,74.94754
+mangaluru-gXPFyIGt,Kannur,12.86662,74.906657
+mangaluru-gXRSEhzM,Bantwala,12.901312,75.041778
+mangaluru-gbJSPojR,Post Office Baikampady,12.955533,74.813163
+mangaluru-gbWJNuuh,Daddi,13.0128,74.951523
+mangaluru-gciLIqet,Hosapatna,12.978937,75.131991
+mangaluru-ggLwdzXo,Munchur,13.00833,74.806592
+mangaluru-ggXAKwXB,BC Road,12.882171,75.03074
+mangaluru-gjUUdJrW,Nandigudda,12.854792,74.853769
+mangaluru-gjiuutFX,Alike,12.728526,75.088368
+mangaluru-gmnCFwRn,Vamadapadav,12.96118,75.094676
+mangaluru-gngslyKB,Ayanur,14.009788,75.437138
+mangaluru-gtHshlce,Santhoorkopla,13.151169,74.845509
+mangaluru-gvfJMyEY,Honnali,14.237021,75.649204
+mangaluru-gvqpbkgq,AVK,14.46431,75.921736
+mangaluru-gzlgUsoK,Levell Or Bolar,12.846553,74.842103
+mangaluru-hBSqfQAb,K Padavu,13.223907,74.927696
+mangaluru-hCwaGVhy,Mala,13.237805,75.107873
+mangaluru-hIwuXkzN,Nandalike,13.186664,74.897155
+mangaluru-hIyUtEiW,Kulshekara,12.885421,74.88187
+mangaluru-hLJXJKXd,Maripalla,12.87017,74.969797
+mangaluru-hLzPSmgS,Bandasaale,12.931249,75.037666
+mangaluru-hNMKWSyZ,Kilorce,13.062347,75.168203
+mangaluru-hNVLToiG,Kota,13.524693,74.705946
+mangaluru-hSqDDhuC,G Kodige,13.214718,75.379122
+mangaluru-hTQfdoIn,Bannadka,13.101365,74.998762
+mangaluru-hVkRTJVU,Muguli,12.719742,75.023158
+mangaluru-haJLVHmD,Vamadapadav,12.9612,75.0947
+mangaluru-hahsFJqp,Mission Compound,12.833346,74.91572
+mangaluru-heQXWfQV,Attur,13.212543,74.973055
+mangaluru-hgsLrijT,CPCRI,12.766923,75.11808
+mangaluru-hhnhxDJD,Kuntikana,12.899489,74.844034
+mangaluru-hiFYBOPc,T B Hospital Or Pilikula,12.923062,74.897709
+mangaluru-hlRLsMHw,Moodbidri Bus Stand,13.068168,74.995881
+mangaluru-hnWddiKf,Kodikal Cross,12.914063,74.834888
+mangaluru-hoXJoOXr,Halkal,13.828018,74.80159
+mangaluru-htwhgHxJ,Kaimara,13.66543,75.180385
+mangaluru-htyIGbqS,Kathiatoli,26.186235,92.736108
+mangaluru-hyiBoRQZ,Kolathamajal,12.941012,74.990165
+mangaluru-hymkZNfy,Mularapatna,12.953872,74.994907
+mangaluru-hzMrmZPi,Muragimata,14.068456,75.219056
+mangaluru-iAOqYXlM,Honnali,14.237138,75.649171
+mangaluru-iAavyXYf,Kana 1,12.980674,74.817268
+mangaluru-iGVGdrSw,Kabaka,12.78603,75.156549
+mangaluru-iGnExnww,Bayar,12.70586,75.010907
+mangaluru-iKttKXev,Brahmavara,13.436479,74.743927
+mangaluru-iKyuAwYl,Padavinangady,12.912236,74.869286
+mangaluru-iLcGYGJt,Siddakatte,12.99488,75.05337
+mangaluru-iMFkZfiD,Sankalkariya,13.100589,74.877352
+mangaluru-iMeKXTIj,Kodangai,12.773824,75.067375
+mangaluru-iNjbYTiO,Kadambu,12.77217,75.081745
+mangaluru-iNxPomOf,Jarkala,13.26954,74.947478
+mangaluru-iOuDbJGk,Mullikatte,13.688522,74.674816
+mangaluru-iTlbaecc,Shanti Nagara,12.924039,74.848518
+mangaluru-iUdRNxkf,NITK Or KREC No 2,13.012457,74.792929
+mangaluru-idBvHvzp,Nekkere Or Manjanady,12.788191,74.911905
+mangaluru-ifjurPqF,Lalbag,12.692051,74.990461
+mangaluru-igYaTzba,P Moger,13.021863,75.039061
+mangaluru-iiBYqFqm,Baluru,13.144627,75.508024
+mangaluru-ijFFPVwM,Permude,13.003533,74.881034
+mangaluru-inEPubQy,Nalybeedu,13.204238,75.28435
+mangaluru-ioEefgVD,Adyandka,12.695767,75.107121
+mangaluru-iphzWYiG,Ambika Road,12.808688,74.858483
+mangaluru-itJxxmEg,Karla Bypass,13.196184,74.995967
+mangaluru-ixhaxxMB,Amtadi,12.898652,75.013771
+mangaluru-ixjZBGDQ,Shantigudda,12.978881,74.858749
+mangaluru-iyIuZnpv,Haleangady,13.045511,74.797654
+mangaluru-izzXckXS,Ira Site,12.809818,74.985
+mangaluru-jBCcpOrt,Nadthikal,13.021633,75.146732
+mangaluru-jCWEXEhG,Urwa Market,12.889116,74.83086
+mangaluru-jFatlBFS,Kaveshwara,12.928244,74.992482
+mangaluru-jFitInGC,Boliyar,12.830203,74.965255
+mangaluru-jGCWLlpe,Kelarai Cross,12.894806,74.906263
+mangaluru-jImmJZXF,Manchi Katte,12.817319,75.02841
+mangaluru-jJxfuweE,Urwa Store,12.900049,74.835754
+mangaluru-jKLPXBZn,Krec,13.011402,74.792722
+mangaluru-jOJmZQsl,Udupi,13.342061,74.747004
+mangaluru-jPLVDgjV,Jodu Katte,13.197448,75.016535
+mangaluru-jSQHdYOE,KPT Junction Or Akashvani,12.890665,74.854452
+mangaluru-jWDEmLGV,Naikankatte,13.813767,74.634953
+mangaluru-jWIXmkNj,Aaanekall,12.750786,74.995062
+mangaluru-jWLViAYn,Samse,13.190019,75.333218
+mangaluru-jZFcPAAJ,Thodar,13.032926,74.965953
+mangaluru-jfkIgMRc,Kalladi,12.985766,75.001538
+mangaluru-jhOzTyew,Bhagavati,13.207732,75.192493
+mangaluru-jhikTuPr,Kundapura,13.623672,74.692317
+mangaluru-jiwkDORX,Permude,13.000197,74.855417
+mangaluru-jkDFIayG,Pumpwell Circle,12.868657,74.864121
+mangaluru-jkPlMqTY,Moodla Or Mungar,12.959106,74.835206
+mangaluru-jlsxOePi,Hosapatna,12.978986,75.131976
+mangaluru-jmfmKpAA,Ambika Road,12.808665,74.858343
+mangaluru-joVkMbeH,Jadkal,13.798003,74.80467
+mangaluru-joYhZyOi,Kambalabettu,12.777413,75.128956
+mangaluru-jtQZXRun,Chota Gate,12.997383,74.844038
+mangaluru-jyNIKcla,Kattathila,12.786832,75.009002
+mangaluru-jyeGYXYV,Kalpane Benjanapadav,12.91324,74.992877
+mangaluru-jzzONkWV,Nagoan,26.34798,92.68373
+mangaluru-kAjYhJFU,S Codi,13.059984,74.823399
+mangaluru-kBLecyxL,D Gate,12.9923,74.856804
+mangaluru-kCMRfeDN,L Safari,13.973802,75.493813
+mangaluru-kCQKwzVi,Kote,12.63669,75.115037
+mangaluru-kCuScqyz,Balekan,13.20807,75.382535
+mangaluru-kHKBhqeu,Bunts Hostel,12.876768,74.848089
+mangaluru-kHVhWEYr,Bajpe,12.981034,74.892965
+mangaluru-kMyCqwNh,Babbukatte,12.820114,74.869863
+mangaluru-kWEnzGWr,Padu Panambur,13.056649,74.797178
+mangaluru-kWeLhFos,Karambar School,12.957197,74.871241
+mangaluru-kYDzcWnb,B H Post,13.15508,75.504749
+mangaluru-kZFOAsho,Sornadu,12.939171,75.035839
+mangaluru-kZIqruEg,Ayanur,14.009818,75.437026
+mangaluru-kaBAbfPL,Kompadavu,13.01029,74.926359
+mangaluru-kaamKdlp,Gadi,12.676471,75.114638
+mangaluru-kcdVPZvD,Kapu,13.230137,74.746738
+mangaluru-kcwGsAsX,Mudimar,12.756363,74.90717
+mangaluru-kdpRPLPn,Gurupura,12.939709,74.928538
+mangaluru-kgDcsFWI,Saligrama,13.497186,74.710648
+mangaluru-kgjCnIIm,KSRTC,12.885906,74.841404
+mangaluru-khUADQfs,Mundkoor,13.126556,74.86891
+mangaluru-khbrbqUr,Hokkadi,13.002311,75.073291
+mangaluru-khleKqNw,Lady Hill,12.889128,74.83499
+mangaluru-khwkhKWw,Tharigudde,12.907375,74.912797
+mangaluru-klsdfAKl,Bettampadi,12.663516,75.193055
+mangaluru-kpjzMLUc,Neere,13.299202,74.90113
+mangaluru-kxAafxOE,Ulluru,14.139364,75.107771
+mangaluru-kxEfbZZn,Tharemar,12.962258,74.977911
+mangaluru-kyRWyeKB,Mabhukala,13.456631,74.712268
+mangaluru-lAfqajLb,Pariyalthadka,12.724461,75.15133
+mangaluru-lBrHjlTQ,Karimbila,12.602378,75.071354
+mangaluru-lByITqgK,Kulur junction,12.923286,74.829688
+mangaluru-lCdPuqdU,Maarnabailu,12.859407,75.039208
+mangaluru-lGWuxhGv,Sunkadakatte,12.750998,74.948104
+mangaluru-lHoQjvox,Nirchal,12.585535,75.035212
+mangaluru-lIsrpvBP,Kunti Bail,13.198063,75.032095
+mangaluru-lKUezOGS,Hejamadi,13.1104,74.777779
+mangaluru-lKXsURGs,Lorettopad,12.918665,75.037532
+mangaluru-lRYjHmTb,Majal Thota,12.834255,74.888006
+mangaluru-lUWCuetk,Hosangadi,13.044974,75.07883
+mangaluru-lVkfVulJ,Shubhagiri Hall,12.980497,74.802368
+mangaluru-lXPznLfq,Vamanjoor Junction,12.916913,74.901839
+mangaluru-lZzUDDJF,Lady Hill,12.888517,74.835137
+mangaluru-ldVrqAru,Harman,13.745435,74.777327
+mangaluru-lddHOmoJ,Shanti Nagara,12.924193,74.847238
+mangaluru-leZLGiQm,Paivalike,12.686418,74.983892
+mangaluru-lepdTMVt,Maravoor,12.94714,74.866838
+mangaluru-lhsFzkdk,BC Road,12.882641,75.030733
+mangaluru-liAzCrkV,Maddadka,12.970754,75.229876
+mangaluru-lkDbwqvV,Bollai,12.844903,75.030295
+mangaluru-loPsmdCT,Derebail Village Konchady,12.907039,74.848656
+mangaluru-lokfyArO,Mala,13.237762,75.107887
+mangaluru-lpnBhFmN,Kadambu,12.772192,75.081473
+mangaluru-lqbGlGwh,Kollur Express,13.863519,74.813603
+mangaluru-ltEHSQIn,Valachil,12.868739,74.937442
+mangaluru-lxDXbzmj,Kudupu School,12.899813,74.892617
+mangaluru-mALSIhCu,S Codi,13.059994,74.823538
+mangaluru-mARdYIVm,Honnakatte,12.965833,74.816885
+mangaluru-mBNXoWyK,Mabhukala,13.456579,74.712129
+mangaluru-mFJPuOLM,K Maki,13.228853,75.368362
+mangaluru-mHxvGtEr,Paldane,12.893865,74.894511
+mangaluru-mOfWxrsE,Ayyappanagar,13.247096,74.980978
+mangaluru-mOsmbSwM,Lady Hill,12.888732,74.834796
+mangaluru-mQVCTbTP,Sunkadakatte,12.981434,74.900634
+mangaluru-mQhYXkTK,Kuthar,12.819252,74.878729
+mangaluru-mUDFbysV,Ammunje,12.915981,74.969477
+mangaluru-mUnpxfCZ,Koteshwar,13.593609,74.696257
+mangaluru-mVykcYvL,S Manchakallu,12.999808,75.06143
+mangaluru-mWCymppz,Kukkundur,13.260871,74.963228
+mangaluru-mWbwPehD,Birav,13.043926,75.023977
+mangaluru-mXQBRfya,Kolya 1,12.8029,74.857153
+mangaluru-mdCbPrXr,Killuru,12.851505,74.942279
+mangaluru-meLDcfNb,Kodman,12.888938,74.981186
+mangaluru-meWvJXeD,Kudumbur,12.957797,74.824213
+mangaluru-miUQIpUU,Kukkatte,12.966045,74.970735
+mangaluru-mjBXzLTi,Jarigekatte,13.114538,74.878872
+mangaluru-mmYuyOke,Basrur,13.630566,74.738196
+mangaluru-mnnibRvs,Jokatte,12.967237,74.846833
+mangaluru-mphlmJbm,Urki,13.052,74.970705
+mangaluru-mqnxNAAD,Doboka,26.119114,92.862555
+mangaluru-mwrsmAjX,Ujire,12.995764,75.329074
+mangaluru-mzpPldpL,Naikap,12.591937,74.980101
+mangaluru-nCXtBPaK,Panjimogaru,12.926308,74.839697
+mangaluru-nCkRvoXM,Jeppinamogaru 1,12.851648,74.863549
+mangaluru-nGmGvfqX,Moodukody,13.02841,75.14042
+mangaluru-nJaLDWMb,Maroli Padavu,13.006514,74.89393
+mangaluru-nMBxdRlD,Yenepoya University Hospital,12.812584,74.881789
+mangaluru-nMrScisq,Miyar,13.195894,75.039247
+mangaluru-nQzbnQmi,Bantwala,12.901287,75.041191
+mangaluru-nRMMmyIm,Manjanady,12.789929,74.902348
+mangaluru-nVtOQYAU,Tharigudde,12.907165,74.912584
+mangaluru-nYpqsJQP,Kudroli,12.87635,74.833318
+mangaluru-ndrEfwGA,Jp,13.211327,75.223297
+mangaluru-nhxufoTf,Kulshekara,12.88452,74.877867
+mangaluru-njBYbbrt,Surathkal,12.990312,74.800115
+mangaluru-njPVsKOW,Shivmoga,13.929511,75.568301
+mangaluru-nldsLsJZ,UKKUDA,12.744227,75.103809
+mangaluru-nlhCHQKF,Bangerpadav,13.046126,74.910984
+mangaluru-nlufmWUC,Arasikatte,13.111833,75.161607
+mangaluru-nmSRWYLo,Alangar,13.083558,74.99512
+mangaluru-nmfAYKhq,Poonja,12.999345,75.085513
+mangaluru-nntAmiPy,Naithangady,13.00046,74.825025
+mangaluru-nogYaPDS,Golthamajal,12.829154,75.075646
+mangaluru-npvcWUZI,Neerude,13.025842,74.906391
+mangaluru-nqndFaby,Balgal,13.18663,75.329886
+mangaluru-nraPbBqV,Ullal Or Chota Mangalore,12.820979,74.840437
+mangaluru-nwDDrSSd,Derebail Village Konchady,12.906973,74.84874
+mangaluru-nxuXfNZw,Kodlamuger,12.751682,74.977126
+mangaluru-nzTFCVVn,Kotekani,12.846221,74.98895
+mangaluru-oEFsurga,Melkar,12.863882,75.052476
+mangaluru-oNHabroH,Galigopura,12.630217,75.122583
+mangaluru-oNUWXbgv,Vamanjoor Junction,12.916913,74.901839
+mangaluru-oRnVSOpQ,Muligadde,12.711522,75.019054
+mangaluru-oSBJDZgS,Bailur,13.284505,74.920302
+mangaluru-oSkBKlWc,Honnakatte,12.968533,74.805191
+mangaluru-oUbmymYT,Uchila,13.188728,74.754491
+mangaluru-oWfyBWGX,Maarnabailu,12.859408,75.039246
+mangaluru-oXQNnEzy,Konaje,12.821771,74.929441
+mangaluru-oZwQSPcu,Posaral,13.1082,74.89636
+mangaluru-oatLcRmS,Kodyadka,13.091088,74.955981
+mangaluru-ocLXNiTp,Neralpalke,13.000774,75.110313
+mangaluru-ocWKDJcX,Sacharipete,13.116581,74.905155
+mangaluru-ocfcDfDi,Kadari,13.208737,75.0835
+mangaluru-odWxLfhn,College,14.162812,75.056178
+mangaluru-oeHFKHHi,Neermarga,11.675849,56.116923
+mangaluru-oggqAcAE,Baruva,12.833893,74.902608
+mangaluru-ohOoDWbH,Yedapadavu,12.995346,74.962516
+mangaluru-ohfhuulU,Kairabettu,13.211264,74.895879
+mangaluru-ojeigNcx,Moorugoli,12.779539,74.941471
+mangaluru-omyFhdJQ,Adka,12.79571,74.856991
+mangaluru-onlSvleV,Mijara,13.009174,74.968538
+mangaluru-ooASahdL,Kumpala Byepass,12.80679,74.858192
+mangaluru-ooxBdxbr,Kempu,12.72993,75.12019
+mangaluru-oozMGIdg,Jadkal,13.797887,74.804672
+mangaluru-opFgoxRE,Jyothi,12.872854,74.849374
+mangaluru-osKBdIJX,Nelyadka,12.722024,75.191999
+mangaluru-ovEJruvd,Kukkady Temple Or 5Th Block,12.998722,74.821386
+mangaluru-owJFAhqt,Areshirur,13.820182,74.757658
+mangaluru-owsaCZea,Muddadi,12.99811,75.129573
+mangaluru-oyaNkxfk,Ukkuda,12.744257,75.103765
+mangaluru-pBpdhefI,Yeyyadi,12.898112,74.859692
+mangaluru-pCLLjvBC,Chandikavan,13.713474,74.997101
+mangaluru-pEDQrGzf,Nanilthar,13.135258,74.866148
+mangaluru-pHLFlujr,Kana 2,12.980407,74.81885
+mangaluru-pIsVUmyb,Kallapu,12.825243,74.859847
+mangaluru-pLTkcIln,Kolnad,13.068088,74.796992
+mangaluru-pMqbxNWH,Bajilapade,13.096336,75.159848
+mangaluru-pMraDfcv,Madoor,12.792738,74.869649
+mangaluru-pNLUStrT,Masthikatte,13.73727,75.027669
+mangaluru-pQNkvRNx,Daddi,13.012827,74.95147
+mangaluru-pQafgogi,Mukka Or Srinivas  University,13.022639,74.790662
+mangaluru-pQrmcJIe,Mahamane,13.139655,75.50863
+mangaluru-pSTBJOzN,Brahmavara,13.436721,74.744392
+mangaluru-pTKIsksu,Damaskatte,13.078317,74.859446
+mangaluru-pTaReGrB,Kordel,12.981678,74.980204
+mangaluru-pVPRIDGH,Pallathadka,12.615121,75.079805
+mangaluru-pXppRrWR,Sharavu,12.915936,74.996412
+mangaluru-pdDRRsei,Kodikere,12.96677,74.822655
+mangaluru-pfXPohcg,Bela,12.588977,75.01756
+mangaluru-pfkOWNsP,Yedturpadav,12.955983,75.12368
+mangaluru-pgdScADO,Mukka Or Srinivas  University,13.022202,74.790448
+mangaluru-phhRWVUJ,Vasre,13.847502,74.681392
+mangaluru-phtVfhFF,Manjana Katta,13.008124,74.94212
+mangaluru-phuhuVBr,Kangodu,13.706281,75.091888
+mangaluru-pitfVsAY,Palipadi,12.94575,74.972689
+mangaluru-plMNJfQu,Sastana,13.470497,74.71409
+mangaluru-pleePGHa,Kondady,13.325408,74.873254
+mangaluru-ppuaITYM,Neranki,13.181586,75.424184
+mangaluru-pqDGYaus,Kalpane Pachinadka,12.908098,74.99213
+mangaluru-pqJvZsOP,A J Hospital,12.897876,74.84507
+mangaluru-pqbMAFsN,Natekal,12.803118,74.902191
+mangaluru-prHuLTLh,Koteshwar,13.593442,74.69605
+mangaluru-prOYtXvZ,Puttur,12.760873,75.20388
+mangaluru-prVoeSta,Bayar,12.705824,75.010901
+mangaluru-ptyRZdxw,Grama Chavadi,12.833868,74.931057
+mangaluru-pvgASZro,Nanthoor Junction,12.88404,74.863535
+mangaluru-pwkTszOB,Kilorce,13.06235,75.16818
+mangaluru-pxHArqbp,Doopada Katte,13.19461,74.971951
+mangaluru-pyphIfZb,Sunkandakatte,12.732731,74.999134
+mangaluru-qAwYcNvD,Natekal,12.742128,75.156672
+mangaluru-qClvFjGB,Nanadara Padav,12.78823,74.958952
+mangaluru-qDeQkzXr,Eshwarakatte,12.974154,74.925994
+mangaluru-qERENqAl,Bajalakeri,12.764541,74.946821
+mangaluru-qEhaTSyD,Basrigal,13.18915,75.307282
+mangaluru-qHUUmGxp,Kannangar,13.112839,74.776788
+mangaluru-qIPhGPNJ,Perapka,13.211422,75.08589
+mangaluru-qMnqsSoS,Jeppu Market,12.848041,74.849307
+mangaluru-qPFEHkLf,Hiriyadka,13.351237,74.864887
+mangaluru-qPlnCKYP,Moodbidri Bus Stand,13.068089,74.995744
+mangaluru-qSsyGiQl,Surathkal Cross,12.990678,74.807358
+mangaluru-qTxfJRYv,Manjankatte,13.008095,74.942131
+mangaluru-qXPLUSBL,Masthikatte,13.053481,74.993902
+mangaluru-qYDoTcPm,Urwa Market,12.889226,74.830638
+mangaluru-qdmHFlPu,Sheethangoli,12.589246,75.001844
+mangaluru-qdpoDBhe,Kulshekar Kalpane,12.884533,74.877792
+mangaluru-qdupkNEB,Parladka,12.749711,75.205438
+mangaluru-qhdatxWT,Kadandale,13.131344,74.915458
+mangaluru-qiqPLnpc,Kollur,13.860557,74.81006
+mangaluru-qoTqhktT,Eshwarakatte,12.974123,74.925998
+mangaluru-qrzoLYyo,Adve,13.146318,74.818152
+mangaluru-qwBTlDnl,Padubidri,13.139567,74.771208
+mangaluru-qwtCjfeb,Konchar,12.975879,74.862403
+mangaluru-qykegGMz,Belman,13.16926,74.873222
+mangaluru-qymHKvBW,Kanyana,12.74427,75.050525
+mangaluru-rCEzUdax,Nalka,12.664704,75.108563
+mangaluru-rCNJGuuE,Ukkinadka,12.628397,75.096125
+mangaluru-rEZBozxA,Chippar,12.712185,74.997938
+mangaluru-rFIYPMQq,12 Miles,13.817286,74.785892
+mangaluru-rKfUgBJF,KPT,12.891147,74.854868
+mangaluru-rNgyvWOL,KPT,12.891158,74.855018
+mangaluru-rNlppzvD,K Kuntady,13.226845,74.905787
+mangaluru-rQRiLUBS,Kanyadi,12.97568,75.357132
+mangaluru-rRlhXaPI,Kenjar,12.95143,74.868046
+mangaluru-rVypnxNe,Saalethur School,12.788506,75.020074
+mangaluru-rdqSdwGi,Perapka,13.211506,75.085742
+mangaluru-reOeXwat,Kamabalabettu,12.774306,75.122155
+mangaluru-rfNysWfz,Mudrangadi,13.171338,74.819074
+mangaluru-rgCkPPfg,Mothimor Padpu 1,12.812288,75.011058
+mangaluru-rlojDaiN,Vamanjoor Check Post,12.919821,74.905278
+mangaluru-rmKJXoDb,Areshirur,13.820188,74.75772
+mangaluru-roCZlbHh,Ukkuda,12.74431,75.103677
+mangaluru-rttSwvsp,Thumbelekki,13.002578,75.116173
+mangaluru-rwQgjHCL,Kengangonda,13.195958,75.291972
+mangaluru-rxBCLtev,Monthimar Temple,12.812307,75.014031
+mangaluru-rxXnlkRr,Madya,13.014286,74.814609
+mangaluru-rxdWTAkE,Kenchankere,13.071949,74.814451
+mangaluru-rzYaDUWu,Hiriyadka,13.351285,74.864902
+mangaluru-rzzOcjda,Muduperar,12.977147,74.922245
+mangaluru-sAFlmhUn,Kumpala Byepass,12.806725,74.858221
+mangaluru-sAjgCBrz,Bokkapattana,12.880368,74.828282
+mangaluru-sDnmAPaB,Peruvaje,12.751363,75.144406
+mangaluru-sFSqDzDu,Haflong T A Hills,25.757628,92.915194
+mangaluru-sGXoiush,Kapikad,12.811227,74.858605
+mangaluru-sGxdUkEI,Marsanige,13.197987,75.390091
+mangaluru-sHJjhZhV,Mullikatte,13.688706,74.674809
+mangaluru-sJaeksgl,Mannagudda,12.883363,74.833887
+mangaluru-sLJAKUmY,Chota Gate,12.997353,74.844041
+mangaluru-sMDqMaHS,Kelarai Cross,12.894794,74.906294
+mangaluru-sQZYksJm,Thaggarse,13.848327,74.667237
+mangaluru-sSHfxhJY,Beedu,12.713334,75.183226
+mangaluru-sTwWcDgg,Panemangalore,12.878086,75.047423
+mangaluru-sYgterdN,Ranipura Church,12.828031,74.876602
+mangaluru-sbniZoNF,Natekal,12.803028,74.902213
+mangaluru-scaGKHTT,Mahamane,13.139658,75.508674
+mangaluru-sdAFQsUJ,Jodurasthe,13.238674,74.983175
+mangaluru-sdljYeWL,Gerosa Or Work Shop,12.860287,74.855194
+mangaluru-sfIRHVTO,Trasi,13.69024,74.651864
+mangaluru-sgHIyzus,Santhoor,13.151479,74.839691
+mangaluru-skgvxQbd,A J Hospital,12.897954,74.845224
+mangaluru-smLglQeD,Pavala,12.771375,74.943475
+mangaluru-soSIhnLs,Grama Chavadi,12.834222,74.931108
+mangaluru-spakkyII,Athrady,13.351175,74.825557
+mangaluru-sqgpmWul,Moodbidri,13.068034,74.994862
+mangaluru-stczLcyc,Pumpwell Circle,12.869478,74.864918
+mangaluru-suTDTIqB,Iginbailu,14.101193,75.16557
+mangaluru-svbGCeUJ,Sankalkariya,13.100589,74.877352
+mangaluru-swIeuRGJ,Moodla Or Mungar,12.958699,74.83491
+mangaluru-swnidulf,Putthige,13.073715,74.953937
+mangaluru-syJDQacs,Adkastala,12.671705,75.119925
+mangaluru-szZtEbbF,Kariyangala,12.943047,74.971162
+mangaluru-tAKACDPw,KREC Or NITK,13.004283,74.794149
+mangaluru-tATMrgaU,Jokatte,12.967246,74.846823
+mangaluru-tDPhKAZv,Harihara,14.508168,75.806494
+mangaluru-tDaDwGfl,Pachchinadka,12.902318,75.001804
+mangaluru-tDgKdoGu,Urimajalu,12.780348,75.135796
+mangaluru-tIwOypMq,Manjeshwara Junction,12.729578,74.88393
+mangaluru-tJYQZvLW,Moodbidri,13.06811,74.994792
+mangaluru-tLbcRwxR,Kottara Cross,12.896996,74.841718
+mangaluru-tMNEYEep,Gorigudde,12.861275,74.8667
+mangaluru-tMvKbHbV,Meramajal,12.887696,74.949226
+mangaluru-tQwbZScd,Kaadumata,12.785945,75.034273
+mangaluru-tXLkJtfb,School Gate,12.993352,74.839811
+mangaluru-tYkQIdCo,College,14.162804,75.056079
+mangaluru-taSehvTQ,Sampli,13.168536,75.459455
+mangaluru-tbdsdrqH,Gaddemane,14.089734,75.287763
+mangaluru-thqRkXiB,Doddadka,12.71903,75.189049
+mangaluru-tjdcoxfL,Derlakatte,12.808708,74.894466
+mangaluru-tjidLfWY,Koila,12.955343,75.04106
+mangaluru-tnMSQgUw,Palimar,13.127299,74.812361
+mangaluru-toOLcmii,Kolathamajal,12.946381,74.991359
+mangaluru-treuzRUg,Permude,13.002345,74.881515
+mangaluru-tudtpqWe,Bondel,12.923352,74.868265
+mangaluru-tweiDpio,Natekal,12.803118,74.902191
+mangaluru-twsRfOnQ,Sankalkariya,13.100552,74.877361
+mangaluru-uCDVNaOQ,Sankolige,12.781508,74.862176
+mangaluru-uCUPeHAi,Nanilthar,13.135304,74.866201
+mangaluru-uIiLBjOY,Jyothi,12.87265,74.849187
+mangaluru-uKyXKQDi,Kondady,13.325418,74.873168
+mangaluru-uMwIvzrP,Panjimogaru,12.926192,74.840141
+mangaluru-uPhqWage,Thondle,13.838347,74.721367
+mangaluru-uQFKokhN,Kulai,12.965055,74.806188
+mangaluru-uTaesKlo,Pes Clg,13.963455,75.509995
+mangaluru-uXKbvkyd,Badiyadka,12.588587,75.071971
+mangaluru-uXLOqhMV,Naikankatte,13.813805,74.635099
+mangaluru-uXlTBeew,Sankolige,12.781282,74.862459
+mangaluru-uawtHwKs,Kujara Katte,13.151582,74.832162
+mangaluru-ubZnkLWD,Kuddupadavu,12.711302,75.106535
+mangaluru-uhKcDpWv,Mallikatta,12.879838,74.857467
+mangaluru-uhsZNNgM,Salethur Junction,12.791393,75.025374
+mangaluru-ulgmhPvu,Surathkal,12.989194,74.800562
+mangaluru-unfMJxhw,Sagar,14.163493,75.022759
+mangaluru-upARlyPr,Mundadka,12.915968,74.996369
+mangaluru-uuJbjTRi,Manjeshwara Junction,12.729545,74.883911
+mangaluru-uvUSiqaa,Vamanjoor Junction,12.916903,74.901642
+mangaluru-uybiRMKY,Ujjody,12.864684,74.866177
+mangaluru-uzptjutK,Kargadde,13.2209,75.349409
+mangaluru-vDRAmQSM,Kumsi,14.053402,75.399618
+mangaluru-vGrBOVYg,Karkala,13.213651,74.998221
+mangaluru-vJMRFuJH,Swarga,12.636632,75.139769
+mangaluru-vMlqagLQ,Janatha Colony,12.988161,74.823274
+mangaluru-vNAWTeWQ,Jp,13.211355,75.223317
+mangaluru-vQicLUuU,Kudumbur,12.957812,74.824209
+mangaluru-vRjBCkLR,Bairi Katte,12.745068,75.077189
+mangaluru-vUBBncgu,Bollai,12.845004,75.030442
+mangaluru-vUIbUDnw,Uchila,13.188194,74.754503
+mangaluru-vUuKWUxC,Keasrgadde,13.112949,74.996232
+mangaluru-vYfbnlyx,Majal Thota,12.834402,74.888166
+mangaluru-vaeNgdBu,Renja,12.665222,75.197734
+mangaluru-vavhbFMv,Belvai,13.128113,74.996908
+mangaluru-vbPybKNR,Machimale,12.737005,75.200276
+mangaluru-vfIERYzx,Delantha Bettu,12.744921,75.066409
+mangaluru-vgxFRXWI,Alangar,13.083001,74.996407
+mangaluru-vjAFaxxU,Thuminad,12.749841,74.879714
+mangaluru-vrmZsTfp,Kodakal 1,12.871136,74.894463
+mangaluru-vtUJsbeo,Manglore University Konaje,12.814234,74.92363
+mangaluru-vuqwcUFe,K C Road,12.770078,74.868566
+mangaluru-vxSLDnWY,Kana 1,12.980653,74.817285
+mangaluru-vxjxvEts,Jambekoppa,14.112708,75.148193
+mangaluru-vyOtyHvE,Masthikatte,13.053474,74.993941
+mangaluru-vyVbgfEW,Hosabettu,12.974433,74.803911
+mangaluru-vzyvIwYQ,Kukkaje,12.825952,75.018265
+mangaluru-wABEzMej,Odiyoor,12.734992,75.031246
+mangaluru-wBWvcznk,Pakshikere,13.049229,74.823988
+mangaluru-wBkSuGBS,Ermala,12.942038,75.010246
+mangaluru-wEFnRafY,Karambar School,12.956474,74.871894
+mangaluru-wKidnBYU,Sacharipete,13.116284,74.905379
+mangaluru-wLaaeaWq,State Bank Bus Stop,12.862689,74.83689
+mangaluru-wNhKiHtH,Paddandadka,13.031439,75.10793
+mangaluru-wOKnJTGu,Nandikooru,13.146642,74.800095
+mangaluru-wTwMvPKW,Kunjathoor,12.74488,74.885127
+mangaluru-wUklXHiC,Nonaal,12.955834,74.988495
+mangaluru-wWppGgLN,Javali,13.165237,75.485376
+mangaluru-wZjIHBgP,Pachchinadka,12.90228,75.001827
+mangaluru-waLodRrI,Korangila,12.655237,75.187164
+mangaluru-waPZkakn,Jeppinamogaru 1,12.851221,74.863422
+mangaluru-wbARkUpH,Suthrabail,12.812837,75.006375
+mangaluru-wcjniwim,Jyoti Cinema,12.87356,74.848634
+mangaluru-weJdgBGV,K S Hegde Hospital,12.80938,74.88824
+mangaluru-weoBGwmC,Umanottu,13.003149,75.090868
+mangaluru-wgQtzncH,Byndoor,13.87539,74.628371
+mangaluru-wglyVRfZ,Yedapadavu,12.992767,74.962402
+mangaluru-wioUQzHp,Marsanige,13.197953,75.390082
+mangaluru-wlMTvUhZ,BIT College,12.846665,74.956027
+mangaluru-wrTbednR,Kaniyoor,12.750158,75.037113
+mangaluru-wvkNlZkU,Palimar,13.127779,74.81239
+mangaluru-xFLPDofa,Mancharu,13.04049,74.897171
+mangaluru-xHPqTWFB,Vamanjoor Junction,12.916891,74.901844
+mangaluru-xKveXOmu,Manipal,13.352368,74.787468
+mangaluru-xLQnHnUd,Jodurasthe,13.238688,74.98331
+mangaluru-xMzoAPAu,Annalike,12.945705,75.040496
+mangaluru-xSRVoPGO,Kulur,12.92426,74.828941
+mangaluru-xSoCLaWN,Thalapady,12.755044,74.873576
+mangaluru-xTwqDiIz,Yaduru,13.694971,75.07806
+mangaluru-xTynIRFH,Sharavu,12.915909,74.996398
+mangaluru-xWWznKLk,Padavinangady,12.912116,74.869326
+mangaluru-xXvkPTQd,Asaigoli,12.80819,74.914149
+mangaluru-xZlfKXnD,Masthikhan,13.171156,75.434893
+mangaluru-xaeLRSgs,Kadengodi,12.70184,74.992801
+mangaluru-xbKAQyeM,Uppunda,13.827719,74.632769
+mangaluru-xcdcDVZv,Kundadabettu,13.001019,75.166575
+mangaluru-xfWYZsZi,Naguru,13.785067,74.638594
+mangaluru-xhVjNRmU,Arala,12.953931,75.018529
+mangaluru-xjwErGCz,Kodakal 1,12.871295,74.894325
+mangaluru-xnEYMZOQ,Lamina,13.189569,74.954959
+mangaluru-xpikevtq,Urwa Store,12.899696,74.835703
+mangaluru-xqHLbEZX,Moodukody,13.028376,75.140434
+mangaluru-xrWfmpHJ,Mulki,13.090726,74.787604
+mangaluru-xsRXLMBm,Punjalkattte,12.949681,75.169028
+mangaluru-xsdqJtZw,Bikarnakatte,12.88495,74.866938
+mangaluru-xuGUdXMR,Aaanekall,12.750817,74.995058
+mangaluru-xuRoUtqk,Ermala,12.942002,75.010233
+mangaluru-xvHyDzrj,Gandhi Nagara,12.924009,74.851451
+mangaluru-yAUsJzTU,Bullerikatte,12.706436,75.173406
+mangaluru-yGKNCbTa,Thalapady Check Post,12.765067,74.871499
+mangaluru-yGSeHjWq,Bedagudde,12.739779,74.993657
+mangaluru-yGbJreos,Kulshekara,12.885414,74.882211
+mangaluru-yLNcIDle,Rayee,12.964707,75.046228
+mangaluru-yOdxbeMS,Ayyappa Mandira Mullakad,12.913249,74.855426
+mangaluru-yQGVlJoR,Uppunda,13.82777,74.633101
+mangaluru-yQZdshoy,Kepu,12.717331,75.107941
+mangaluru-yRQfsxZs,Eliyar Padavu,12.836812,74.907935
+mangaluru-ySCVbidN,Kuntikan,12.899567,74.843964
+mangaluru-yTJOcKfe,Kuthar Padav,12.817573,74.879754
+mangaluru-yUknRdRM,Tuppuru,14.083462,75.307196
+mangaluru-yXIqIyNL,Devalkunda,13.685723,74.731921
+mangaluru-yZQGzIMV,Kote,13.018014,74.831852
+mangaluru-yZvgqZCg,Parari,12.925699,74.914426
+mangaluru-ycsHgSeA,Borugudde,13.22319,74.920111
+mangaluru-ydQqwMQB,Mallikatte,12.710699,75.170219
+mangaluru-yeAvIrEX,Abbettu,12.891674,74.964859
+mangaluru-yefUcUZy,D Gate,12.992272,74.856752
+mangaluru-yhfBTiHC,Kudremukha,13.21341,75.25276
+mangaluru-yhnanYWV,Kankanady,12.868824,74.85788
+mangaluru-ynitnaSm,Shedigudde Or PVS,12.875696,74.841662
+mangaluru-yojbkMWi,Tadambail,13.002645,74.794949
+mangaluru-ypBILwkU,Eliyar Padavu Bus Stop,12.83679,74.907968
+mangaluru-ysWMBruI,Manjeshwara,12.725772,74.888326
+mangaluru-ytiJCfRb,Puthige,13.060924,74.978176
+mangaluru-yuDqTApS,Nagara,12.777615,75.190093
+mangaluru-yulNdTts,Adve,13.146388,74.818202
+mangaluru-yvhiSYCp,Karnad,13.088654,74.7888
+mangaluru-ywgRlGgT,Chokkabettu,12.995098,74.809466
+mangaluru-yyAXGwPw,Eruvail,12.997879,75.010044
+mangaluru-yyfHNhBy,Yenepoya University Hospital,12.81285,74.881511
+mangaluru-yzOEmtQQ,Karnad,13.088594,74.788697
+mangaluru-yzdMxAMk,State Bank Bus Stop,12.862573,74.836829
+mangaluru-yzrWdxlW,Bola,13.132908,74.887732
+mangaluru-yzxdXbAg,Balmatta,12.873402,74.851944
+mangaluru-zCzGfjvv,KSRTC,12.885776,74.841117
+mangaluru-zEEtyLJE,Gadikallu,14.073916,75.275522
+mangaluru-zFqNsfte,Sundarbyle,13.129454,75.513263
+mangaluru-zGxuhjky,Nandalike,13.186702,74.897201
+mangaluru-zMVXUdbT,Maripalla,12.870022,74.969649
+mangaluru-zNAMlTGD,Mothimor Padpu,12.812225,75.008788
+mangaluru-zOojWicN,K Kaikamba,13.228095,74.914257
+mangaluru-zSfZqjjV,Kundapura,13.623876,74.692002
+mangaluru-zTWeWQFy,Nalybeedu,13.204219,75.284329
+mangaluru-zUSqMACJ,Mooru Kaveri,13.066021,74.859865
+mangaluru-zWFxzfBU,Thumbelekki,13.00255,75.116226
+mangaluru-zcVAJysi,Balgal,13.186612,75.329912
+mangaluru-znQDfAQy,Kanyana,12.744613,75.050563
+mangaluru-znSBGCia,Killuru,12.851327,74.942481
+mangaluru-zncialtH,Mulemane,13.168925,75.462597
+mangaluru-zpLaSLOy,Uppala,12.671902,74.910139
+mangaluru-zrPDCWCp,Punjalkattte,12.949714,75.169029
+mangaluru-zwiVHrKL,Kapikad,12.811917,74.858504

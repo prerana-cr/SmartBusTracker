@@ -1,0 +1,2080 @@
+route_id,service_id,trip_id,trip_headsign,direction_id,shape_id
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-29762,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-36962,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-40562,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-44162,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-47762,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-51362,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-54962,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-58562,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-62162,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-65762,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-69362,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-72962,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-76562,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-80162,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQBtZPqU,WK,mangaluru-AQBtZPqU-83762,Mangalore,1,map-mangaluru-AQBtZPqU
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-25200,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-32400,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-36000,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-39600,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-43200,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-46800,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-50400,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-54000,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-57600,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-61200,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-64800,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-68400,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-72000,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-75600,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-AQdaGTqk,WK,mangaluru-AQdaGTqk-79200,Malali,1,map-mangaluru-AQdaGTqk
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-21600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-22800,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-23400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-24600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-25200,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-26400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-27000,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-28200,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-28800,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-30000,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-30600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-31800,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-32400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-33600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-34800,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-35400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-36000,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-37200,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-38400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-39600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-40800,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-41400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-42600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-43200,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-44400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-45000,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-46200,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-47400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-48000,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-48600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-49800,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-50400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-51600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-52800,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-53400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-54000,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-55200,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-55800,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-57000,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-57600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-58800,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-59400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-60600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-61800,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-63000,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-64200,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-65400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-66000,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-67200,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-67800,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-68400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-69600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-70200,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-71400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-72600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-73200,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-73800,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-75000,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-75600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-76800,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-77400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-78600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-79200,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-80400,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BDyznvmf,WK,mangaluru-BDyznvmf-81600,Karkala Bus Stand,1,map-mangaluru-BDyznvmf
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-25200,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-32400,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-36000,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-39600,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-43200,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-46800,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-50400,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-54000,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-57600,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-61200,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-64800,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-68400,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-72000,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-75600,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BauPoLfU,WK,mangaluru-BauPoLfU-79200,State Bank Bus Stop,1,map-mangaluru-BauPoLfU
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-25200,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-32400,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-36000,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-39600,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-43200,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-46800,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-50400,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-54000,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-57600,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-61200,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-64800,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-68400,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-72000,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-75600,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-BxovYVwf,WK,mangaluru-BxovYVwf-79200,Belman,0,map-mangaluru-BxovYVwf
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-25200,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-32400,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-36000,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-39600,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-43200,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-46800,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-50400,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-54000,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-57600,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-61200,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-64800,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-68400,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-72000,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-75600,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-COigkwrU,WK,mangaluru-COigkwrU-79200,State Bank Bus Stop,1,map-mangaluru-COigkwrU
+mangaluru-CWPKPNox,WK,mangaluru-CWPKPNox-25200,Mangalore,1,map-mangaluru-CWPKPNox
+mangaluru-CafrqfCY,WK,mangaluru-CafrqfCY-53100,Bokkapattana,0,map-mangaluru-CafrqfCY
+mangaluru-CafrqfCY,WK,mangaluru-CafrqfCY-54000,Bokkapattana,0,map-mangaluru-CafrqfCY
+mangaluru-CafrqfCY,WK,mangaluru-CafrqfCY-55200,Bokkapattana,0,map-mangaluru-CafrqfCY
+mangaluru-CafrqfCY,WK,mangaluru-CafrqfCY-56400,Bokkapattana,0,map-mangaluru-CafrqfCY
+mangaluru-CafrqfCY,WK,mangaluru-CafrqfCY-57600,Bokkapattana,0,map-mangaluru-CafrqfCY
+mangaluru-DArcKZQj,WK,mangaluru-DArcKZQj-25200,Mangalore,1,map-mangaluru-DArcKZQj
+mangaluru-DmFwVTas,WK,mangaluru-DmFwVTas-25200,Umrangso Hills,0,
+mangaluru-DmFwVTas,WK,mangaluru-DmFwVTas-32400,Umrangso Hills,0,
+mangaluru-DmFwVTas,WK,mangaluru-DmFwVTas-36000,Umrangso Hills,0,
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-27644,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-34844,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-38444,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-42044,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-45644,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-49244,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-52844,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-56444,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-60044,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-63644,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-67244,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-70844,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-74444,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-78044,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-ECluirNE,WK,mangaluru-ECluirNE-81644,Puttur,0,map-mangaluru-ECluirNE
+mangaluru-EgyPUFlt,WK,mangaluru-EgyPUFlt-84905,Mangalore,1,map-mangaluru-EgyPUFlt
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-25200,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-32400,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-36000,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-39600,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-43200,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-46800,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-50400,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-54000,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-57600,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-61200,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-64800,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-68400,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-72000,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-75600,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EoIXeNEe,WK,mangaluru-EoIXeNEe-79200,BC Road,1,map-mangaluru-EoIXeNEe
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-25200,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-32400,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-36000,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-39600,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-43200,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-46800,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-50400,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-54000,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-57600,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-61200,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-64800,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-68400,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-72000,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-75600,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-EyJZNtjS,WK,mangaluru-EyJZNtjS-79200,State Bank Bus Stop,1,map-mangaluru-EyJZNtjS
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-25200,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-32400,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-36000,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-39600,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-43200,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-46800,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-50400,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-54000,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-57600,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-61200,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-64800,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-68400,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-72000,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-75600,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FBNDpjmm,WK,mangaluru-FBNDpjmm-79200,Surathkal,0,map-mangaluru-FBNDpjmm
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-27641,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-34841,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-38441,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-42041,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-45641,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-49241,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-52841,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-56441,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-60041,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-63641,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-67241,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-70841,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-74441,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-78041,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FGPbYfMN,WK,mangaluru-FGPbYfMN-81641,Karkala Bus Stand,1,map-mangaluru-FGPbYfMN
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-25200,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-32400,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-36000,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-39600,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-43200,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-46800,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-50400,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-54000,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-57600,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-61200,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-64800,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-68400,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-72000,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-75600,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FHZbGIFm,WK,mangaluru-FHZbGIFm-79200,Thoudugoli,1,map-mangaluru-FHZbGIFm
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-25200,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-32400,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-36000,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-39600,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-43200,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-46800,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-50400,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-54000,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-57600,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-61200,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-64800,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-68400,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-72000,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-75600,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FPhjPmHn,WK,mangaluru-FPhjPmHn-79200,Kadandale,0,map-mangaluru-FPhjPmHn
+mangaluru-FlOPsLVn,WK,mangaluru-FlOPsLVn-26460,Kuppepadav,0,map-mangaluru-FlOPsLVn
+mangaluru-FlOPsLVn,WK,mangaluru-FlOPsLVn-70740,Kuppepadav,0,map-mangaluru-FlOPsLVn
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-25200,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-32400,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-36000,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-39600,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-43200,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-46800,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-50400,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-54000,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-57600,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-61200,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-64800,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-68400,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-72000,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-75600,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FnuRhARY,WK,mangaluru-FnuRhARY-79200,State Bank Bus Stop,1,map-mangaluru-FnuRhARY
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-25200,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-32400,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-36000,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-39600,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-43200,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-46800,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-50400,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-54000,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-57600,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-61200,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-64800,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-68400,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-72000,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-75600,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvPxPPbk,WK,mangaluru-FvPxPPbk-79200,Kumpala Or Amrith Nagar,1,map-mangaluru-FvPxPPbk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-25876,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-33076,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-36676,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-40276,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-43876,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-47476,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-51076,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-54676,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-58276,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-61876,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-65476,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-69076,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-72676,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-76276,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FvrnoOyk,WK,mangaluru-FvrnoOyk-79876,Mulki,0,map-mangaluru-FvrnoOyk
+mangaluru-FzIhRbvx,WK,mangaluru-FzIhRbvx-25200,Mangalore,1,map-mangaluru-FzIhRbvx
+mangaluru-FzIhRbvx,WK,mangaluru-FzIhRbvx-32400,Mangalore,1,map-mangaluru-FzIhRbvx
+mangaluru-FzIhRbvx,WK,mangaluru-FzIhRbvx-36000,Mangalore,1,map-mangaluru-FzIhRbvx
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-25200,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-32400,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-36000,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-39600,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-43200,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-46800,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-50400,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-54000,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-57600,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-61200,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-64800,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-68400,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-72000,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-75600,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-GUrVlQZU,WK,mangaluru-GUrVlQZU-79200,Mangalore,1,map-mangaluru-GUrVlQZU
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-26987,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-34187,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-37787,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-41387,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-44987,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-48587,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-52187,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-55787,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-59387,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-62987,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-66587,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-70187,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-73787,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-77387,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HIgNeAlH,WK,mangaluru-HIgNeAlH-80987,BC Road,1,map-mangaluru-HIgNeAlH
+mangaluru-HNNjidEQ,WK,mangaluru-HNNjidEQ-79681,State Bank Bus Stop,1,map-mangaluru-HNNjidEQ
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-25200,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-32400,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-36000,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-39600,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-43200,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-46800,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-50400,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-54000,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-57600,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-61200,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-64800,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-68400,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-72000,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-75600,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKlUXEnx,WK,mangaluru-IKlUXEnx-79200,Kalai,0,map-mangaluru-IKlUXEnx
+mangaluru-IKnivbXN,WK,mangaluru-IKnivbXN-25200,Porkodi Dwara,0,map-mangaluru-IKnivbXN
+mangaluru-IKnivbXN,WK,mangaluru-IKnivbXN-32400,Porkodi Dwara,0,map-mangaluru-IKnivbXN
+mangaluru-IKnivbXN,WK,mangaluru-IKnivbXN-39600,Porkodi Dwara,0,map-mangaluru-IKnivbXN
+mangaluru-IKnivbXN,WK,mangaluru-IKnivbXN-46800,Porkodi Dwara,0,map-mangaluru-IKnivbXN
+mangaluru-IKnivbXN,WK,mangaluru-IKnivbXN-57600,Porkodi Dwara,0,map-mangaluru-IKnivbXN
+mangaluru-IKnivbXN,WK,mangaluru-IKnivbXN-62100,Porkodi Dwara,0,map-mangaluru-IKnivbXN
+mangaluru-IKnivbXN,WK,mangaluru-IKnivbXN-64800,Porkodi Dwara,0,map-mangaluru-IKnivbXN
+mangaluru-IKnivbXN,WK,mangaluru-IKnivbXN-69300,Porkodi Dwara,0,map-mangaluru-IKnivbXN
+mangaluru-IMQeKeNV,WK,mangaluru-IMQeKeNV-26460,Moodbidri Bus Stand,0,map-mangaluru-IMQeKeNV
+mangaluru-IMQeKeNV,WK,mangaluru-IMQeKeNV-70740,Moodbidri Bus Stand,0,map-mangaluru-IMQeKeNV
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-25200,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-32400,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-36000,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-39600,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-43200,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-46800,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-50400,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-54000,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-57600,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-61200,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-64800,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-68400,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-72000,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-75600,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IcTiBIad,WK,mangaluru-IcTiBIad-79200,Arala,0,map-mangaluru-IcTiBIad
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-25200,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-32400,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-36000,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-39600,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-43200,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-46800,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-50400,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-54000,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-57600,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-61200,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-64800,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-68400,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-72000,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-75600,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IoWzpmPK,WK,mangaluru-IoWzpmPK-79200,State Bank Bus Stop,1,map-mangaluru-IoWzpmPK
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-25200,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-32400,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-36000,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-39600,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-43200,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-46800,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-50400,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-54000,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-57600,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-61200,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-64800,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-68400,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-72000,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-75600,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-IqEGpDmw,WK,mangaluru-IqEGpDmw-79200,Bajpe,1,map-mangaluru-IqEGpDmw
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-25200,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-32400,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-36000,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-39600,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-43200,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-46800,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-50400,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-54000,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-57600,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-61200,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-64800,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-68400,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-72000,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-75600,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JZGDJGrt,WK,mangaluru-JZGDJGrt-79200,Mangalore,1,map-mangaluru-JZGDJGrt
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-25674,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-32874,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-36474,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-40074,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-43674,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-47274,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-50874,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-54474,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-58074,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-61674,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-65274,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-68874,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-72474,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-76074,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JhezdOAV,WK,mangaluru-JhezdOAV-79674,Kadandale,0,map-mangaluru-JhezdOAV
+mangaluru-JiQgcAne,WK,mangaluru-JiQgcAne-25980,State Bank Bus Stop,1,map-mangaluru-JiQgcAne
+mangaluru-JrrNHAdY,WK,mangaluru-JrrNHAdY-25561,Vittla,1,map-mangaluru-JrrNHAdY
+mangaluru-JrrNHAdY,WK,mangaluru-JrrNHAdY-32761,Vittla,1,map-mangaluru-JrrNHAdY
+mangaluru-JrrNHAdY,WK,mangaluru-JrrNHAdY-36361,Vittla,1,map-mangaluru-JrrNHAdY
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-25200,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-32400,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-36000,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-39600,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-43200,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-46800,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-50400,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-54000,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-57600,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-61200,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-64800,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-68400,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-72000,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-75600,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-JrraqkyL,WK,mangaluru-JrraqkyL-79200,Ganeshapura Or Kaikamba,0,map-mangaluru-JrraqkyL
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-26060,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-33260,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-36860,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-40460,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-44060,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-47660,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-51260,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-54860,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-58460,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-62060,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-65660,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-69260,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-72860,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-76460,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KEGTaotv,WK,mangaluru-KEGTaotv-80060,Abbettu,0,map-mangaluru-KEGTaotv
+mangaluru-KKurHIma,WK,mangaluru-KKurHIma-18000,Kottigehara,0,
+mangaluru-KKurHIma,WK,mangaluru-KKurHIma-21600,Kottigehara,0,
+mangaluru-KKurHIma,WK,mangaluru-KKurHIma-41400,Kottigehara,0,
+mangaluru-KKurHIma,WK,mangaluru-KKurHIma-50400,Kottigehara,0,
+mangaluru-KKurHIma,WK,mangaluru-KKurHIma-72000,Kottigehara,0,
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-26070,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-33270,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-36870,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-40470,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-44070,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-47670,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-51270,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-54870,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-58470,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-62070,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-65670,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-69270,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-72870,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-76470,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-KoMxrPsh,WK,mangaluru-KoMxrPsh-80070,Thalapady,0,map-mangaluru-KoMxrPsh
+mangaluru-LHNegdrA,WK,mangaluru-LHNegdrA-25792,Mangalore,0,map-mangaluru-LHNegdrA
+mangaluru-LHNegdrA,WK,mangaluru-LHNegdrA-32992,Mangalore,0,map-mangaluru-LHNegdrA
+mangaluru-LHNegdrA,WK,mangaluru-LHNegdrA-36592,Mangalore,0,map-mangaluru-LHNegdrA
+mangaluru-LHNegdrA,WK,mangaluru-LHNegdrA-79792,Mangalore,0,map-mangaluru-LHNegdrA
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-25200,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-32400,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-36000,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-39600,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-43200,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-46800,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-50400,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-54000,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-57600,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-61200,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-64800,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-68400,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-72000,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-75600,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LScpsZbW,WK,mangaluru-LScpsZbW-79200,Konimar,0,map-mangaluru-LScpsZbW
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-25674,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-32874,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-36474,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-40074,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-43674,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-47274,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-50874,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-54474,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-58074,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-61674,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-65274,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-68874,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-72474,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-76074,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LTxjDYoi,WK,mangaluru-LTxjDYoi-79674,Palimar,0,map-mangaluru-LTxjDYoi
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-25200,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-32400,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-36000,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-39600,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-43200,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-46800,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-50400,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-54000,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-57600,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-61200,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-64800,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-68400,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-72000,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-75600,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LYiDAIAd,WK,mangaluru-LYiDAIAd-79200,Surathkal,0,map-mangaluru-LYiDAIAd
+mangaluru-LaQDrYMI,WK,mangaluru-LaQDrYMI-25200,Vittla,1,map-mangaluru-LaQDrYMI
+mangaluru-LaQDrYMI,WK,mangaluru-LaQDrYMI-32400,Vittla,1,map-mangaluru-LaQDrYMI
+mangaluru-LaQDrYMI,WK,mangaluru-LaQDrYMI-36000,Vittla,1,map-mangaluru-LaQDrYMI
+mangaluru-LgZNxicR,WK,mangaluru-LgZNxicR-25200,Mangalore,1,map-mangaluru-LgZNxicR
+mangaluru-LgZNxicR,WK,mangaluru-LgZNxicR-79200,Mangalore,1,map-mangaluru-LgZNxicR
+mangaluru-LibNdOvh,WK,mangaluru-LibNdOvh-79200,Yeyyadi,0,map-mangaluru-LibNdOvh
+mangaluru-MDnYnYJg,WK,mangaluru-MDnYnYJg-36000,BC Road,0,map-mangaluru-MDnYnYJg
+mangaluru-MRXceuOC,WK,mangaluru-MRXceuOC-26822,Vittla,0,map-mangaluru-MRXceuOC
+mangaluru-MRXceuOC,WK,mangaluru-MRXceuOC-34022,Vittla,0,map-mangaluru-MRXceuOC
+mangaluru-MwUjNWXQ,WK,mangaluru-MwUjNWXQ-26770,Puttur,0,map-mangaluru-MwUjNWXQ
+mangaluru-MwUjNWXQ,WK,mangaluru-MwUjNWXQ-71050,Puttur,0,map-mangaluru-MwUjNWXQ
+mangaluru-MwqVvRdC,WK,mangaluru-MwqVvRdC-25200,Odiyoor,0,map-mangaluru-MwqVvRdC
+mangaluru-MwqVvRdC,WK,mangaluru-MwqVvRdC-32400,Odiyoor,0,map-mangaluru-MwqVvRdC
+mangaluru-MwqVvRdC,WK,mangaluru-MwqVvRdC-36000,Odiyoor,0,map-mangaluru-MwqVvRdC
+mangaluru-NyYMbjHw,WK,mangaluru-NyYMbjHw-26253,Mangalore,1,map-mangaluru-NyYMbjHw
+mangaluru-OFCFeaBj,WK,mangaluru-OFCFeaBj-36000,Naravi,0,map-mangaluru-OFCFeaBj
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-26921,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-34121,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-37721,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-41321,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-44921,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-48521,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-52121,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-55721,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-59321,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-62921,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-66521,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-70121,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-73721,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-77321,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-OfOKfYuy,WK,mangaluru-OfOKfYuy-80921,Vittla,0,map-mangaluru-OfOKfYuy
+mangaluru-PeuupDTA,WK,mangaluru-PeuupDTA-25200,Mangalore,1,map-mangaluru-PeuupDTA
+mangaluru-PeuupDTA,WK,mangaluru-PeuupDTA-32400,Mangalore,1,map-mangaluru-PeuupDTA
+mangaluru-PeuupDTA,WK,mangaluru-PeuupDTA-36000,Mangalore,1,map-mangaluru-PeuupDTA
+mangaluru-PeuupDTA,WK,mangaluru-PeuupDTA-72000,Mangalore,1,map-mangaluru-PeuupDTA
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-25200,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-32400,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-36000,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-39600,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-43200,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-46800,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-50400,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-54000,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-57600,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-61200,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-64800,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-68400,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-72000,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-75600,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-PniSPxaO,WK,mangaluru-PniSPxaO-79200,Ermala,1,map-mangaluru-PniSPxaO
+mangaluru-QFyMWUaI,WK,mangaluru-QFyMWUaI-25200,BC Road,0,map-mangaluru-QFyMWUaI
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-25200,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-32400,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-36000,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-39600,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-43200,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-46800,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-50400,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-54000,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-57600,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-61200,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-64800,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-68400,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-72000,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-75600,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QbVXtOVw,WK,mangaluru-QbVXtOVw-79200,Thoudugoli,0,map-mangaluru-QbVXtOVw
+mangaluru-QyjKMeET,WK,mangaluru-QyjKMeET-25200,Vittla,1,map-mangaluru-QyjKMeET
+mangaluru-QyjKMeET,WK,mangaluru-QyjKMeET-32400,Vittla,1,map-mangaluru-QyjKMeET
+mangaluru-QyjKMeET,WK,mangaluru-QyjKMeET-36000,Vittla,1,map-mangaluru-QyjKMeET
+mangaluru-RLgutiuk,WK,mangaluru-RLgutiuk-36000,BC Road,1,map-mangaluru-RLgutiuk
+mangaluru-ROdKjEcH,WK,mangaluru-ROdKjEcH-36000,Venoor,0,map-mangaluru-ROdKjEcH
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-25200,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-32400,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-36000,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-39600,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-43200,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-46800,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-50400,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-54000,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-57600,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-61200,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-64800,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-68400,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-72000,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-75600,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RPmequRM,WK,mangaluru-RPmequRM-79200,Chelairu,0,map-mangaluru-RPmequRM
+mangaluru-RWhUlgwr,WK,mangaluru-RWhUlgwr-25200,Bajpe,1,map-mangaluru-RWhUlgwr
+mangaluru-RWhUlgwr,WK,mangaluru-RWhUlgwr-75600,Bajpe,1,map-mangaluru-RWhUlgwr
+mangaluru-RWhUlgwr,WK,mangaluru-RWhUlgwr-79200,Bajpe,1,map-mangaluru-RWhUlgwr
+mangaluru-RXRmkArt,WK,mangaluru-RXRmkArt-26002,Mangalore,1,map-mangaluru-RXRmkArt
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-25200,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-32400,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-36000,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-39600,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-43200,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-46800,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-50400,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-54000,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-57600,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-61200,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-64800,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-68400,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-72000,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-75600,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-RtZZrCnl,WK,mangaluru-RtZZrCnl-79200,Inna,0,map-mangaluru-RtZZrCnl
+mangaluru-SCsxYjJx,WK,mangaluru-SCsxYjJx-25200,Mangalore,0,map-mangaluru-SCsxYjJx
+mangaluru-SCsxYjJx,WK,mangaluru-SCsxYjJx-32400,Mangalore,0,map-mangaluru-SCsxYjJx
+mangaluru-SCsxYjJx,WK,mangaluru-SCsxYjJx-36000,Mangalore,0,map-mangaluru-SCsxYjJx
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-25944,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-33144,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-36744,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-40344,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-43944,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-47544,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-51144,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-54744,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-58344,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-61944,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-65544,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-69144,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-72744,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-76344,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SGMhpBHm,WK,mangaluru-SGMhpBHm-79944,Puttur,0,map-mangaluru-SGMhpBHm
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-25200,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-32400,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-36000,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-39600,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-43200,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-46800,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-50400,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-54000,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-57600,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-61200,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-64800,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-68400,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-72000,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-75600,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SLZoLgRP,WK,mangaluru-SLZoLgRP-79200,BC Road,0,map-mangaluru-SLZoLgRP
+mangaluru-SXvPPvas,WK,mangaluru-SXvPPvas-27130,Udupi,0,map-mangaluru-SXvPPvas
+mangaluru-SXvPPvas,WK,mangaluru-SXvPPvas-71410,Udupi,0,map-mangaluru-SXvPPvas
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-29826,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-37026,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-40626,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-44226,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-47826,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-51426,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-55026,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-58626,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-62226,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-65826,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-69426,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-73026,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-76626,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-80226,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-ScgCgUXl,WK,mangaluru-ScgCgUXl-83826,Mangalore,1,map-mangaluru-ScgCgUXl
+mangaluru-SpRWWnLA,WK,mangaluru-SpRWWnLA-25200,Mangalore,1,map-mangaluru-SpRWWnLA
+mangaluru-SpRWWnLA,WK,mangaluru-SpRWWnLA-32400,Mangalore,1,map-mangaluru-SpRWWnLA
+mangaluru-SpRWWnLA,WK,mangaluru-SpRWWnLA-36000,Mangalore,1,map-mangaluru-SpRWWnLA
+mangaluru-SpRWWnLA,WK,mangaluru-SpRWWnLA-75600,Mangalore,1,map-mangaluru-SpRWWnLA
+mangaluru-SpRWWnLA,WK,mangaluru-SpRWWnLA-79200,Mangalore,1,map-mangaluru-SpRWWnLA
+mangaluru-SweRtxlX,WK,mangaluru-SweRtxlX-25200,Mangalore,1,map-mangaluru-SweRtxlX
+mangaluru-SweRtxlX,WK,mangaluru-SweRtxlX-32400,Mangalore,1,map-mangaluru-SweRtxlX
+mangaluru-SweRtxlX,WK,mangaluru-SweRtxlX-36000,Mangalore,1,map-mangaluru-SweRtxlX
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-25200,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-32400,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-36000,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-39600,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-43200,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-46800,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-50400,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-54000,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-57600,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-61200,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-64800,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-68400,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-72000,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-75600,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TJQwVXkR,WK,mangaluru-TJQwVXkR-79200,Thalapady,0,map-mangaluru-TJQwVXkR
+mangaluru-TqAKoGMJ,WK,mangaluru-TqAKoGMJ-25200,Mangalore,1,map-mangaluru-TqAKoGMJ
+mangaluru-TqAKoGMJ,WK,mangaluru-TqAKoGMJ-32400,Mangalore,1,map-mangaluru-TqAKoGMJ
+mangaluru-TqAKoGMJ,WK,mangaluru-TqAKoGMJ-36000,Mangalore,1,map-mangaluru-TqAKoGMJ
+mangaluru-TqAKoGMJ,WK,mangaluru-TqAKoGMJ-79200,Mangalore,1,map-mangaluru-TqAKoGMJ
+mangaluru-UCDhcIJw,WK,mangaluru-UCDhcIJw-25742,Mangalore,1,map-mangaluru-UCDhcIJw
+mangaluru-UCDhcIJw,WK,mangaluru-UCDhcIJw-32942,Mangalore,1,map-mangaluru-UCDhcIJw
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-25814,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-33014,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-36614,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-40214,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-43814,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-47414,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-51014,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-54614,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-58214,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-61814,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-65414,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-69014,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-72614,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-76214,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-UFYcjmuV,WK,mangaluru-UFYcjmuV-79814,Kunjathbail Ayappa Circle,0,map-mangaluru-UFYcjmuV
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-26598,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-33798,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-37398,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-40998,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-44598,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-48198,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-51798,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-55398,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-58998,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-62598,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-66198,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-69798,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-73398,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-76998,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-URsxutaH,WK,mangaluru-URsxutaH-80598,Mangalore,1,map-mangaluru-URsxutaH
+mangaluru-UqqkpbBy,WK,mangaluru-UqqkpbBy-25200,Puttur,1,map-mangaluru-UqqkpbBy
+mangaluru-UqqkpbBy,WK,mangaluru-UqqkpbBy-32400,Puttur,1,map-mangaluru-UqqkpbBy
+mangaluru-UqqkpbBy,WK,mangaluru-UqqkpbBy-36000,Puttur,1,map-mangaluru-UqqkpbBy
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-26982,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-34182,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-37782,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-41382,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-44982,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-48582,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-52182,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-55782,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-59382,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-62982,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-66582,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-70182,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-73782,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-77382,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-UtIXigor,WK,mangaluru-UtIXigor-80982,Mangalore,1,map-mangaluru-UtIXigor
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-25200,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-32400,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-36000,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-39600,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-43200,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-46800,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-50400,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-54000,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-57600,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-61200,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-64800,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-68400,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-72000,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-75600,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VacJLxaI,WK,mangaluru-VacJLxaI-79200,Baikampady,1,map-mangaluru-VacJLxaI
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-25200,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-32400,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-36000,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-39600,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-43200,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-46800,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-50400,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-54000,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-57600,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-61200,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-64800,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-68400,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-72000,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-75600,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VcYYnCJn,WK,mangaluru-VcYYnCJn-79200,Kunjathbail Ayappa Circle,0,map-mangaluru-VcYYnCJn
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-25200,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-26100,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-27000,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-28800,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-30600,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-32400,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-36000,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-39600,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-43200,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-46800,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-50400,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-54000,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-57600,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-61200,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-64800,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-68400,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VicKjUac,WK,mangaluru-VicKjUac-72000,Mangalore,1,map-mangaluru-VicKjUac
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-27302,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-34502,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-38102,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-41702,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-45302,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-48902,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-52502,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-56102,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-59702,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-63302,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-66902,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-70502,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-74102,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-77702,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-VpzFkNlO,WK,mangaluru-VpzFkNlO-81302,State Bank Bus Stop,1,map-mangaluru-VpzFkNlO
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-25200,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-32400,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-36000,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-39600,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-43200,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-46800,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-50400,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-54000,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-57600,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-61200,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-64800,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-68400,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-72000,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-75600,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WMPDAaVc,WK,mangaluru-WMPDAaVc-79200,Moodbidri Bus Stand,1,map-mangaluru-WMPDAaVc
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-25200,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-32400,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-36000,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-39600,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-43200,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-46800,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-50400,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-54000,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-57600,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-61200,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-64800,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-68400,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-72000,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-75600,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WjtnHlXE,WK,mangaluru-WjtnHlXE-79200,BC Road,0,map-mangaluru-WjtnHlXE
+mangaluru-WqtDMUaQ,WK,mangaluru-WqtDMUaQ-26460,Mission Compound,0,map-mangaluru-WqtDMUaQ
+mangaluru-WqtDMUaQ,WK,mangaluru-WqtDMUaQ-70740,Mission Compound,0,map-mangaluru-WqtDMUaQ
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-25200,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-32400,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-36000,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-39600,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-43200,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-46800,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-50400,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-54000,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-57600,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-61200,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-64800,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-68400,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-72000,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-75600,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-WzqdIxXs,WK,mangaluru-WzqdIxXs-79200,Thoudugoli,0,map-mangaluru-WzqdIxXs
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-25561,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-32761,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-36361,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-39961,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-43561,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-47161,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-50761,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-54361,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-57961,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-61561,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-65161,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-68761,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-72361,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-75961,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XAphZosQ,WK,mangaluru-XAphZosQ-79561,Mangalore,1,map-mangaluru-XAphZosQ
+mangaluru-XYoUrWCE,WK,mangaluru-XYoUrWCE-81366,State Bank Bus Stop,0,map-mangaluru-XYoUrWCE
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-25200,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-27000,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-27900,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-29700,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-30600,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-32400,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-33300,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-35100,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-36000,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-37800,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-38700,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-40500,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-41400,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-43200,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-44100,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-46800,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-47700,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-50100,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-52500,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-55200,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-55800,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-57600,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-58800,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-60600,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-61800,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-63600,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-64500,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-66300,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-67200,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-XqvRYkbO,WK,mangaluru-XqvRYkbO-69000,Mangaladevi Bus Stop,1,map-mangaluru-XqvRYkbO
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-25200,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-32400,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-36000,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-39600,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-43200,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-46800,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-50400,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-54000,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-57600,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-61200,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-64800,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-68400,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-72000,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-75600,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YBTbzNEK,WK,mangaluru-YBTbzNEK-79200,Kottara,1,map-mangaluru-YBTbzNEK
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-25559,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-32759,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-36359,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-39959,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-43559,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-47159,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-50759,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-54359,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-57959,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-61559,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-65159,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-68759,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-72359,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-75959,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YGzjriGO,WK,mangaluru-YGzjriGO-79559,Dambel,0,map-mangaluru-YGzjriGO
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-25200,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-32400,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-36000,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-39600,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-43200,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-46800,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-50400,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-54000,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-57600,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-61200,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-64800,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-68400,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-72000,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-75600,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YKAATUzW,WK,mangaluru-YKAATUzW-79200,Ammunje,0,map-mangaluru-YKAATUzW
+mangaluru-YWjTWZKM,WK,mangaluru-YWjTWZKM-25200,Uppala,1,map-mangaluru-YWjTWZKM
+mangaluru-YWjTWZKM,WK,mangaluru-YWjTWZKM-32400,Uppala,1,map-mangaluru-YWjTWZKM
+mangaluru-YWjTWZKM,WK,mangaluru-YWjTWZKM-36000,Uppala,1,map-mangaluru-YWjTWZKM
+mangaluru-YscAdPEQ,WK,mangaluru-YscAdPEQ-27097,Vittla,0,map-mangaluru-YscAdPEQ
+mangaluru-YscAdPEQ,WK,mangaluru-YscAdPEQ-71377,Vittla,0,map-mangaluru-YscAdPEQ
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-25200,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-27000,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-27900,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-29700,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-30600,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-32400,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-33300,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-35100,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-36000,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-37800,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-38700,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-40500,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-41400,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-43200,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-44100,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-46800,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-47700,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-50100,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-52500,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-55200,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-55800,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-57600,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-58800,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-60600,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-61800,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-63600,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-64500,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-66300,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-67200,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZVswCviM,WK,mangaluru-ZVswCviM-69000,Janatha Colony,0,map-mangaluru-ZVswCviM
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-25200,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-32400,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-36000,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-39600,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-43200,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-46800,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-50400,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-54000,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-57600,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-61200,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-64800,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-68400,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-72000,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-75600,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZomIPYXk,WK,mangaluru-ZomIPYXk-79200,Udupi,1,map-mangaluru-ZomIPYXk
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-25200,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-32400,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-36000,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-39600,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-43200,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-46800,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-50400,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-54000,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-57600,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-61200,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-64800,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-68400,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-72000,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-75600,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-ZwKMNuUJ,WK,mangaluru-ZwKMNuUJ-79200,Venoor,1,map-mangaluru-ZwKMNuUJ
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-25809,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-33009,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-36609,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-40209,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-43809,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-47409,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-51009,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-54609,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-58209,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-61809,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-65409,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-69009,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-72609,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-76209,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-aJkOJBnY,WK,mangaluru-aJkOJBnY-79809,Kinnigoli,0,map-mangaluru-aJkOJBnY
+mangaluru-adrKhhUH,WK,mangaluru-adrKhhUH-18000,Mangalore,1,
+mangaluru-adrKhhUH,WK,mangaluru-adrKhhUH-21600,Mangalore,1,
+mangaluru-adrKhhUH,WK,mangaluru-adrKhhUH-41400,Mangalore,1,
+mangaluru-adrKhhUH,WK,mangaluru-adrKhhUH-50400,Mangalore,1,
+mangaluru-adrKhhUH,WK,mangaluru-adrKhhUH-72000,Mangalore,1,
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-25200,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-32400,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-36000,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-39600,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-43200,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-46800,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-50400,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-54000,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-57600,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-61200,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-64800,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-68400,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-72000,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-75600,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-arWSMrqz,WK,mangaluru-arWSMrqz-79200,Kolathamajal,1,map-mangaluru-arWSMrqz
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-25200,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-32400,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-36000,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-39600,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-43200,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-46800,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-50400,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-54000,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-57600,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-61200,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-64800,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-68400,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-72000,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-75600,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bKtHPQXE,WK,mangaluru-bKtHPQXE-79200,Benjana Padav,0,map-mangaluru-bKtHPQXE
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-25200,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-32400,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-36000,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-39600,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-43200,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-46800,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-50400,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-54000,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-57600,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-61200,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-64800,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-68400,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-72000,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-75600,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-bfQeDxOm,WK,mangaluru-bfQeDxOm-79200,State Bank Bus Stop,1,map-mangaluru-bfQeDxOm
+mangaluru-cGslmiTR,WK,mangaluru-cGslmiTR-22500,Bhatkal,0,
+mangaluru-cGslmiTR,WK,mangaluru-cGslmiTR-28560,Bhatkal,0,
+mangaluru-cGslmiTR,WK,mangaluru-cGslmiTR-38820,Bhatkal,0,
+mangaluru-cGslmiTR,WK,mangaluru-cGslmiTR-67860,Bhatkal,0,
+mangaluru-cGslmiTR,WK,mangaluru-cGslmiTR-77220,Bhatkal,0,
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-25665,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-32865,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-36465,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-40065,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-43665,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-47265,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-50865,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-54465,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-58065,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-61665,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-65265,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-68865,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-72465,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-76065,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-cwTcfbGC,WK,mangaluru-cwTcfbGC-79665,Moodbidri Bus Stand,0,map-mangaluru-cwTcfbGC
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-25200,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-32400,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-36000,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-39600,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-43200,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-46800,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-50400,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-54000,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-57600,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-61200,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-64800,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-68400,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-72000,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-75600,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-dkPSOmlQ,WK,mangaluru-dkPSOmlQ-79200,Neermarga,0,map-mangaluru-dkPSOmlQ
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-25200,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-32400,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-36000,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-39600,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-43200,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-46800,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-50400,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-54000,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-57600,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-61200,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-64800,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-68400,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-72000,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-75600,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eJVqyari,WK,mangaluru-eJVqyari-79200,VITLA,0,map-mangaluru-eJVqyari
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-25200,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-32400,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-36000,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-39600,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-43200,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-46800,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-50400,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-54000,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-57600,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-61200,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-64800,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-68400,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-72000,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-75600,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-eWyPJmeu,WK,mangaluru-eWyPJmeu-79200,Ganeshapura Or Kaikamba,0,map-mangaluru-eWyPJmeu
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-25200,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-32400,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-36000,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-39600,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-43200,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-46800,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-50400,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-54000,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-57600,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-61200,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-64800,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-68400,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-72000,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-75600,Davangere,0,
+mangaluru-ecjGihdN,WK,mangaluru-ecjGihdN-79200,Davangere,0,
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-25200,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-32400,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-36000,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-39600,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-43200,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-46800,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-50400,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-54000,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-57600,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-61200,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-64800,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-68400,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-72000,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-75600,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-faXLVfjd,WK,mangaluru-faXLVfjd-79200,Kateel,0,map-mangaluru-faXLVfjd
+mangaluru-fvkSfLri,WK,mangaluru-fvkSfLri-25200,Mangalore,1,map-mangaluru-fvkSfLri
+mangaluru-fvkSfLri,WK,mangaluru-fvkSfLri-32400,Mangalore,1,map-mangaluru-fvkSfLri
+mangaluru-fvkSfLri,WK,mangaluru-fvkSfLri-36000,Mangalore,1,map-mangaluru-fvkSfLri
+mangaluru-fvkSfLri,WK,mangaluru-fvkSfLri-79200,Mangalore,1,map-mangaluru-fvkSfLri
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-25200,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-32400,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-36000,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-39600,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-43200,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-46800,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-50400,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-54000,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-57600,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-61200,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-64800,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-68400,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-72000,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-75600,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gGfbQfay,WK,mangaluru-gGfbQfay-79200,Bola,0,map-mangaluru-gGfbQfay
+mangaluru-gppkDUOe,WK,mangaluru-gppkDUOe-26460,State Bank Bus Stop,1,map-mangaluru-gppkDUOe
+mangaluru-gppkDUOe,WK,mangaluru-gppkDUOe-70740,State Bank Bus Stop,1,map-mangaluru-gppkDUOe
+mangaluru-gqckkrBu,WK,mangaluru-gqckkrBu-25200,Shibaror Bus Stop,1,map-mangaluru-gqckkrBu
+mangaluru-gqckkrBu,WK,mangaluru-gqckkrBu-75600,Shibaror Bus Stop,1,map-mangaluru-gqckkrBu
+mangaluru-gqckkrBu,WK,mangaluru-gqckkrBu-79200,Shibaror Bus Stop,1,map-mangaluru-gqckkrBu
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-25200,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-32400,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-36000,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-39600,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-43200,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-46800,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-50400,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-54000,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-57600,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-61200,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-64800,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-68400,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-72000,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-75600,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-gtwrHcIF,WK,mangaluru-gtwrHcIF-79200,Mallikatta,1,map-mangaluru-gtwrHcIF
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-25801,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-33001,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-36601,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-40201,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-43801,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-47401,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-51001,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-54601,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-58201,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-61801,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-65401,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-69001,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-72601,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-76201,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hDNLnveW,WK,mangaluru-hDNLnveW-79801,Kateel,0,map-mangaluru-hDNLnveW
+mangaluru-hFtAjHAI,WK,mangaluru-hFtAjHAI-53100,Ab Shetty Circle Or Nehru Circle,1,map-mangaluru-hFtAjHAI
+mangaluru-hFtAjHAI,WK,mangaluru-hFtAjHAI-54000,Ab Shetty Circle Or Nehru Circle,1,map-mangaluru-hFtAjHAI
+mangaluru-hFtAjHAI,WK,mangaluru-hFtAjHAI-55200,Ab Shetty Circle Or Nehru Circle,1,map-mangaluru-hFtAjHAI
+mangaluru-hFtAjHAI,WK,mangaluru-hFtAjHAI-56400,Ab Shetty Circle Or Nehru Circle,1,map-mangaluru-hFtAjHAI
+mangaluru-hFtAjHAI,WK,mangaluru-hFtAjHAI-57600,Ab Shetty Circle Or Nehru Circle,1,map-mangaluru-hFtAjHAI
+mangaluru-hGxHqwJd,WK,mangaluru-hGxHqwJd-25200,Surathkal,1,map-mangaluru-hGxHqwJd
+mangaluru-hGxHqwJd,WK,mangaluru-hGxHqwJd-32400,Surathkal,1,map-mangaluru-hGxHqwJd
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-25612,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-32812,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-36412,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-40012,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-43612,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-47212,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-50812,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-54412,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-58012,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-61612,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-65212,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-68812,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-72412,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-76012,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hLJPKZKF,WK,mangaluru-hLJPKZKF-79612,Thoudugoli,0,map-mangaluru-hLJPKZKF
+mangaluru-hkmNAdWd,WK,mangaluru-hkmNAdWd-25200,Vittla,1,map-mangaluru-hkmNAdWd
+mangaluru-hkmNAdWd,WK,mangaluru-hkmNAdWd-32400,Vittla,1,map-mangaluru-hkmNAdWd
+mangaluru-hkmNAdWd,WK,mangaluru-hkmNAdWd-36000,Vittla,1,map-mangaluru-hkmNAdWd
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-25200,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-32400,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-36000,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-39600,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-43200,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-46800,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-50400,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-54000,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-57600,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-61200,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-64800,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-68400,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-72000,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-75600,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hnWfcQQk,WK,mangaluru-hnWfcQQk-79200,Kankanady Bypass,1,map-mangaluru-hnWfcQQk
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-26960,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-34160,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-37760,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-41360,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-44960,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-48560,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-52160,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-55760,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-59360,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-62960,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-66560,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-70160,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-73760,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-77360,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hommKAEZ,WK,mangaluru-hommKAEZ-80960,Karkala Bus Stand,0,map-mangaluru-hommKAEZ
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-25200,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-32400,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-36000,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-39600,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-43200,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-46800,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-50400,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-54000,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-57600,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-61200,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-64800,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-68400,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-72000,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-75600,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-hrOSnCbr,WK,mangaluru-hrOSnCbr-79200,Gurupura Kaikamba,0,map-mangaluru-hrOSnCbr
+mangaluru-iAdyXWuy,WK,mangaluru-iAdyXWuy-28429,BC Road,0,map-mangaluru-iAdyXWuy
+mangaluru-iAdyXWuy,WK,mangaluru-iAdyXWuy-35629,BC Road,0,map-mangaluru-iAdyXWuy
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-25200,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-32400,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-36000,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-39600,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-43200,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-46800,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-50400,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-54000,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-57600,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-61200,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-64800,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-68400,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-72000,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-75600,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iaLcoYtF,WK,mangaluru-iaLcoYtF-79200,Vittla,0,map-mangaluru-iaLcoYtF
+mangaluru-iqveduYb,WK,mangaluru-iqveduYb-21600,Mangalore,1,map-mangaluru-iqveduYb
+mangaluru-jKjIatEr,WK,mangaluru-jKjIatEr-25200,Aaanekall,0,map-mangaluru-jKjIatEr
+mangaluru-jKjIatEr,WK,mangaluru-jKjIatEr-32400,Aaanekall,0,map-mangaluru-jKjIatEr
+mangaluru-jKjIatEr,WK,mangaluru-jKjIatEr-36000,Aaanekall,0,map-mangaluru-jKjIatEr
+mangaluru-jYjBKhKd,WK,mangaluru-jYjBKhKd-26594,State Bank Bus Stop,1,map-mangaluru-jYjBKhKd
+mangaluru-jYjBKhKd,WK,mangaluru-jYjBKhKd-80594,State Bank Bus Stop,1,map-mangaluru-jYjBKhKd
+mangaluru-juXlcbHX,WK,mangaluru-juXlcbHX-25200,Puttur,0,map-mangaluru-juXlcbHX
+mangaluru-juXlcbHX,WK,mangaluru-juXlcbHX-32400,Puttur,0,map-mangaluru-juXlcbHX
+mangaluru-juXlcbHX,WK,mangaluru-juXlcbHX-36000,Puttur,0,map-mangaluru-juXlcbHX
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-25495,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-32695,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-36295,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-39895,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-43495,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-47095,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-50695,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-54295,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-57895,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-61495,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-65095,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-68695,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-72295,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-75895,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kKCKUusy,WK,mangaluru-kKCKUusy-79495,Mangaladevi Bus Stop,1,map-mangaluru-kKCKUusy
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-25200,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-32400,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-36000,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-39600,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-43200,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-46800,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-50400,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-54000,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-57600,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-61200,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-64800,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-68400,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-72000,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-75600,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kSVyPtlt,WK,mangaluru-kSVyPtlt-79200,Dharmanagara,0,map-mangaluru-kSVyPtlt
+mangaluru-kTtQFzzj,WK,mangaluru-kTtQFzzj-25200,Shimoga,1,
+mangaluru-kTtQFzzj,WK,mangaluru-kTtQFzzj-32400,Shimoga,1,
+mangaluru-kTtQFzzj,WK,mangaluru-kTtQFzzj-36000,Shimoga,1,
+mangaluru-kxqgJvsm,WK,mangaluru-kxqgJvsm-25200,Bedagudde,1,map-mangaluru-kxqgJvsm
+mangaluru-kxqgJvsm,WK,mangaluru-kxqgJvsm-32400,Bedagudde,1,map-mangaluru-kxqgJvsm
+mangaluru-kxqgJvsm,WK,mangaluru-kxqgJvsm-39600,Bedagudde,1,map-mangaluru-kxqgJvsm
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-27132,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-34332,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-37932,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-41532,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-45132,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-48732,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-52332,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-55932,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-59532,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-63132,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-66732,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-70332,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-73932,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-77532,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lMjAHxZc,WK,mangaluru-lMjAHxZc-81132,Kateel,0,map-mangaluru-lMjAHxZc
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-25200,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-32400,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-36000,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-39600,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-43200,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-46800,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-50400,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-54000,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-57600,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-61200,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-64800,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-68400,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-72000,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-75600,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-lVecahGl,WK,mangaluru-lVecahGl-79200,State Bank Bus Stop,1,map-mangaluru-lVecahGl
+mangaluru-ljHYSRXZ,WK,mangaluru-ljHYSRXZ-18000,Puttur,0,map-mangaluru-ljHYSRXZ
+mangaluru-ljHYSRXZ,WK,mangaluru-ljHYSRXZ-21600,Puttur,0,map-mangaluru-ljHYSRXZ
+mangaluru-ljHYSRXZ,WK,mangaluru-ljHYSRXZ-41400,Puttur,0,map-mangaluru-ljHYSRXZ
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-25402,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-32602,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-36202,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-39802,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-43402,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-47002,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-50602,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-54202,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-57802,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-61402,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-65002,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-68602,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-72202,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-75802,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-ljNMkEqF,WK,mangaluru-ljNMkEqF-79402,Kumpala Or Amrith Nagar,0,map-mangaluru-ljNMkEqF
+mangaluru-lqYLcuTg,WK,mangaluru-lqYLcuTg-25200,NUTHAN COLLEGE,0,
+mangaluru-lqYLcuTg,WK,mangaluru-lqYLcuTg-32400,NUTHAN COLLEGE,0,
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-25200,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-32400,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-36000,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-39600,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-43200,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-46800,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-50400,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-54000,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-57600,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-61200,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-64800,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-68400,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-72000,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-75600,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mAHvZMEQ,WK,mangaluru-mAHvZMEQ-79200,Moodbidri Bus Stand,0,map-mangaluru-mAHvZMEQ
+mangaluru-mQudqZat,WK,mangaluru-mQudqZat-26460,BC Road,1,map-mangaluru-mQudqZat
+mangaluru-mQudqZat,WK,mangaluru-mQudqZat-70740,BC Road,1,map-mangaluru-mQudqZat
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-25200,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-32400,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-36000,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-39600,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-43200,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-46800,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-50400,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-54000,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-57600,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-61200,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-64800,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-68400,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-72000,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-75600,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-mRHPFEDm,WK,mangaluru-mRHPFEDm-79200,Melkar,0,map-mangaluru-mRHPFEDm
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-25200,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-32400,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-36000,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-39600,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-43200,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-46800,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-50400,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-54000,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-57600,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-61200,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-64800,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-68400,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-72000,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-75600,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-moXpCLSi,WK,mangaluru-moXpCLSi-79200,Mangalore,1,map-mangaluru-moXpCLSi
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-25200,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-32400,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-36000,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-39600,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-43200,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-46800,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-50400,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-54000,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-57600,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-61200,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-64800,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-68400,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-72000,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-75600,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nQkCcWjM,WK,mangaluru-nQkCcWjM-79200,Parapady,0,map-mangaluru-nQkCcWjM
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-25200,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-32400,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-36000,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-39600,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-43200,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-46800,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-50400,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-54000,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-57600,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-61200,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-64800,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-68400,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-72000,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-75600,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nThGTxZz,WK,mangaluru-nThGTxZz-79200,BC Road,1,map-mangaluru-nThGTxZz
+mangaluru-nuiOiBdY,WK,mangaluru-nuiOiBdY-25200,Kunjathbail Ayappa Circle,0,map-mangaluru-nuiOiBdY
+mangaluru-nuiOiBdY,WK,mangaluru-nuiOiBdY-32400,Kunjathbail Ayappa Circle,0,map-mangaluru-nuiOiBdY
+mangaluru-nwMxUQMN,WK,mangaluru-nwMxUQMN-26460,Gurupura Kaikamba,1,map-mangaluru-nwMxUQMN
+mangaluru-nwMxUQMN,WK,mangaluru-nwMxUQMN-70740,Gurupura Kaikamba,1,map-mangaluru-nwMxUQMN
+mangaluru-nxSWBFTb,WK,mangaluru-nxSWBFTb-25200,State Bank Bus Stop,1,map-mangaluru-nxSWBFTb
+mangaluru-nxhiURVB,WK,mangaluru-nxhiURVB-27029,Mangalore,1,map-mangaluru-nxhiURVB
+mangaluru-oGYmawUl,WK,mangaluru-oGYmawUl-28856,BC Road,0,map-mangaluru-oGYmawUl
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-25200,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-32400,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-36000,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-39600,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-43200,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-46800,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-50400,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-54000,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-57600,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-61200,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-64800,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-68400,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-72000,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-75600,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIFpLJmV,WK,mangaluru-oIFpLJmV-79200,Ganeshpura Or Kaikamba,1,map-mangaluru-oIFpLJmV
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-25872,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-33072,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-36672,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-40272,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-43872,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-47472,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-51072,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-54672,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-58272,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-61872,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-65472,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-69072,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-72672,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-76272,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oIdKAAQI,WK,mangaluru-oIdKAAQI-79872,Abbettu,1,map-mangaluru-oIdKAAQI
+mangaluru-oOTGFIFV,WK,mangaluru-oOTGFIFV-25562,Mangalore,1,map-mangaluru-oOTGFIFV
+mangaluru-oOTGFIFV,WK,mangaluru-oOTGFIFV-32762,Mangalore,1,map-mangaluru-oOTGFIFV
+mangaluru-oOTGFIFV,WK,mangaluru-oOTGFIFV-36362,Mangalore,1,map-mangaluru-oOTGFIFV
+mangaluru-oOTGFIFV,WK,mangaluru-oOTGFIFV-79562,Mangalore,1,map-mangaluru-oOTGFIFV
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-25800,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-33000,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-36600,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-40200,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-43800,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-47400,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-51000,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-54600,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-58200,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-61800,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-65400,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-69000,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-72600,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-76200,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-oOZcIpJc,WK,mangaluru-oOZcIpJc-79800,Udupi,0,map-mangaluru-oOZcIpJc
+mangaluru-obMlrWOK,WK,mangaluru-obMlrWOK-25200,Sagar,0,
+mangaluru-obMlrWOK,WK,mangaluru-obMlrWOK-32400,Sagar,0,
+mangaluru-obMlrWOK,WK,mangaluru-obMlrWOK-36000,Sagar,0,
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-25200,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-32400,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-36000,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-39600,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-43200,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-46800,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-50400,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-54000,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-57600,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-61200,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-64800,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-68400,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-72000,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-ogrkFRhG,WK,mangaluru-ogrkFRhG-75600,Mangalore,0,map-mangaluru-ogrkFRhG
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-25583,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-32783,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-36383,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-39983,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-43583,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-47183,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-50783,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-54383,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-57983,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-61583,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-65183,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-68783,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-72383,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-75983,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-okgFTCUV,WK,mangaluru-okgFTCUV-79583,BC Road,0,map-mangaluru-okgFTCUV
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-25200,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-32400,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-36000,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-39600,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-43200,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-46800,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-50400,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-54000,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-57600,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-61200,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-64800,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-68400,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-72000,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-75600,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-onrtLbRQ,WK,mangaluru-onrtLbRQ-79200,Mallikatta,1,map-mangaluru-onrtLbRQ
+mangaluru-outRktvt,WK,mangaluru-outRktvt-25200,Vittla,0,map-mangaluru-outRktvt
+mangaluru-outRktvt,WK,mangaluru-outRktvt-32400,Vittla,0,map-mangaluru-outRktvt
+mangaluru-outRktvt,WK,mangaluru-outRktvt-39600,Vittla,0,map-mangaluru-outRktvt
+mangaluru-pSlmMpZc,WK,mangaluru-pSlmMpZc-25200,Derlakatte,1,
+mangaluru-pSlmMpZc,WK,mangaluru-pSlmMpZc-32400,Derlakatte,1,
+mangaluru-pSlmMpZc,WK,mangaluru-pSlmMpZc-36000,Derlakatte,1,
+mangaluru-pSlmMpZc,WK,mangaluru-pSlmMpZc-39600,Derlakatte,1,
+mangaluru-pSlmMpZc,WK,mangaluru-pSlmMpZc-43200,Derlakatte,1,
+mangaluru-pSlmMpZc,WK,mangaluru-pSlmMpZc-46800,Derlakatte,1,
+mangaluru-pSlmMpZc,WK,mangaluru-pSlmMpZc-50400,Derlakatte,1,
+mangaluru-pSlmMpZc,WK,mangaluru-pSlmMpZc-54000,Derlakatte,1,
+mangaluru-pSlmMpZc,WK,mangaluru-pSlmMpZc-57600,Derlakatte,1,
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-25200,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-32400,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-36000,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-39600,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-43200,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-46800,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-50400,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-54000,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-57600,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-61200,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-64800,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-68400,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-72000,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-75600,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-pVgItWPP,WK,mangaluru-pVgItWPP-79200,State Bank Bus Stop,1,map-mangaluru-pVgItWPP
+mangaluru-paBMTiBN,WK,mangaluru-paBMTiBN-25200,Kankanady,1,map-mangaluru-paBMTiBN
+mangaluru-paBMTiBN,WK,mangaluru-paBMTiBN-32400,Kankanady,1,map-mangaluru-paBMTiBN
+mangaluru-paBMTiBN,WK,mangaluru-paBMTiBN-39600,Kankanady,1,map-mangaluru-paBMTiBN
+mangaluru-paBMTiBN,WK,mangaluru-paBMTiBN-46800,Kankanady,1,map-mangaluru-paBMTiBN
+mangaluru-paBMTiBN,WK,mangaluru-paBMTiBN-57600,Kankanady,1,map-mangaluru-paBMTiBN
+mangaluru-paBMTiBN,WK,mangaluru-paBMTiBN-62100,Kankanady,1,map-mangaluru-paBMTiBN
+mangaluru-paBMTiBN,WK,mangaluru-paBMTiBN-64800,Kankanady,1,map-mangaluru-paBMTiBN
+mangaluru-paBMTiBN,WK,mangaluru-paBMTiBN-69300,Kankanady,1,map-mangaluru-paBMTiBN
+mangaluru-qNdKfIZT,WK,mangaluru-qNdKfIZT-23400,Mangaladevi Bus Stop,0,map-mangaluru-qNdKfIZT
+mangaluru-qNdKfIZT,WK,mangaluru-qNdKfIZT-26100,Mangaladevi Bus Stop,0,map-mangaluru-qNdKfIZT
+mangaluru-qNdKfIZT,WK,mangaluru-qNdKfIZT-28800,Mangaladevi Bus Stop,0,map-mangaluru-qNdKfIZT
+mangaluru-qNdKfIZT,WK,mangaluru-qNdKfIZT-45900,Mangaladevi Bus Stop,0,map-mangaluru-qNdKfIZT
+mangaluru-qNdKfIZT,WK,mangaluru-qNdKfIZT-55800,Mangaladevi Bus Stop,0,map-mangaluru-qNdKfIZT
+mangaluru-qNdKfIZT,WK,mangaluru-qNdKfIZT-65700,Mangaladevi Bus Stop,0,map-mangaluru-qNdKfIZT
+mangaluru-qpzSHzGK,WK,mangaluru-qpzSHzGK-26460,Chelairu,1,map-mangaluru-qpzSHzGK
+mangaluru-qpzSHzGK,WK,mangaluru-qpzSHzGK-70740,Chelairu,1,map-mangaluru-qpzSHzGK
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-25200,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-32400,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-36000,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-39600,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-43200,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-46800,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-50400,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-54000,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-57600,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-61200,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-64800,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-68400,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-72000,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-75600,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-qqGcDRbq,WK,mangaluru-qqGcDRbq-79200,Kinnigoli,0,map-mangaluru-qqGcDRbq
+mangaluru-rACbWWUI,WK,mangaluru-rACbWWUI-25200,Mangalore,1,map-mangaluru-rACbWWUI
+mangaluru-rACbWWUI,WK,mangaluru-rACbWWUI-32400,Mangalore,1,map-mangaluru-rACbWWUI
+mangaluru-rACbWWUI,WK,mangaluru-rACbWWUI-36000,Mangalore,1,map-mangaluru-rACbWWUI
+mangaluru-rACbWWUI,WK,mangaluru-rACbWWUI-79200,Mangalore,1,map-mangaluru-rACbWWUI
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-21600,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-22200,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-22800,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-23400,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-24000,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-24600,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-25200,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-25800,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-26400,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-27000,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-27600,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-28200,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-28800,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-29400,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-30000,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-30600,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-31200,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-31800,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-32400,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-33000,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-33600,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-34800,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-36600,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-38400,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-40800,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-42000,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-43800,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-45600,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-47400,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-49200,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-51600,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-52800,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-54600,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-56400,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-58200,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-60000,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-61800,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-63600,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-65400,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-67200,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-69000,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-70800,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-72600,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-74400,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-76200,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-78000,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rIdPDOIw,WK,mangaluru-rIdPDOIw-79800,Mangalore KSRTC Bus Stand,0,map-mangaluru-rIdPDOIw
+mangaluru-rpqAMQge,WK,mangaluru-rpqAMQge-25200,State Bank Bus Stop,1,map-mangaluru-rpqAMQge
+mangaluru-rpqAMQge,WK,mangaluru-rpqAMQge-32400,State Bank Bus Stop,1,map-mangaluru-rpqAMQge
+mangaluru-rpqAMQge,WK,mangaluru-rpqAMQge-36000,State Bank Bus Stop,1,map-mangaluru-rpqAMQge
+mangaluru-sJPDWBTu,WK,mangaluru-sJPDWBTu-22500,Mangalore,1,
+mangaluru-sJPDWBTu,WK,mangaluru-sJPDWBTu-28560,Mangalore,1,
+mangaluru-sJPDWBTu,WK,mangaluru-sJPDWBTu-38820,Mangalore,1,
+mangaluru-sKBEhoAH,WK,mangaluru-sKBEhoAH-36000,BC Road,1,map-mangaluru-sKBEhoAH
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-25200,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-32400,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-36000,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-39600,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-43200,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-46800,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-50400,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-54000,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-57600,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-61200,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-64800,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-68400,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-72000,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-75600,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sKiYKUgx,WK,mangaluru-sKiYKUgx-79200,Mangalore,1,map-mangaluru-sKiYKUgx
+mangaluru-sNvqSWcr,WK,mangaluru-sNvqSWcr-36000,Moorje,1,map-mangaluru-sNvqSWcr
+mangaluru-sWJbqkyA,WK,mangaluru-sWJbqkyA-40707,Mulki,0,map-mangaluru-sWJbqkyA
+mangaluru-sWJbqkyA,WK,mangaluru-sWJbqkyA-47907,Mulki,0,map-mangaluru-sWJbqkyA
+mangaluru-sWJbqkyA,WK,mangaluru-sWJbqkyA-51507,Mulki,0,map-mangaluru-sWJbqkyA
+mangaluru-sWJbqkyA,WK,mangaluru-sWJbqkyA-55107,Mulki,0,map-mangaluru-sWJbqkyA
+mangaluru-sWJbqkyA,WK,mangaluru-sWJbqkyA-58707,Mulki,0,map-mangaluru-sWJbqkyA
+mangaluru-sWJbqkyA,WK,mangaluru-sWJbqkyA-62307,Mulki,0,map-mangaluru-sWJbqkyA
+mangaluru-sWJbqkyA,WK,mangaluru-sWJbqkyA-65907,Mulki,0,map-mangaluru-sWJbqkyA
+mangaluru-sWJbqkyA,WK,mangaluru-sWJbqkyA-69507,Mulki,0,map-mangaluru-sWJbqkyA
+mangaluru-sWJbqkyA,WK,mangaluru-sWJbqkyA-73107,Mulki,0,map-mangaluru-sWJbqkyA
+mangaluru-sWJbqkyA,WK,mangaluru-sWJbqkyA-76707,Mulki,0,map-mangaluru-sWJbqkyA
+mangaluru-sWJbqkyA,WK,mangaluru-sWJbqkyA-80307,Mulki,0,map-mangaluru-sWJbqkyA
+mangaluru-sWJbqkyA,WK,mangaluru-sWJbqkyA-83907,Mulki,0,map-mangaluru-sWJbqkyA
+mangaluru-sWJbqkyA,WK,mangaluru-sWJbqkyA-87507,Mulki,0,map-mangaluru-sWJbqkyA
+mangaluru-sdFxdgvE,WK,mangaluru-sdFxdgvE-26514,Mangalore,1,map-mangaluru-sdFxdgvE
+mangaluru-sdFxdgvE,WK,mangaluru-sdFxdgvE-33714,Mangalore,1,map-mangaluru-sdFxdgvE
+mangaluru-sdFxdgvE,WK,mangaluru-sdFxdgvE-37314,Mangalore,1,map-mangaluru-sdFxdgvE
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-25200,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-32400,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-36000,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-39600,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-43200,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-46800,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-50400,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-54000,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-57600,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-61200,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-64800,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-68400,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-72000,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-75600,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-smyYqoyU,WK,mangaluru-smyYqoyU-79200,Mangalore,1,map-mangaluru-smyYqoyU
+mangaluru-ssaQegnz,WK,mangaluru-ssaQegnz-25960,Puttur,0,map-mangaluru-ssaQegnz
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-25200,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-32400,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-36000,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-39600,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-43200,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-46800,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-50400,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-54000,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-57600,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-61200,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-64800,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-68400,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-72000,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-75600,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tBrQFWhu,WK,mangaluru-tBrQFWhu-79200,Kollur Express,0,map-mangaluru-tBrQFWhu
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-25200,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-26100,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-27000,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-27900,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-28800,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-29700,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-30600,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-32400,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-36000,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-39600,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-43200,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-46800,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-50400,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-54000,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-57600,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-61200,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-64800,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-68400,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tHwXdtYQ,WK,mangaluru-tHwXdtYQ-72000,Hejamadi,0,map-mangaluru-tHwXdtYQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-25200,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-32400,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-36000,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-39600,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-43200,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-46800,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-50400,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-54000,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-57600,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-61200,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-64800,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-68400,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-72000,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-75600,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-tWxZSrRQ,WK,mangaluru-tWxZSrRQ-79200,Kinnigoli,0,map-mangaluru-tWxZSrRQ
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-25905,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-33105,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-36705,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-40305,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-43905,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-47505,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-51105,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-54705,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-58305,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-61905,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-65505,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-69105,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-72705,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-76305,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-ttKvYmRr,WK,mangaluru-ttKvYmRr-79905,Bajpe,1,map-mangaluru-ttKvYmRr
+mangaluru-tvetAqsN,WK,mangaluru-tvetAqsN-26460,Ganeshpura Or Kaikamba,0,map-mangaluru-tvetAqsN
+mangaluru-tvetAqsN,WK,mangaluru-tvetAqsN-70740,Ganeshpura Or Kaikamba,0,map-mangaluru-tvetAqsN
+mangaluru-tylseGIC,WK,mangaluru-tylseGIC-26460,Moodbidri Bus Stand,0,map-mangaluru-tylseGIC
+mangaluru-tylseGIC,WK,mangaluru-tylseGIC-70740,Moodbidri Bus Stand,0,map-mangaluru-tylseGIC
+mangaluru-uUoDfQtb,WK,mangaluru-uUoDfQtb-25633,Kinnigoli,0,map-mangaluru-uUoDfQtb
+mangaluru-uUoDfQtb,WK,mangaluru-uUoDfQtb-32833,Kinnigoli,0,map-mangaluru-uUoDfQtb
+mangaluru-uqMJfBLP,WK,mangaluru-uqMJfBLP-21600,Kinnigoli,0,map-mangaluru-uqMJfBLP
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-25200,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-32400,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-36000,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-39600,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-43200,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-46800,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-50400,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-54000,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-57600,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-61200,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-64800,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-68400,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-72000,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-75600,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-usVvHgmL,WK,mangaluru-usVvHgmL-79200,Merlapadav,0,map-mangaluru-usVvHgmL
+mangaluru-vZOPOpuh,WK,mangaluru-vZOPOpuh-25200,Puttur,0,map-mangaluru-vZOPOpuh
+mangaluru-vZOPOpuh,WK,mangaluru-vZOPOpuh-32400,Puttur,0,map-mangaluru-vZOPOpuh
+mangaluru-vZOPOpuh,WK,mangaluru-vZOPOpuh-36000,Puttur,0,map-mangaluru-vZOPOpuh
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-25200,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-32400,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-36000,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-39600,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-43200,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-46800,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-50400,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-54000,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-57600,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-61200,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-64800,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-68400,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-72000,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-75600,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vdAAkNDI,WK,mangaluru-vdAAkNDI-79200,Dharmasthala,0,map-mangaluru-vdAAkNDI
+mangaluru-vuEpJDaS,WK,mangaluru-vuEpJDaS-25453,Mangalore,1,map-mangaluru-vuEpJDaS
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-25200,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-32400,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-36000,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-39600,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-43200,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-46800,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-50400,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-54000,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-57600,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-61200,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-64800,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-68400,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-72000,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-75600,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vvZEiShp,WK,mangaluru-vvZEiShp-79200,Mundkoor,0,map-mangaluru-vvZEiShp
+mangaluru-vyQRIqob,WK,mangaluru-vyQRIqob-26460,Kateel,1,map-mangaluru-vyQRIqob
+mangaluru-vyQRIqob,WK,mangaluru-vyQRIqob-70740,Kateel,1,map-mangaluru-vyQRIqob
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-25200,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-32400,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-36000,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-39600,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-43200,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-46800,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-50400,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-54000,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-57600,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-61200,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-64800,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-68400,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-72000,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-75600,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-waHQtSTz,WK,mangaluru-waHQtSTz-79200,State Bank Bus Stop,1,map-mangaluru-waHQtSTz
+mangaluru-wevFYZnK,WK,mangaluru-wevFYZnK-26460,Belthangady,0,map-mangaluru-wevFYZnK
+mangaluru-wevFYZnK,WK,mangaluru-wevFYZnK-70740,Belthangady,0,map-mangaluru-wevFYZnK
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-25584,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-32784,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-36384,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-39984,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-43584,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-47184,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-50784,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-54384,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-57984,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-61584,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-65184,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-68784,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-72384,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-75984,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wimNlClU,WK,mangaluru-wimNlClU-79584,Mangalore,1,map-mangaluru-wimNlClU
+mangaluru-wlIpAPCn,WK,mangaluru-wlIpAPCn-26460,Bajpe,1,map-mangaluru-wlIpAPCn
+mangaluru-wqirLIGB,WK,mangaluru-wqirLIGB-25598,Mangalore,1,map-mangaluru-wqirLIGB
+mangaluru-wqirLIGB,WK,mangaluru-wqirLIGB-32798,Mangalore,1,map-mangaluru-wqirLIGB
+mangaluru-wqirLIGB,WK,mangaluru-wqirLIGB-36398,Mangalore,1,map-mangaluru-wqirLIGB
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-28016,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-35216,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-38816,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-42416,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-46016,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-49616,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-53216,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-56816,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-60416,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-64016,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-67616,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-71216,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-74816,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-78416,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xZdBxVIY,WK,mangaluru-xZdBxVIY-82016,Mangalore,1,map-mangaluru-xZdBxVIY
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-25200,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-32400,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-36000,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-39600,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-43200,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-46800,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-50400,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-54000,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-57600,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-61200,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-64800,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-68400,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-72000,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-75600,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xeVpezEd,WK,mangaluru-xeVpezEd-79200,Inoli Temple,0,map-mangaluru-xeVpezEd
+mangaluru-xhtgnCSV,WK,mangaluru-xhtgnCSV-79498,Kodi Kotepura,0,map-mangaluru-xhtgnCSV
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-25200,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-32400,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-36000,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-39600,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-43200,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-46800,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-50400,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-54000,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-57600,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-61200,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-64800,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-68400,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-72000,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-75600,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xiliSFhw,WK,mangaluru-xiliSFhw-79200,Kollur,0,map-mangaluru-xiliSFhw
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-25200,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-32400,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-36000,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-39600,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-43200,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-46800,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-50400,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-54000,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-57600,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-61200,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-64800,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-68400,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-72000,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-75600,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xnKnHpyX,WK,mangaluru-xnKnHpyX-79200,Mangalore,1,map-mangaluru-xnKnHpyX
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-26308,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-33508,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-37108,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-40708,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-44308,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-47908,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-51508,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-55108,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-58708,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-62308,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-65908,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-69508,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-73108,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-76708,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-xwixCQJC,WK,mangaluru-xwixCQJC-80308,Bajpe,0,map-mangaluru-xwixCQJC
+mangaluru-yNIfLtiD,WK,mangaluru-yNIfLtiD-26460,Ganeshpura Or Kaikamba,0,map-mangaluru-yNIfLtiD
+mangaluru-yNIfLtiD,WK,mangaluru-yNIfLtiD-70740,Ganeshpura Or Kaikamba,0,map-mangaluru-yNIfLtiD
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-25200,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-32400,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-36000,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-39600,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-43200,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-46800,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-50400,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-54000,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-57600,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-61200,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-64800,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-68400,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-72000,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-75600,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-yubQDzQQ,WK,mangaluru-yubQDzQQ-79200,Shimanthur,0,map-mangaluru-yubQDzQQ
+mangaluru-zCRvQlmV,WK,mangaluru-zCRvQlmV-23828,Moodushedde,1,map-mangaluru-zCRvQlmV
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-25324,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-32524,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-36124,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-39724,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-43324,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-46924,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-50524,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-54124,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-57724,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-61324,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-64924,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-68524,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-72124,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-75724,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCWQplVB,WK,mangaluru-zCWQplVB-79324,Bajpe,0,map-mangaluru-zCWQplVB
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-25200,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-32400,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-36000,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-39600,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-43200,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-46800,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-50400,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-54000,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-57600,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-61200,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-64800,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-68400,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-72000,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-75600,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zCfQmAqW,WK,mangaluru-zCfQmAqW-79200,KINNIGOLI,0,map-mangaluru-zCfQmAqW
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-25200,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-32400,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-36000,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-39600,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-43200,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-46800,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-50400,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-54000,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-57600,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-61200,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-64800,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-68400,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-72000,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-75600,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zMmqqilO,WK,mangaluru-zMmqqilO-79200,Karkala Bus Stand,0,map-mangaluru-zMmqqilO
+mangaluru-zsfxmwSO,WK,mangaluru-zsfxmwSO-18000,Kumble,1,map-mangaluru-zsfxmwSO
+mangaluru-zsfxmwSO,WK,mangaluru-zsfxmwSO-21600,Kumble,1,map-mangaluru-zsfxmwSO
+mangaluru-zsfxmwSO,WK,mangaluru-zsfxmwSO-41400,Kumble,1,map-mangaluru-zsfxmwSO
+mangaluru-zwOeUCNf,WK,mangaluru-zwOeUCNf-26460,BC Road,1,map-mangaluru-zwOeUCNf
+mangaluru-zwOeUCNf,WK,mangaluru-zwOeUCNf-70740,BC Road,1,map-mangaluru-zwOeUCNf

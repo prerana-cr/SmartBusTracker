@@ -1,0 +1,209 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type
+mangaluru-AQBtZPqU,KCT,Palimar-Mangalore Via Surthkal,Palimar to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-AQdaGTqk,SERVICE_POLALI,Mulki-Malali,Mulki to Malali,Chalo Mangaluru; direction DOWN,3
+mangaluru-BDyznvmf,MLORE_SERVICE_BUSES,Mangalore-Karkala,Mangalore KSRTC Bus Stand to Karkala Bus Stand,Chalo Mangaluru; direction DOWN,3
+mangaluru-BauPoLfU,DKBOA,Thoudugoli-Mangalore Via Manjeshwar,Thoudugoli to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-BxovYVwf,DKBOA,Mangalore-Belman Via Gurupura Kaikamba,Mangalore to Belman,Chalo Mangaluru; direction UP,3
+mangaluru-COigkwrU,DKBOA,21-B Rajalaxmi,Konimar to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-CWPKPNox,SBCR,BC Road-Mangalore Via Punchame,BC Road to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-CafrqfCY,DKBOA,16-B Via Lalbagh,Ab Shetty Circle Or Nehru Circle to Bokkapattana,Chalo Mangaluru; direction UP,3
+mangaluru-DArcKZQj,KCT,Bola-Mangalore,Bola to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-DmFwVTas,DKBOA,Nagaon-Umrangso,Nagoan to Umrangso Hills,Chalo Mangaluru; direction UP,3
+mangaluru-ECluirNE,MLORE_SERVICE_BUSES,Mangalore-Puttur Via Assaigoli,State Bank Bus Stop to Puttur,Chalo Mangaluru; direction UP,3
+mangaluru-EgyPUFlt,KCT,Udupi-Mangalore Via Kpt,Udupi to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-EoIXeNEe,SERVICE_POLALI,Kateel-B C Road via Kolthamajal,Kinnigoli to BC Road,Chalo Mangaluru; direction DOWN,3
+mangaluru-EyJZNtjS,DKBOA,Benjanapadav-Mangalore Via Adyar,Benjana Padav to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-FBNDpjmm,KCT,Ermal-Surathkal Via Bajpe,Ermala to Surathkal,Chalo Mangaluru; direction UP,3
+mangaluru-FGPbYfMN,DKBOA,Mangalore-Karkala Via Mulki,Mangalore to Karkala Bus Stand,Chalo Mangaluru; direction DOWN,3
+mangaluru-FHZbGIFm,MLORE_SERVICE_BUSES,Kunjathbail-Thoudugoli Via Kolya,Kunjathbail Ayappa Circle to Thoudugoli,Chalo Mangaluru; direction DOWN,3
+mangaluru-FPhjPmHn,DKBOA,Mangalore-Kadandale,Mangalore to Kadandale,Chalo Mangaluru; direction UP,3
+mangaluru-FlOPsLVn,DKBOA,Mangalore-Kuppepadavu Via Moodbidri,Mangalore to Kuppepadav,Chalo Mangaluru; direction UP,3
+mangaluru-FnuRhARY,DKBOA,4-A Rajalaxmi,Merlapadav to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-FvPxPPbk,ROUTE_42_44,44-I,Surathkal to Kumpala Or Amrith Nagar,Chalo Mangaluru; direction DOWN,3
+mangaluru-FvrnoOyk,DKBOA,Service Mangalore-Mulky via AJ,Mangalore to Mulki,Chalo Mangaluru; direction UP,3
+mangaluru-FzIhRbvx,CCM,Dharmasthala-Mangalore,Dharmasthala to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-GUrVlQZU,MLORE_SERVICE_BUSES,Arala-Mangalore Via Kukkatte,Arala to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-HIgNeAlH,SBCR,Kateel-BC Road Via Polali,Kateel to BC Road,Chalo Mangaluru; direction DOWN,3
+mangaluru-HNNjidEQ,SERVICE_POLALI,2-C,Bajpe to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-IKlUXEnx,SERVICE_POLALI,Mangalore-Kalai,Mangalore to Kalai,Chalo Mangaluru; direction UP,3
+mangaluru-IKnivbXN,COASTAL_ZONE,2-E,Kankanady to Porkodi Dwara,Chalo Mangaluru; direction UP,3
+mangaluru-IMQeKeNV,DKBOA,Chelairu - Moodbidri Via Jokatte,Chelairu to Moodbidri Bus Stand,Chalo Mangaluru; direction UP,3
+mangaluru-IcTiBIad,MLORE_SERVICE_BUSES,Mangalore-Arala Via Kukkatte,Mangalore to Arala,Chalo Mangaluru; direction UP,3
+mangaluru-IoWzpmPK,MLORE_SERVICE_BUSES,Puttur-Mangalore Via Assaigoli,Puttur to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-IqEGpDmw,SERVICE_POLALI,Moodbidri-Bajpe Via Daddi,Moodbidri Bus Stand to Bajpe,Chalo Mangaluru; direction DOWN,3
+mangaluru-JZGDJGrt,DKBOA,Kuppepadavu-Mangalore Via Moodbidri,Kuppepadav to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-JhezdOAV,KCT,Mangalore-Kadandale Via Surathkal,Mangalore to Kadandale,Chalo Mangaluru; direction UP,3
+mangaluru-JiQgcAne,ROUTE_42_44,44-E Via Hoige Bazar,Kumpala Or Amrith Nagar to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-JrrNHAdY,MLORE_SERVICE_BUSES,Vitla-Vitla,Vittla to Vittla,Chalo Mangaluru; direction DOWN,3
+mangaluru-JrraqkyL,DKBOA,45 Via Kana,State Bank Bus Stop to Ganeshapura Or Kaikamba,Chalo Mangaluru; direction UP,3
+mangaluru-KEGTaotv,SERVICE_POLALI,Mangalore-Abbettu Via Polali,Mangalore to Abbettu,Chalo Mangaluru; direction UP,3
+mangaluru-KKurHIma,SERVICE_POLALI,Mangalore-Kottigehara Via Kalasa,Mangalore to Kottigehara,Chalo Mangaluru; direction UP,3
+mangaluru-KoMxrPsh,DKBOA,Mulky-Talapady,Mulki to Thalapady,Chalo Mangaluru; direction UP,3
+mangaluru-LHNegdrA,DKBOA,Karkala-Mangalore Via Mulki,Karkala Bus Stand to Mangalore,Chalo Mangaluru; direction UP,3
+mangaluru-LScpsZbW,DKBOA,21-B Rajalaxmi,State Bank Bus Stop to Konimar,Chalo Mangaluru; direction UP,3
+mangaluru-LTxjDYoi,KCT,Mangalore-Palimar Via Surthkal,Mangalore to Palimar,Chalo Mangaluru; direction UP,3
+mangaluru-LYiDAIAd,ROUTE_42_44,44-I,Kumpala Or Amrith Nagar to Surathkal,Chalo Mangaluru; direction UP,3
+mangaluru-LaQDrYMI,MLORE_SERVICE_BUSES,Puttur-Vitla,Puttur to Vittla,Chalo Mangaluru; direction DOWN,3
+mangaluru-LgZNxicR,DKBOA,Kadandale-Mangalore,Kadandale to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-LibNdOvh,DKBOA,13-M,Ganeshpura Or Kaikamba to Yeyyadi,Chalo Mangaluru; direction UP,3
+mangaluru-MDnYnYJg,SBCR,Moorje-B C Road,Moorje to BC Road,Chalo Mangaluru; direction UP,3
+mangaluru-MRXceuOC,MLORE_SERVICE_BUSES,Mangalore-Vitla Via Panemangalore,Mangalore to Vittla,Chalo Mangaluru; direction UP,3
+mangaluru-MwUjNWXQ,MLORE_SERVICE_BUSES,B.C Road - Puttur Via Natekal,BC Road to Puttur,Chalo Mangaluru; direction UP,3
+mangaluru-MwqVvRdC,MLORE_SERVICE_BUSES,Vitla-Odiyoor,Vittla to Odiyoor,Chalo Mangaluru; direction UP,3
+mangaluru-NyYMbjHw,DKBOA,Kinnigoli-Mangalore Via Aj,Kinnigoli to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-OFCFeaBj,SBCR,B C Road-Naravi,BC Road to Naravi,Chalo Mangaluru; direction UP,3
+mangaluru-OfOKfYuy,MLORE_SERVICE_BUSES,Mangalore-Vitla Via Madoor,Mangalore to Vittla,Chalo Mangaluru; direction UP,3
+mangaluru-PeuupDTA,SERVICE_POLALI,Kollur-Mangalore Via Byndoor,Kollur Express to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-PniSPxaO,KCT,Surathkal-Ermal Via Bajpe,Surathkal to Ermala,Chalo Mangaluru; direction DOWN,3
+mangaluru-QFyMWUaI,SBCR,Kolathamajal-BC Road,Kolathamajal to BC Road,Chalo Mangaluru; direction UP,3
+mangaluru-QbVXtOVw,DKBOA,Mangalore-Thoudugoli Via Manjeshwar,State Bank Bus Stop to Thoudugoli,Chalo Mangaluru; direction UP,3
+mangaluru-QyjKMeET,MLORE_SERVICE_BUSES,Puttur-Vitla Via Kote,Puttur to Vittla,Chalo Mangaluru; direction DOWN,3
+mangaluru-RLgutiuk,SBCR,Venoor-B C Road,Venoor to BC Road,Chalo Mangaluru; direction DOWN,3
+mangaluru-ROdKjEcH,SBCR,B C Road-Venoor,BC Road to Venoor,Chalo Mangaluru; direction UP,3
+mangaluru-RPmequRM,DKBOA,Moodabidri-Chelairu Via Permude,Moodbidri Bus Stand to Chelairu,Chalo Mangaluru; direction UP,3
+mangaluru-RWhUlgwr,DKBOA,53-C,Kaikamba Gurupura to Bajpe,Chalo Mangaluru; direction DOWN,3
+mangaluru-RXRmkArt,KCT,Kateel-Mangalore Via Balavina Gudde,Kateel to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-RtZZrCnl,KCT,Service Mangalore-Inna via Surathkal,Mangalore to Inna,Chalo Mangaluru; direction UP,3
+mangaluru-SCsxYjJx,SERVICE_POLALI,Venoor-Mangalore,Venoor to Mangalore,Chalo Mangaluru; direction UP,3
+mangaluru-SGMhpBHm,MLORE_SERVICE_BUSES,Mangalore-Puttur via Vitla,Mangalore to Puttur,Chalo Mangaluru; direction UP,3
+mangaluru-SLZoLgRP,SBCR,Mangalore-BC Road Via Punchame,Mangalore to BC Road,Chalo Mangaluru; direction UP,3
+mangaluru-SXvPPvas,DKBOA,Mangalore - Udupi Via Mukka,Mangalore to Udupi,Chalo Mangaluru; direction UP,3
+mangaluru-ScgCgUXl,KCT,Kateel-Mangalore via S Kodi,Kateel to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-SpRWWnLA,MLORE_SERVICE_BUSES,Belman-Mangalore Via Gurupura Kaikamba,Belman to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-SweRtxlX,DKBOA,Service Kollur-Mangalore,Kollur to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-TJQwVXkR,MLORE_SERVICE_BUSES,Mangalore-Thalapady Via Manjanady,Mangalore to Thalapady,Chalo Mangaluru; direction UP,3
+mangaluru-TqAKoGMJ,SERVICE_POLALI,Parapady-Mangalore,Parapady to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-UCDhcIJw,DKBOA,Moodbidri-Mangalore via Vamanjoor,Moodbidri Bus Stand to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-UFYcjmuV,DKBOA,53-B Via Krishnapura,Shibaror Bus Stop to Kunjathbail Ayappa Circle,Chalo Mangaluru; direction UP,3
+mangaluru-URsxutaH,DKBOA,Kinnigoli-Mangalore Via Aikala,Kinnigoli to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-UqqkpbBy,MLORE_SERVICE_BUSES,Anekallu-Puttur,Aaanekall to Puttur,Chalo Mangaluru; direction DOWN,3
+mangaluru-UtIXigor,MLORE_SERVICE_BUSES,B C Road-Mangalore Via Manchi,BC Road to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-VacJLxaI,DKBOA,Gurupura Kaikamba-Baikampady,Gurupura Kaikamba to Baikampady,Chalo Mangaluru; direction DOWN,3
+mangaluru-VcYYnCJn,MLORE_SERVICE_BUSES,Thoudugoli-Kunjathbail Via Kolya,Thoudugoli to Kunjathbail Ayappa Circle,Chalo Mangaluru; direction UP,3
+mangaluru-VicKjUac,KCT,Hejamadi-Mangalore,Hejamadi to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-VpzFkNlO,SERVICE_POLALI,Service Mundkoor-State Bank,Mundkoor to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-WMPDAaVc,DKBOA,Chelairu-Moodabidri Via Permude,Chelairu to Moodbidri Bus Stand,Chalo Mangaluru; direction DOWN,3
+mangaluru-WjtnHlXE,MLORE_SERVICE_BUSES,"Mangalore-B C Road via Konaje,Melkar",State Bank Bus Stop to BC Road,Chalo Mangaluru; direction UP,3
+mangaluru-WqtDMUaQ,ROUTE_42_44,44-B Towards Mission Compound,State Bank Bus Stop to Mission Compound,Chalo Mangaluru; direction UP,3
+mangaluru-WzqdIxXs,DKBOA,54,State Bank Bus Stop to Thoudugoli,Chalo Mangaluru; direction UP,3
+mangaluru-XAphZosQ,MLORE_SERVICE_BUSES,Vitla-Mangalore Via Madoor,Vittla to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-XYoUrWCE,DKBOA,Thoudugoli-State Bank Service,Thoudugoli to State Bank Bus Stop,Chalo Mangaluru; direction UP,3
+mangaluru-XqvRYkbO,COASTAL_ZONE,15-G,Janatha Colony to Mangaladevi Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-YBTbzNEK,DKBOA,51-D,Inoli Temple to Kottara,Chalo Mangaluru; direction DOWN,3
+mangaluru-YGzjriGO,DKBOA,31-C,Mangaladevi Bus Stop to Dambel,Chalo Mangaluru; direction UP,3
+mangaluru-YKAATUzW,DKBOA,12,State Bank Bus Stop to Ammunje,Chalo Mangaluru; direction UP,3
+mangaluru-YWjTWZKM,MLORE_SERVICE_BUSES,Puttur-Uppala,Puttur to Uppala,Chalo Mangaluru; direction DOWN,3
+mangaluru-YscAdPEQ,DKBOA,B C Road - Vitla Via Salethur,BC Road to Vittla,Chalo Mangaluru; direction UP,3
+mangaluru-ZVswCviM,COASTAL_ZONE,15-G,Mangaladevi Bus Stop to Janatha Colony,Chalo Mangaluru; direction UP,3
+mangaluru-ZomIPYXk,MLORE_SERVICE_BUSES,Mangalore-Udupi Via Moodbidri Express,Mangalore to Udupi,Chalo Mangaluru; direction DOWN,3
+mangaluru-ZwKMNuUJ,SERVICE_POLALI,Mangalore-Venoor,Mangalore to Venoor,Chalo Mangaluru; direction DOWN,3
+mangaluru-aJkOJBnY,DKBOA,Mangalore-Kinnigoli Via Aikala,Mangalore to Kinnigoli,Chalo Mangaluru; direction UP,3
+mangaluru-adrKhhUH,SERVICE_POLALI,Kottigehara-Mangalore Via Kalasa,Kottigehara to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-arWSMrqz,SBCR,BC Road-Kolathamajal,BC Road to Kolathamajal,Chalo Mangaluru; direction DOWN,3
+mangaluru-bKtHPQXE,DKBOA,Mangalore-Benjanapadav Via Adyar,State Bank Bus Stop to Benjana Padav,Chalo Mangaluru; direction UP,3
+mangaluru-bfQeDxOm,DKBOA,12,Ammunje to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-cGslmiTR,MLORE_SERVICE_BUSES,Mangalore-Bhatkal,Mangalore to Bhatkal,Chalo Mangaluru; direction UP,3
+mangaluru-cwTcfbGC,DKBOA,Mangalore-Moodbidri via Vamanjoor,Mangalore to Moodbidri Bus Stand,Chalo Mangaluru; direction UP,3
+mangaluru-dkPSOmlQ,DKBOA,21-Rajalaxmi,State Bank Bus Stop to Neermarga,Chalo Mangaluru; direction UP,3
+mangaluru-eJVqyari,MLORE_SERVICE_BUSES,Mangalore-Vitla Via Bajalakeri,Mangalore to VITLA,Chalo Mangaluru; direction UP,3
+mangaluru-eWyPJmeu,DKBOA,53-C,Bajpe to Ganeshapura Or Kaikamba,Chalo Mangaluru; direction UP,3
+mangaluru-ecjGihdN,KSRTC,Mangalore-Davangare,Derlakatte to Davangere,Chalo Mangaluru; direction UP,3
+mangaluru-faXLVfjd,SBCR,BC Road-Kateel Via Polali,BC Road to Kateel,Chalo Mangaluru; direction UP,3
+mangaluru-fvkSfLri,KCT,Service Inna-Mangalore via Surathkal,Inna to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-gGfbQfay,KCT,Mangalore-Bola,Mangalore to Bola,Chalo Mangaluru; direction UP,3
+mangaluru-gppkDUOe,ROUTE_42_44,44-B Towards Mission Compound,Mission Compound to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-gqckkrBu,DKBOA,53-B Via Krishnapura,Kunjathbail Ayappa Circle to Shibaror Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-gtwrHcIF,MLORE_SERVICE_BUSES,Kinnigoli-Mallikatte,Kinnigoli to Mallikatta,Chalo Mangaluru; direction DOWN,3
+mangaluru-hDNLnveW,KCT,Mangalore-Kateel via S Kodi,Mangalore to Kateel,Chalo Mangaluru; direction UP,3
+mangaluru-hFtAjHAI,DKBOA,16-B Via Lalbagh,Bokkapattana to Ab Shetty Circle Or Nehru Circle,Chalo Mangaluru; direction DOWN,3
+mangaluru-hGxHqwJd,DKBOA,13-G KANA,Kunjathbail Ayappa Circle to Surathkal,Chalo Mangaluru; direction DOWN,3
+mangaluru-hLJPKZKF,DKBOA,State Bank-Thoudugoli Service,State Bank Bus Stop to Thoudugoli,Chalo Mangaluru; direction UP,3
+mangaluru-hkmNAdWd,MLORE_SERVICE_BUSES,Odiyoor-Vitla,Odiyoor to Vittla,Chalo Mangaluru; direction DOWN,3
+mangaluru-hnWfcQQk,MLORE_SERVICE_BUSES,B C Road-Kankanady via Ira,BC Road to Kankanady Bypass,Chalo Mangaluru; direction DOWN,3
+mangaluru-hommKAEZ,KCT,Mangalore-Karkala Via Nitte,Mangalore to Karkala Bus Stand,Chalo Mangaluru; direction UP,3
+mangaluru-hrOSnCbr,DKBOA,Baikampady-Gurupura Kaikamba,Baikampady to Gurupura Kaikamba,Chalo Mangaluru; direction UP,3
+mangaluru-iAdyXWuy,MLORE_SERVICE_BUSES,Kankanady-B C Road via Ira,Kankanady Bypass to BC Road,Chalo Mangaluru; direction UP,3
+mangaluru-iaLcoYtF,DKBOA,Service State Bank-Vitla Via Manjanady,State Bank Bus Stop to Vittla,Chalo Mangaluru; direction UP,3
+mangaluru-iqveduYb,DKBOA,Kinnigoli-Mangalore Via KPT,Kinnigoli to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-jKjIatEr,MLORE_SERVICE_BUSES,Puttur-Anekallu,Puttur to Aaanekall,Chalo Mangaluru; direction UP,3
+mangaluru-jYjBKhKd,DKBOA,45 Via Kana,Ganeshapura Or Kaikamba to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-juXlcbHX,MLORE_SERVICE_BUSES,Uppala-Puttur,Uppala to Puttur,Chalo Mangaluru; direction UP,3
+mangaluru-kKCKUusy,DKBOA,31-C,Dambel to Mangaladevi Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-kSVyPtlt,DKBOA,Service Mangalore-Dharma Nagar,Mangalore to Dharmanagara,Chalo Mangaluru; direction UP,3
+mangaluru-kTtQFzzj,KSRTC,Sagara-Shimoga,Sagar to Shimoga,Chalo Mangaluru; direction DOWN,3
+mangaluru-kxqgJvsm,MLORE_SERVICE_BUSES,Vitla-Bedagudde,Vittla to Bedagudde,Chalo Mangaluru; direction DOWN,3
+mangaluru-lMjAHxZc,SBCR,BC Road-Kateel Via Kuppepadav,BC Road to Kateel,Chalo Mangaluru; direction UP,3
+mangaluru-lVecahGl,DKBOA,21-Rajalaxmi,Neermarga to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-ljHYSRXZ,CCM,Kumble-Puttur Via Vittal,Kumble to Puttur,Chalo Mangaluru; direction UP,3
+mangaluru-ljNMkEqF,ROUTE_42_44,44-E Via Hoige Bazar,State Bank Bus Stop to Kumpala Or Amrith Nagar,Chalo Mangaluru; direction UP,3
+mangaluru-lqYLcuTg,DKBOA,asdf,ARALIMARA to NUTHAN COLLEGE,Chalo Mangaluru; direction UP,3
+mangaluru-mAHvZMEQ,SERVICE_POLALI,Bajpe-Moodbidri Via Daddi,Bajpe to Moodbidri Bus Stand,Chalo Mangaluru; direction UP,3
+mangaluru-mQudqZat,MLORE_SERVICE_BUSES,Puttur -B.C Road Via Natekal,Puttur to BC Road,Chalo Mangaluru; direction DOWN,3
+mangaluru-mRHPFEDm,MLORE_SERVICE_BUSES,Mangalore-Melkar,Mangalore to Melkar,Chalo Mangaluru; direction UP,3
+mangaluru-moXpCLSi,MLORE_SERVICE_BUSES,Mangalore-Thalapady Via Manjanady,Thalapady to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-nQkCcWjM,SERVICE_POLALI,Mangalore-Parapady,Mangalore to Parapady,Chalo Mangaluru; direction UP,3
+mangaluru-nThGTxZz,SBCR,Kateel-BC Road Via Kuppepadav,Kateel to BC Road,Chalo Mangaluru; direction DOWN,3
+mangaluru-nuiOiBdY,DKBOA,13-G KANA,Surathkal to Kunjathbail Ayappa Circle,Chalo Mangaluru; direction UP,3
+mangaluru-nwMxUQMN,DKBOA,Service Katipalla Kaikamba-Gurupura Kaikamba,Ganeshpura Or Kaikamba to Gurupura Kaikamba,Chalo Mangaluru; direction DOWN,3
+mangaluru-nxSWBFTb,DKBOA,4-C,Neermarga to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-nxhiURVB,KCT,Kadandale-Mangalore Via Surathkal,Kadandale to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-oGYmawUl,SERVICE_POLALI,Mangalore-B C Road,Mangalore to BC Road,Chalo Mangaluru; direction UP,3
+mangaluru-oIFpLJmV,DKBOA,13-M,Yeyyadi to Ganeshpura Or Kaikamba,Chalo Mangaluru; direction DOWN,3
+mangaluru-oIdKAAQI,DKBOA,Kinnigoli-Abbettu,Kinnigoli to Abbettu,Chalo Mangaluru; direction DOWN,3
+mangaluru-oOTGFIFV,MLORE_SERVICE_BUSES,Vitla-Mangalore Via Bajalakeri,Vittla to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-oOZcIpJc,KCT,Mangalore-Udupi Via Kpt,Mangalore to Udupi,Chalo Mangaluru; direction UP,3
+mangaluru-obMlrWOK,KSRTC,Shimoga-Sagara,Shimoga to Sagar,Chalo Mangaluru; direction UP,3
+mangaluru-ogrkFRhG,MLORE_SERVICE_BUSES,Udupi-Mangalore Via Moodbidri Express,Udupi to Mangalore,Chalo Mangaluru; direction UP,3
+mangaluru-okgFTCUV,MLORE_SERVICE_BUSES,Mangalore-B C Road Via Manchi,Mangalore to BC Road,Chalo Mangaluru; direction UP,3
+mangaluru-onrtLbRQ,SERVICE_POLALI,Eruvail-Mallikatte,Eruvail to Mallikatta,Chalo Mangaluru; direction DOWN,3
+mangaluru-outRktvt,MLORE_SERVICE_BUSES,Bedagudde-Vitla,Bedagudde to Vittla,Chalo Mangaluru; direction UP,3
+mangaluru-pSlmMpZc,KSRTC,Davangare-Mangalore,Davangere to Derlakatte,Chalo Mangaluru; direction DOWN,3
+mangaluru-pVgItWPP,DKBOA,54,Thoudugoli to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-paBMTiBN,COASTAL_ZONE,2-E,Porkodi Dwara to Kankanady,Chalo Mangaluru; direction DOWN,3
+mangaluru-qNdKfIZT,DKBOA,3-C via Bunts Hostel,Moodushedde to Mangaladevi Bus Stop,Chalo Mangaluru; direction UP,3
+mangaluru-qpzSHzGK,DKBOA,Moodbidri-Chelairu Via Jokatte,Moodbidri Bus Stand to Chelairu,Chalo Mangaluru; direction DOWN,3
+mangaluru-qqGcDRbq,SERVICE_POLALI,B C Road-Kateel via Kolthamajal,BC Road to Kinnigoli,Chalo Mangaluru; direction UP,3
+mangaluru-rACbWWUI,KCT,Machekal-Mangalore,Manchekal to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-rIdPDOIw,MLORE_SERVICE_BUSES,Karkala-Mangalore,Karkala Bus Stand to Mangalore KSRTC Bus Stand,Chalo Mangaluru; direction UP,3
+mangaluru-rpqAMQge,DKBOA,Service Vitla-State Bank Via Manjanady,Vittla to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-sJPDWBTu,MLORE_SERVICE_BUSES,Bhatkal-Mangalore,Bhatkal to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-sKBEhoAH,SBCR,Naravi-B C Road,Naravi to BC Road,Chalo Mangaluru; direction DOWN,3
+mangaluru-sKiYKUgx,DKBOA,Service Dharma Nagar-Mangalore,Dharmanagara to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-sNvqSWcr,SBCR,B C Road-Moorje,BC Road to Moorje,Chalo Mangaluru; direction DOWN,3
+mangaluru-sWJbqkyA,SERVICE_POLALI,Malali-Mulki,Malali to Mulki,Chalo Mangaluru; direction UP,3
+mangaluru-sdFxdgvE,MLORE_SERVICE_BUSES,Vitla-Mangalore Via Panemangalore,Vittla to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-smyYqoyU,SERVICE_POLALI,Kalai-Mangalore,Kalai to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-ssaQegnz,MLORE_SERVICE_BUSES,Vitla-Puttur,Vittla to Puttur,Chalo Mangaluru; direction UP,3
+mangaluru-tBrQFWhu,SERVICE_POLALI,Mangalore-Kollur Via Byndoor,Mangalore to Kollur Express,Chalo Mangaluru; direction UP,3
+mangaluru-tHwXdtYQ,KCT,Mangalore-Hejamadi,Mangalore to Hejamadi,Chalo Mangaluru; direction UP,3
+mangaluru-tWxZSrRQ,MLORE_SERVICE_BUSES,Mallikatte-Kinnigoli,Mallikatta to Kinnigoli,Chalo Mangaluru; direction UP,3
+mangaluru-ttKvYmRr,DKBOA,Service Bajpe-Bajpe via Jokkate,Bajpe to Bajpe,Chalo Mangaluru; direction DOWN,3
+mangaluru-tvetAqsN,DKBOA,Service Gurupura Kaikamba - Katipalla Kaikamba,Gurupura Kaikamba to Ganeshpura Or Kaikamba,Chalo Mangaluru; direction UP,3
+mangaluru-tylseGIC,SERVICE_POLALI,Bajpe - Moodbidri Via Daddi,Bajpe to Moodbidri Bus Stand,Chalo Mangaluru; direction UP,3
+mangaluru-uUoDfQtb,DKBOA,Mangalore-Kinnigoli Via Aj,Mangalore to Kinnigoli,Chalo Mangaluru; direction UP,3
+mangaluru-uqMJfBLP,DKBOA,Mangalore-Kinnigoli Via KPT,Mangalore to Kinnigoli,Chalo Mangaluru; direction UP,3
+mangaluru-usVvHgmL,DKBOA,4-A Rajalaxmi,State Bank Bus Stop to Merlapadav,Chalo Mangaluru; direction UP,3
+mangaluru-vZOPOpuh,MLORE_SERVICE_BUSES,Vitla-Puttur Via Kote,Vittla to Puttur,Chalo Mangaluru; direction UP,3
+mangaluru-vdAAkNDI,CCM,Mangalore-Dharmasthala,Mangalore to Dharmasthala,Chalo Mangaluru; direction UP,3
+mangaluru-vuEpJDaS,MLORE_SERVICE_BUSES,Melkar-Mangalore,Melkar to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-vvZEiShp,SERVICE_POLALI,Service State Bank-Mundkoor,State Bank Bus Stop to Mundkoor,Chalo Mangaluru; direction UP,3
+mangaluru-vyQRIqob,KCT,Belthangady-Kateel,Belthangady to Kateel,Chalo Mangaluru; direction DOWN,3
+mangaluru-waHQtSTz,MLORE_SERVICE_BUSES,"B C Road-Mangalore via Konaje,Melkar",BC Road to State Bank Bus Stop,Chalo Mangaluru; direction DOWN,3
+mangaluru-wevFYZnK,KCT,Kateel-Belthangady,Kateel to Belthangady,Chalo Mangaluru; direction UP,3
+mangaluru-wimNlClU,KCT,Karkala-Mangalore Via Nitte,Karkala Bus Stand to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-wlIpAPCn,DKBOA,Service Kaikamba-Bajpe,Ganeshpura Or Kaikamba to Bajpe,Chalo Mangaluru; direction DOWN,3
+mangaluru-wqirLIGB,MLORE_SERVICE_BUSES,Puttur-Mangalore via Vitla,Puttur to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-xZdBxVIY,DKBOA,Service Mulky-Mangalore via AJ,Mulki to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-xeVpezEd,DKBOA,51-D,Kottara to Inoli Temple,Chalo Mangaluru; direction UP,3
+mangaluru-xhtgnCSV,ROUTE_42_44,44-EX,State Bank Bus Stop to Kodi Kotepura,Chalo Mangaluru; direction UP,3
+mangaluru-xiliSFhw,DKBOA,Service Mangalore-Kollur,Mangalore to Kollur,Chalo Mangaluru; direction UP,3
+mangaluru-xnKnHpyX,DKBOA,Karkala-Mangalore Via Nelligudde,Karkala Bus Stand to Mangalore,Chalo Mangaluru; direction DOWN,3
+mangaluru-xwixCQJC,DKBOA,Service Bajpe-Bajpe via Jokkate,Bajpe to Bajpe,Chalo Mangaluru; direction UP,3
+mangaluru-yNIfLtiD,DKBOA,Service Bajpe - Kaikamba,Bajpe to Ganeshpura Or Kaikamba,Chalo Mangaluru; direction UP,3
+mangaluru-yubQDzQQ,DKBOA,Mangalore-Kinnigoli Via Surathkal,Mangalore to Shimanthur,Chalo Mangaluru; direction UP,3
+mangaluru-zCRvQlmV,DKBOA,3-C via Bunts Hostel,Mangaladevi Bus Stop to Moodushedde,Chalo Mangaluru; direction DOWN,3
+mangaluru-zCWQplVB,SERVICE_POLALI,2-C,State Bank Bus Stop to Bajpe,Chalo Mangaluru; direction UP,3
+mangaluru-zCfQmAqW,DKBOA,Abbettu-Kinnigoli,Abbettu to KINNIGOLI,Chalo Mangaluru; direction UP,3
+mangaluru-zMmqqilO,DKBOA,Mangalore-Karkala Via Nelligudde,Mangalore to Karkala Bus Stand,Chalo Mangaluru; direction UP,3
+mangaluru-zsfxmwSO,CCM,Puttur-Kumble Via Vittal,Puttur to Kumble,Chalo Mangaluru; direction DOWN,3
+mangaluru-zwOeUCNf,DKBOA,Vitla-B C Road Via Salethur,Vittla to BC Road,Chalo Mangaluru; direction DOWN,3
