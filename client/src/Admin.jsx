@@ -3,6 +3,8 @@ import React, { useState, useEffect } from "react";
 import axios from "axios";
 import "./App.css";
 
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+
 const emptyBus = {
     busNumber: "",
     busName: "",
@@ -21,7 +23,7 @@ function Admin() {
     const fetchBuses = async () => {
         try {
             const response = await axios.get(
-                "http://localhost:5000/api/buses"
+                `${API_URL}/api/buses`
             );
             setBuses(response.data);
         } catch (error) {
@@ -57,18 +59,19 @@ function Admin() {
                 .map((stop) => stop.trim())
                 .filter((stop) => stop !== "")
         };
+
         console.log("DATA BEING SENT:", busData);
 
         try {
             if (editingId) {
                 await axios.put(
-                    `http://localhost:5000/api/buses/edit/${editingId}`,
+                    `${API_URL}/api/buses/edit/${editingId}`,
                     busData
                 );
                 alert("Bus updated successfully!");
             } else {
                 await axios.post(
-                    "http://localhost:5000/api/buses/add",
+                    `${API_URL}/api/buses/add`,
                     busData
                 );
                 alert("Bus added successfully!");
@@ -110,7 +113,7 @@ function Admin() {
 
         try {
             await axios.delete(
-                `http://localhost:5000/api/buses/delete/${id}`
+                `${API_URL}/api/buses/delete/${id}`
             );
 
             setBuses((previousBuses) =>
@@ -250,7 +253,10 @@ function Admin() {
                         {buses.map((item) => (
                             <div className="admin-bus-card" key={item._id}>
                                 <h3>{item.busName}</h3>
-                                <p><strong>Bus Number:</strong> {item.busNumber}</p>
+
+                                <p>
+                                    <strong>Bus Number:</strong> {item.busNumber}
+                                </p>
 
                                 <div className="admin-route">
                                     <p>{item.startingPoint} → {item.destination}</p>

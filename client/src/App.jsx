@@ -4,6 +4,8 @@ import axios from "axios";
 import "./App.css";
 import Admin from "./Admin";
 
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+
 function App() {
     const [startingPoint, setStartingPoint] = useState("");
     const [destination, setDestination] = useState("");
@@ -16,7 +18,7 @@ function App() {
         const fetchStops = async () => {
             try {
                 const response = await axios.get(
-                    "http://localhost:5000/api/dataset/stops"
+                    `${API_URL}/api/dataset/stops`
                 );
 
                 setStops(response.data.stops || []);
@@ -47,7 +49,7 @@ function App() {
 
         try {
             const response = await axios.get(
-                "http://localhost:5000/api/buses/search",
+                `${API_URL}/api/buses/search`,
                 {
                     params: {
                         startingPoint,
@@ -74,7 +76,6 @@ function App() {
 
             {/* Navigation */}
             <nav className="navbar">
-
                 <div className="logo">
                     Smart<span>Bus.</span>
                 </div>
@@ -88,14 +89,11 @@ function App() {
                         Admin Panel
                     </a>
                 </div>
-
             </nav>
 
             {/* Hero Section */}
             <section className="hero" id="home">
-
                 <div className="hero-content">
-
                     <p className="hero-tag">
                         SMART TRAVEL STARTS HERE
                     </p>
@@ -114,26 +112,18 @@ function App() {
                     <a href="#search" className="hero-button">
                         Find Your Bus →
                     </a>
-
                 </div>
 
                 <div className="hero-image">
-
                     <div className="bus-emoji">🚌</div>
-
                     <h3>Travel Smart. Travel Easy.</h3>
-
                     <p>Your journey begins with one search.</p>
-
                 </div>
-
             </section>
 
             {/* Search Section */}
             <section className="search-section" id="search">
-
                 <div className="section-heading">
-
                     <p className="small-heading">
                         PLAN YOUR JOURNEY
                     </p>
@@ -143,14 +133,12 @@ function App() {
                     <p>
                         Enter your route to discover available buses.
                     </p>
-
                 </div>
 
                 <div className="search-box">
 
                     {/* Starting Point */}
                     <div className="input-group">
-
                         <label>Starting Point</label>
 
                         <input
@@ -168,7 +156,6 @@ function App() {
                                 <option key={index} value={place} />
                             ))}
                         </datalist>
-
                     </div>
 
                     {/* Swap Locations */}
@@ -185,7 +172,6 @@ function App() {
 
                     {/* Destination */}
                     <div className="input-group">
-
                         <label>Destination</label>
 
                         <input
@@ -203,50 +189,36 @@ function App() {
                                 <option key={index} value={place} />
                             ))}
                         </datalist>
-
                     </div>
 
                     <button onClick={searchBus}>
                         Search Buses →
                     </button>
-
                 </div>
-
             </section>
 
             {/* Bus Results Section */}
             <section className="results-section">
-
                 <div className="section-heading">
-
                     <p className="small-heading">
                         YOUR ROUTE OPTIONS
                     </p>
 
                     <h2>Available Buses</h2>
-
                 </div>
 
                 {!hasSearched ? (
-
                     <p className="result-message">
                         Search for a route to see available buses.
                     </p>
-
                 ) : buses.length === 0 ? (
-
                     <p className="result-message">
                         No buses found for this route. Try another route.
                     </p>
-
                 ) : (
-
                     <div className="bus-list">
-
                         {buses.map((bus) => (
-
                             <div className="bus-card" key={bus._id}>
-
                                 <h3>{bus.busName}</h3>
 
                                 <p>
@@ -255,7 +227,6 @@ function App() {
 
                                 {/* Route Details */}
                                 <div className="route-details">
-
                                     <div>
                                         <small>FROM</small>
                                         <h4>{bus.startingPoint}</h4>
@@ -269,18 +240,15 @@ function App() {
                                         <h4>{bus.destination}</h4>
                                         <p>{bus.arrivalTime}</p>
                                     </div>
-
                                 </div>
 
                                 {/* Complete Bus Route */}
                                 <div className="bus-stops">
-
                                     <h4>
                                         Bus Route & Intermediate Stops
                                     </h4>
 
                                     <div className="stops-list">
-
                                         {[
                                             bus.startingPoint,
                                             ...(bus.stops || []),
@@ -297,7 +265,6 @@ function App() {
 
                                             return (
                                                 <React.Fragment key={index}>
-
                                                     {index > 0 && (
                                                         <span className="stop-arrow">
                                                             →
@@ -315,32 +282,21 @@ function App() {
                                                     >
                                                         {stop}
                                                     </span>
-
                                                 </React.Fragment>
                                             );
                                         })}
-
                                     </div>
-
                                 </div>
-
                             </div>
-
                         ))}
-
                     </div>
-
                 )}
-
             </section>
 
             {/* About Section */}
             <section className="about-section" id="about">
-
                 <div className="about-container">
-
                     <div className="about-intro">
-
                         <p className="small-heading">
                             GET TO KNOW US
                         </p>
@@ -362,11 +318,9 @@ function App() {
                             buses, view intermediate stops and check
                             departure and arrival timings.
                         </p>
-
                     </div>
 
                     <div className="about-features">
-
                         <div className="about-feature-card">
                             <div className="about-icon">🔎</div>
                             <h3>Easy Bus Search</h3>
@@ -402,31 +356,24 @@ function App() {
                                 for travelling around Mangaluru.
                             </p>
                         </div>
-
                     </div>
 
                     <div className="about-bottom">
-
                         <h3>Making Every Journey Simpler.</h3>
 
                         <p>
                             Smart Bus Tracker — Your journey,
                             our priority.
                         </p>
-
                     </div>
-
                 </div>
-
             </section>
 
             {/* Footer */}
             <footer className="footer">
-
                 <p>
                     © 2026 Smart Bus Tracker. All rights reserved.
                 </p>
-
             </footer>
 
         </div>
